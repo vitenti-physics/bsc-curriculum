@@ -269,3 +269,17 @@ Experimentos de oscilações, ondas, fluidos e termodinâmica.
 
 *[PENDENTE] Confirmar a seleção dos roteiros de óptica geométrica (índice de refração, dispersão por prisma, elementos ópticos) para o item Óptica.*
 :::
+
+
+### Filosofia/Evolução dos Conceitos
+
+Disciplina complementar de ciências humanas.[^complementar-fil] O nome final depende do departamento: Filosofia da Ciência, se ministrada pelo Departamento de Filosofia, ou Evolução dos Conceitos e Teorias da Física (2FIS113 em 2023), se pelo de Física.
+
+[^complementar-fil]: Disciplinas complementares (Parecer CNE/CES 1.304/2001, item 4.1 E): outra ciência
+    natural (Astronomia) e ciências humanas (Filosofia/Evolução dos Conceitos).
+
+::: {.ementa}
+**Ementa** (30 h)
+
+*[PENDENTE] Ementa a definir.*
+:::

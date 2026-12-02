@@ -334,7 +334,7 @@ disciplinas:
     habilidades: []
 
   - id: comp
-    nome: Computação para Física
+    nome: Física Computacional
     semestre: 3
     eixo: computacao
     curto: Computação

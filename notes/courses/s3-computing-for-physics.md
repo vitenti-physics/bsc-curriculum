@@ -1,4 +1,4 @@
-# Computação para Física
+# Física Computacional
 
 - Carga horária: 60 h
 - Semestre: 3º (2º ano)

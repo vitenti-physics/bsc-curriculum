@@ -15,8 +15,8 @@ estatística e oferece a optativa Mecânica Analítica II. As três disciplinas 
 Quântica I parte dos parênteses de Poisson para a quantização canônica, e a
 mecânica estatística clássica usa o espaço de fase e o teorema de Liouville de
 Mecânica Analítica II. Relatividade Restrita reescreve na forma covariante a mecânica e o
-eletromagnetismo estudados até o 6º semestre. O Trabalho de Conclusão de Curso, anual, começa neste semestre
-e termina no 8º.
+eletromagnetismo estudados até o 6º semestre. O Trabalho de Conclusão de Curso ou Estágio, anual, começa neste semestre e
+termina no 8º.
 
 {{< include _courses/s7-analytical-mechanics-2.qmd >}}
 

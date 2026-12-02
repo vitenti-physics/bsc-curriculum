@@ -37,8 +37,9 @@ carga do curso que acompanham (ver
 | Prática de Física Geral IIa | 2º (3º bim.) | 15 h |
 | Prática de Física Geral IIb | 2º (4º bim.) | 15 h |
 | Laboratório de Física Geral II | 2º | 60 h |
-| **Subtotal 2º semestre** | | **300 h** |
-| **Total do primeiro ano** | | **600 h** |
+| Filosofia/Evolução dos Conceitos¹⁰ | 2º | 30 h |
+| **Subtotal 2º semestre** | | **330 h** |
+| **Total do primeiro ano** | | **630 h** |
 
 ### Segundo ano
 
@@ -46,7 +47,7 @@ carga do curso que acompanham (ver
 |---|:--:|:--:|
 | Cálculo III | 3º | 60 h |
 | Práticas de Cálculo III | 3º | 30 h |
-| Computação para Física | 3º | 60 h |
+| Física Computacional | 3º | 60 h |
 | Física Geral III | 3º | 60 h |
 | Prática de Física Geral III | 3º | 30 h |
 | Laboratório de Física Geral III | 3º | 60 h |
@@ -58,10 +59,11 @@ carga do curso que acompanham (ver
 | Prática de Física Geral IV | 4º | 30 h |
 | Laboratório de Física Geral IV | 4º | 60 h |
 | Física Matemática I | 4º | 60 h |
-| **Subtotal 4º semestre** | | **300 h** |
-| **Total do segundo ano** | | **660 h** |
+| Astronomia¹⁰ | 4º | 30 h |
+| **Subtotal 4º semestre** | | **330 h** |
+| **Total do segundo ano** | | **690 h** |
 
-: Total preliminar do núcleo comum: **1260 h** {.striped}
+: Total preliminar do núcleo comum: **1320 h** {.striped}
 
 ### Ciclo avançado
 
@@ -84,13 +86,12 @@ disciplinas obrigatórias e as optativas forem definidas.
 | Mecânica Quântica I | 7º | 60 h |
 | Mecânica Estatística | 7º | 60 h |
 | Relatividade Restrita | 7º | 60 h |
-| Tópicos Especiais em Física I⁸ | 7º | 60 h |
+| Tópicos Especiais em Física⁸ | 7º | 60 h |
 | Mecânica Quântica II | 8º | 60 h |
 | Introdução à Física do Estado Sólido | 8º | 60 h |
-| Tópicos Especiais em Física II⁸ | 8º | 60 h |
 | Seminários em Física, Tecnologia, Sociedade e Ambiente | 8º | 60 h |
-| Trabalho de Conclusão de Curso⁴ | 7º e 8º (anual) | 180 h |
-| **Subtotal definido** | | **1200 h** |
+| Trabalho de Conclusão de Curso ou Estágio⁴ | 7º e 8º (anual) | 180 h |
+| **Subtotal definido** | | **1140 h** |
 | Demais disciplinas obrigatórias | 5º a 8º | a definir |
 | Optativas⁶ (3 × 60 h) | 5º a 8º | 180 h |
 | **Total do ciclo avançado** | | **a definir** |
@@ -113,9 +114,9 @@ arredondada para a hora inteira.
 |---|:--:|
 | Disciplinas obrigatórias e TCC (núcleo comum e ciclo avançado) | 2460 h definidas |
 | Optativas⁶ (3 × 60 h) | 180 h |
-| Atividades acadêmicas complementares⁵ | 60 h |
+| Atividades acadêmicas complementares⁵ | 30 h |
 | AEX (no mínimo 10% do total, múltiplo de 30 h) | 300 h com as cargas já definidas |
-| **Total do curso** | **a definir** (3000 h com as cargas já definidas) |
+| **Total do curso** | **a definir** (2970 h com as cargas já definidas) |
 
 : A carga de AEX passa ao múltiplo de 30 h seguinte a cada 270 h acrescentadas às demais componentes. {.striped}
 
@@ -134,23 +135,23 @@ reservados** para as disciplinas que o NDE ainda definirá, não horários livre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
-| 08:20–10:00 | Física Básica¹ | Cálculo I | Lab. de Física Geral I | Cálculo I | Física Básica¹ |
-| 10:15–11:55 | Física Geral I | Física Básica¹ | Lab. de Física Geral I | Física Básica¹ | Física Geral I |
+| 08:20–10:00 | Física Básica¹ | Cálculo I | Física Básica¹ | Cálculo I | Lab. de Física Geral I |
+| 10:15–11:55 | Física Geral I | Física Básica¹ | Física Geral I | Física Básica¹ | Lab. de Física Geral I |
 | 14:00–15:40 | Práticas de Cálculo I | — | — | Prática de Física Geral I | — |
 
 ### 1º ano · 2º semestre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
-| 08:20–10:00 | — | Cálculo II | Lab. de Física Geral II | Cálculo II | — |
-| 10:15–11:55 | Física Geral IIa/IIb | Métodos Lineares para Física | Lab. de Física Geral II | Métodos Lineares para Física | Física Geral IIa/IIb |
+| 08:20–10:00 | Filosofia/Evolução dos Conceitos¹⁰ | Cálculo II | — | Cálculo II | Lab. de Física Geral II |
+| 10:15–11:55 | Física Geral IIa/IIb | Métodos Lineares para Física | Física Geral IIa/IIb | Métodos Lineares para Física | Lab. de Física Geral II |
 | 14:00–15:40 | Prática de Física Geral II | — | — | Práticas de Cálculo II | — |
 
 ### 2º ano · 3º semestre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
-| 08:20–10:00 | Computação para Física | Cálculo III | Computação para Física | Cálculo III | Lab. de Física Geral III |
+| 08:20–10:00 | Física Computacional | Cálculo III | Física Computacional | Cálculo III | Lab. de Física Geral III |
 | 10:15–11:55 | Física Geral III | Métodos de Variáveis Complexas | Física Geral III | Métodos de Variáveis Complexas | Lab. de Física Geral III |
 | 14:00–15:40 | Práticas de Cálculo III | — | Prática de Física Geral III | — | — |
 
@@ -158,7 +159,7 @@ reservados** para as disciplinas que o NDE ainda definirá, não horários livre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
-| 08:20–10:00 | — | Cálculo IV | — | Cálculo IV | Lab. de Física Geral IV |
+| 08:20–10:00 | Astronomia¹⁰ | Cálculo IV | — | Cálculo IV | Lab. de Física Geral IV |
 | 10:15–11:55 | Física Geral IV | Física Matemática I | Física Geral IV | Física Matemática I | Lab. de Física Geral IV |
 | 14:00–15:40 | Práticas de Cálculo IV | — | Prática de Física Geral IV | — | — |
 
@@ -184,15 +185,15 @@ reservados** para as disciplinas que o NDE ainda definirá, não horários livre
 |---|---|---|---|---|---|
 | 08:20–10:00 | Relatividade Restrita | Mecânica Quântica I | Relatividade Restrita | Mecânica Quântica I | —² |
 | 10:15–11:55 | Optativa B (teórica ou experimental)⁷ | Mecânica Estatística³ | Optativa B (teórica ou experimental)⁷ | Mecânica Estatística³ | —² |
-| 14:00–15:40 | Tópicos Especiais em Física I⁸ | TCC⁴ | Tópicos Especiais em Física I⁸ | TCC⁴ | TCC⁴ |
+| 14:00–15:40 | Tópicos Especiais em Física⁸ | TCC/Estágio⁴ | Tópicos Especiais em Física⁸ | TCC/Estágio⁴ | TCC/Estágio⁴ |
 
 ### 4º ano · 8º semestre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
 | 08:20–10:00 | Mecânica Quântica II | Introdução à Física do Estado Sólido³ | Mecânica Quântica II | Introdução à Física do Estado Sólido³ | Seminários em Física, Tecnologia, Sociedade e Ambiente |
-| 10:15–11:55 | Tópicos Especiais em Física II⁸ | —² | Tópicos Especiais em Física II⁸ | —² | Seminários em Física, Tecnologia, Sociedade e Ambiente |
-| 14:00–15:40 | Optativa C (teórica ou experimental)⁷ | TCC⁴ | Optativa C (teórica ou experimental)⁷ | TCC⁴ | TCC⁴ |
+| 10:15–11:55 | —² | —² | —² | —² | Seminários em Física, Tecnologia, Sociedade e Ambiente |
+| 14:00–15:40 | Optativa C (teórica ou experimental)⁷ | TCC/Estágio⁴ | Optativa C (teórica ou experimental)⁷ | TCC/Estágio⁴ | TCC/Estágio⁴ |
 
 :::
 
@@ -206,13 +207,15 @@ necessitem.
 ³ Horário provisório, ocupando um horário antes reservado; a escolha do horário
 não foi discutida pelo NDE.
 
-⁴ Trabalho de Conclusão de Curso, mantido do currículo vigente (2TCC314): 180 h no
-ano, 90 h teóricas e 90 h práticas. Na grade, três horários semanais do 7º e do 8º
-semestres (terça, quinta e sexta, 14:00 às 15:40), 90 h por semestre, ficam reservados
-ao TCC, para a orientação e o trabalho do estudante.
+⁴ Trabalho de Conclusão de Curso ou Estágio (proposta): 180 h no ano, como o TCC do
+currículo vigente (2TCC314). O estudante faz um trabalho de pesquisa ou um estágio
+supervisionado, e nos dois casos entrega uma monografia (no estágio, o relatório final).
+Na grade, três horários semanais do 7º e do 8º semestres (terça, quinta e sexta, 14:00
+às 15:40), 90 h por semestre, ficam reservados a essa atividade.
 
-⁵ Proposta: 60 h (no currículo vigente, 50 h). A forma de cumprimento ainda será
-definida pelo NDE; os Tópicos Especiais não contam como atividades acadêmicas complementares.
+⁵ Proposta: 30 h (no currículo vigente, 50 h), como em Matemática e Engenharia Elétrica
+na UEL. A forma de cumprimento ainda será definida pelo NDE; os Tópicos Especiais não
+contam como atividades acadêmicas complementares.
 
 ⁶ O Departamento oferta seis optativas por ano, três teóricas e três experimentais: duas
 no 1º semestre do ano letivo e quatro no 2º. O estudante cursa uma optativa por semestre
@@ -229,8 +232,13 @@ são divididas entre o horário do 6º e o do 8º, duas em cada; os dois
 horários estão livres nas duas grades, de modo que o estudante do 6º ou do 8º pode
 cursar duas optativas no mesmo semestre, por exemplo depois de uma reprovação.
 
-⁸ Tópicos Especiais em Física: disciplinas obrigatórias sem relação fixa; a cada ano a
-chefia do Departamento define as disciplinas ofertadas como Tópicos Especiais em Física
-I (7º semestre) e II (8º) (ver
-[Optativas e Tópicos Especiais](advanced-cycle.qmd#optativas-e-tópicos-especiais)). Os
-horários propostos não coincidem com as obrigatórias, com as optativas nem com o TCC.
+⁸ Tópicos Especiais em Física: disciplina obrigatória sem relação fixa; a cada ano a
+chefia do Departamento define a disciplina ofertada (ver
+[Optativas e Tópicos Especiais](advanced-cycle.qmd#optativas-e-tópicos-especiais)). O
+horário proposto não coincide com as obrigatórias, com as optativas nem com o TCC.
+
+¹⁰ Disciplinas complementares (Parecer CNE/CES 1.304/2001, item 4.1 E): outra ciência
+natural (Astronomia) e ciências humanas (Filosofia/Evolução dos Conceitos). O nome final
+depende do departamento: Filosofia da Ciência, se ministrada pelo Departamento de
+Filosofia, ou Evolução dos Conceitos e Teorias da Física (2FIS113 em 2023), se pelo de
+Física.

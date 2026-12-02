@@ -33,3 +33,5 @@ que reaparecem ao longo do curso.
 {{< include _courses/s2-general-physics-2b-practice.qmd >}}
 
 {{< include _courses/s2-general-physics-2-lab.qmd >}}
+
+{{< include _courses/s2-philosophy-of-science.qmd >}}

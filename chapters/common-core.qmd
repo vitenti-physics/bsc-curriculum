@@ -16,10 +16,13 @@ sua ementa:
 
 - [Primeiro Ano](common-core-year1.qmd) (1º e 2º semestres): cálculo diferencial
   e integral, álgebra linear, o modelo de partícula e sua extensão a oscilações,
-  ondas, fluidos e termodinâmica;
+  ondas, fluidos e termodinâmica, e filosofia e evolução dos conceitos da Física;
 - [Segundo Ano](common-core-year2.qmd) (3º e 4º semestres): cálculo vetorial e
-  equações diferenciais, computação científica, eletromagnetismo e os métodos
-  matemáticos da Física.
+  equações diferenciais, computação científica, eletromagnetismo, os métodos
+  matemáticos da Física e astronomia[^complementares].
+
+[^complementares]: Disciplinas complementares (Parecer CNE/CES 1.304/2001, item 4.1 E): outra ciência
+    natural (Astronomia) e ciências humanas (Filosofia/Evolução dos Conceitos).
 
 O programa de cada disciplina está em
 [Programas das Disciplinas](course-programs/overview.qmd); a carga horária e a

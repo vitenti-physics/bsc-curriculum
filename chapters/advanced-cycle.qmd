@@ -73,10 +73,9 @@ Além das obrigatórias, o curso tem dois tipos de disciplinas:
   experimentais: duas no 1º semestre do ano letivo, cursadas no 7º semestre, e quatro
   no 2º, cursadas no 6º e no 8º. O estudante cursa uma optativa por semestre
   do 6º ao 8º (180 h), teórica ou experimental, no horário de optativa da grade.
-- **Tópicos Especiais em Física:** duas disciplinas obrigatórias de 60 h, Tópicos
-  Especiais em Física I no 7º semestre e Tópicos Especiais em Física II no 8º.
-  Diferem das optativas por não terem relação fixa de disciplinas: a cada ano a
-  chefia do Departamento define as duas disciplinas ofertadas.
+- **Tópicos Especiais em Física:** disciplina obrigatória de 60 h, no 7º semestre.
+  Difere das optativas por não ter relação fixa de disciplinas: a cada ano a chefia
+  do Departamento define a disciplina ofertada.
 
 | Optativa | Tipo | Oferta | Carga horária |
 |---|:--:|:--:|:--:|
@@ -97,8 +96,8 @@ de Ensino e Pesquisa em Física** (2FIS107) são substituídas por
 **Introdução à Física Nuclear** (2FIS110) passa a ser uma das
 [optativas](#optativas-e-tópicos-especiais).
 
-O **Trabalho de Conclusão de Curso** é mantido sem alteração do currículo vigente
-(2TCC314, 180 h, anual no 4º ano); ver
+O **Trabalho de Conclusão de Curso** (2TCC314) passa a **Trabalho de Conclusão de Curso ou Estágio**, com a mesma
+carga (180 h, anual no 4º ano); ver
 [Quarto Ano](advanced-cycle-year4.qmd#sec-tcc).
 
 ## Pontos em aberto {#sec-pontos-abertos-ca .unnumbered}
@@ -131,7 +130,7 @@ Pendências a serem resolvidas pelo NDE:
 5. **Optativas e Tópicos Especiais.** Das seis optativas, faltam as três experimentais, e
    há quatro candidatas para as três teóricas. Faltam também o semestre de oferta e
    o horário de cada optativa e a ementa de Teoria Clássica de Campos. Falta definir
-   como a escolha anual dos Tópicos Especiais pela chefia do Departamento é aprovada.
+   como a escolha anual de Tópicos Especiais pela chefia do Departamento é aprovada.
 6. **Carga horária total.** O total de horas do ciclo avançado, e portanto o
    total do curso, depende das pendências anteriores. A carga de AEX é de no
    mínimo 10% do total do curso, em múltiplo de 30 h; a conta está em

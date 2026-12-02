@@ -16,8 +16,8 @@ mecânica quântica e a mecânica estatística do 7º semestre aos cristais. Os
 Seminários em Física, Tecnologia, Sociedade e Ambiente trazem profissionais convidados para discutir a Física e suas relações com a
 tecnologia, a sociedade e o ambiente. Deverá
 concentrar também as demais disciplinas finais da formação teórica e as optativas,
-ainda a definir pelo NDE. O Trabalho de Conclusão de Curso, anual, começa no 7º
-semestre (ver [Trabalho de Conclusão de Curso](semester-7.qmd#trabalho-de-conclusão-de-curso)).
+ainda a definir pelo NDE. O Trabalho de Conclusão de Curso ou Estágio, anual, começa no 7º semestre (ver
+[Trabalho de Conclusão de Curso ou Estágio](semester-7.qmd#trabalho-de-conclusão-de-curso-ou-estágio)).
 
 {{< include _courses/s8-quantum-mechanics-2.qmd >}}
 

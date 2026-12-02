@@ -148,11 +148,11 @@ ensembles clássicos e na estatística quântica.
 - Modelo de Debye para o calor específico dos sólidos.
 :::
 
-### Tópicos Especiais em Física I {#sec-topicos-especiais-i}
+### Tópicos Especiais em Física {#sec-topicos-especiais}
 
 Disciplina obrigatória de conteúdo variável, no 7º semestre. Não há relação fixa de
 disciplinas: a cada ano a chefia do Departamento define a disciplina ofertada como
-Tópicos Especiais em Física I.
+Tópicos Especiais em Física.
 
 ::: {.ementa}
 **Ementa** (60 h)
@@ -223,18 +223,6 @@ rede e a estrutura de bandas eletrônica.
 - Metais, isolantes e semicondutores.
 :::
 
-### Tópicos Especiais em Física II {#sec-topicos-especiais-ii}
-
-Disciplina obrigatória de conteúdo variável, no 8º semestre. Não há relação fixa de
-disciplinas: a cada ano a chefia do Departamento define a disciplina ofertada como
-Tópicos Especiais em Física II.
-
-::: {.ementa}
-**Ementa** (60 h)
-
-*[PENDENTE] Conteúdo variável, definido a cada ano pela chefia do Departamento.*
-:::
-
 ### Seminários em Física, Tecnologia, Sociedade e Ambiente {#sec-seminarios-ctsa}
 
 Seminários de profissionais convidados sobre a Física e suas relações com a tecnologia,
@@ -266,16 +254,17 @@ Seminários de profissionais convidados sobre:
 
 ## Atividade anual
 
-### Trabalho de Conclusão de Curso {#sec-tcc}
+### Trabalho de Conclusão de Curso ou Estágio {#sec-tcc}
 
-Mantido sem alteração do currículo vigente (2TCC314): atividade anual do quarto ano,
-que o estudante só pode cursar com todas as atividades acadêmicas do 1º e 2º anos
-integralizadas. O sistema de avaliação e o controle de frequência são definidos em
-regulamento próprio.
+Atividade anual do quarto ano, com a carga do TCC do currículo vigente (2TCC314). O
+estudante faz um trabalho de pesquisa ou um estágio supervisionado, e nos dois casos
+entrega uma monografia; no estágio, a monografia é o relatório final. Só pode ser
+cursada com todas as atividades acadêmicas do 1º e 2º anos integralizadas. O sistema de
+avaliação e o controle de frequência são definidos em regulamento próprio.
 
 ::: {.ementa}
 **Ementa** (180 h: teórica 90 h, prática 90 h)
 
-- Trabalho de Conclusão de Curso.
-- Prática em atividades de pesquisa.
+- Trabalho de pesquisa e elaboração de monografia; ou
+- estágio supervisionado e elaboração de relatório final, apresentado como monografia.
 :::

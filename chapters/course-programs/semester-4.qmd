@@ -29,3 +29,5 @@ anterior são pré-requisitos diretos de Física Matemática I.
 {{< include _courses/s4-general-physics-4-lab.qmd >}}
 
 {{< include _courses/s4-mathematical-physics-1.qmd >}}
+
+{{< include _courses/s4-astronomy.qmd >}}

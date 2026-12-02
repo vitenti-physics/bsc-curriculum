@@ -40,7 +40,7 @@ Prática de Cálculo III.
 *[PENDENTE] Detalhar a lista de exercícios por tópico, como em Práticas de Cálculo I.*
 :::
 
-### Computação para Física
+### Física Computacional
 
 Introduz a programação científica em **Python** aplicada a problemas físicos.
 
@@ -246,4 +246,17 @@ Fourier, articulada ao problema de Sturm-Liouville.
 - Decomposição de funções periódicas: a série de Fourier.
 - Decomposição de funções não-periódicas e transformada integral: integrais de
   Fourier e de Laplace.
+:::
+
+### Astronomia
+
+Disciplina complementar de outra ciência natural.[^complementar-ast]
+
+[^complementar-ast]: Disciplinas complementares (Parecer CNE/CES 1.304/2001, item 4.1 E): outra ciência
+    natural (Astronomia) e ciências humanas (Filosofia/Evolução dos Conceitos).
+
+::: {.ementa}
+**Ementa** (30 h)
+
+*[PENDENTE] Ementa a definir.*
 :::

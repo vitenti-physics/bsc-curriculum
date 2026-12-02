@@ -11,7 +11,7 @@ cargas horárias em [Grade Horária](../timetable.qmd).
 ## Articulação do semestre
 
 O terceiro semestre amplia o cálculo para o **cálculo vetorial** (Cálculo III),
-introduz a **computação científica** (Computação para Física) e abre o estudo do
+introduz a **computação científica** (Física Computacional) e abre o estudo do
 **eletromagnetismo** (Física Geral III), além de iniciar os métodos de **variáveis
 complexas**. O cálculo vetorial dá a linguagem (campos, fluxo, circulação) que o
 eletromagnetismo exige; a computação passa a ser ferramenta de análise e de

@@ -71,9 +71,10 @@ As notas do currículo de 2023 usam o mesmo formato, com o código no título e 
 | 2º | [Prática de Física Geral IIa](courses/s2-general-physics-2a-practice.md) | 15 h | proposta do NDE |
 | 2º | [Prática de Física Geral IIb](courses/s2-general-physics-2b-practice.md) | 15 h | ementa provisória, a detalhar |
 | 2º | [Laboratório de Física Geral II](courses/s2-general-physics-2-lab.md) | 60 h | proposta do NDE |
+| 2º | [Filosofia/Evolução dos Conceitos](courses/s2-philosophy-of-science.md) | 30 h | ementa a definir pelo NDE |
 | 3º | [Cálculo III](courses/s3-calculus-3.md) | 60 h | proposta do NDE |
 | 3º | [Práticas de Cálculo III](courses/s3-calculus-3-practice.md) | 30 h | ementa provisória, a detalhar |
-| 3º | [Computação para Física](courses/s3-computing-for-physics.md) | 60 h | proposta do NDE |
+| 3º | [Física Computacional](courses/s3-computing-for-physics.md) | 60 h | proposta do NDE |
 | 3º | [Física Geral III](courses/s3-general-physics-3.md) | 60 h | proposta do NDE |
 | 3º | [Prática de Física Geral III](courses/s3-general-physics-3-practice.md) | 30 h | ementa provisória, a detalhar |
 | 3º | [Laboratório de Física Geral III](courses/s3-general-physics-3-lab.md) | 60 h | proposta de roteiros, pendente de aprovação pelo NDE |
@@ -84,6 +85,7 @@ As notas do currículo de 2023 usam o mesmo formato, com o código no título e 
 | 4º | [Prática de Física Geral IV](courses/s4-general-physics-4-practice.md) | 30 h | ementa provisória, a detalhar |
 | 4º | [Laboratório de Física Geral IV](courses/s4-general-physics-4-lab.md) | 60 h | proposta de roteiros, pendente de aprovação pelo NDE |
 | 4º | [Física Matemática I](courses/s4-mathematical-physics-1.md) | 60 h | proposta do NDE |
+| 4º | [Astronomia](courses/s4-astronomy.md) | 30 h | ementa a definir pelo NDE |
 | 5º | [Mecânica Geral](courses/s5-general-mechanics.md) | 60 h | proposta do NDE |
 | 5º | [Eletromagnetismo I](courses/s5-electromagnetism-1.md) | 60 h | proposta do NDE |
 | 5º | [Física Moderna](courses/s5-modern-physics.md) | 60 h | proposta do NDE |
@@ -98,11 +100,10 @@ As notas do currículo de 2023 usam o mesmo formato, com o código no título e 
 | 7º | [Mecânica Quântica I](courses/s7-quantum-mechanics-1.md) | 60 h | proposta do NDE |
 | 7º | [Mecânica Estatística](courses/s7-statistical-mechanics.md) | 60 h | proposta do NDE |
 | 7º | [Relatividade Restrita](courses/s7-special-relativity.md) | 60 h | proposta do NDE |
-| 7º | [Tópicos Especiais em Física I](courses/s7-special-topics-1.md) | 60 h | ementa variável, definida a cada ano pela chefia do Departamento |
-| 7º e 8º (anual) | [Trabalho de Conclusão de Curso](courses/s7-undergraduate-thesis.md) | 180 h | mantida do currículo vigente (2023) |
+| 7º | [Tópicos Especiais em Física](courses/s7-special-topics.md) | 60 h | ementa variável, definida a cada ano pela chefia do Departamento |
+| 7º e 8º (anual) | [Trabalho de Conclusão de Curso ou Estágio](courses/s7-undergraduate-thesis.md) | 180 h | proposta do NDE |
 | 8º | [Mecânica Quântica II](courses/s8-quantum-mechanics-2.md) | 60 h | proposta do NDE |
 | 8º | [Introdução à Física do Estado Sólido](courses/s8-solid-state-physics.md) | 60 h | proposta do NDE |
-| 8º | [Tópicos Especiais em Física II](courses/s8-special-topics-2.md) | 60 h | ementa variável, definida a cada ano pela chefia do Departamento |
 | 8º | [Seminários em Física, Tecnologia, Sociedade e Ambiente](courses/s8-seminars-ctsa.md) | 60 h | proposta do NDE |
 
 Optativas: Física Matemática III, Mecânica Analítica II, Introdução à Física Nuclear (sem
