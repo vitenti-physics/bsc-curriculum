@@ -34,6 +34,10 @@ MEC não respondeu; a redação deve ser conferida na fonte oficial antes de ser
 | `resolucao-cepe-096-2022-coordenador-aex.pdf` | Resolução CEPE 096/2022 | Coordenador das AEX (documento digitalizado, sem texto) |
 | `instrucao-servico-prograd-04-2020.pdf` | Instrução de Serviço Prograd 04/2020 | Tramitação de reformulação de PPC (prazos de 2020; verificar a instrução vigente) |
 | `formulario-unico-reformulacao-curricular.docx` | Formulário da Prograd | Formulário único de reformulação curricular |
+| `resolucao-cepe-ca-102-2022-ppc-fisica-bacharelado.pdf` | Resolução CEPE/CA 102/2022 | PPC vigente do Bacharelado em Física |
+| `resolucao-cepe-ca-087-2026-colegiados-fisica.pdf` | Resolução CEPE/CA 087/2026 | Extingue o Colegiado do Curso de Física e cria os Colegiados de Licenciatura e de Bacharelado em Física |
+| `resolucao-cepe-139-2005-disciplinas-especiais.pdf` | Resolução CEPE 139/2005 | Disciplinas especiais: categorizadas como atividades acadêmicas complementares, oferta anual pelos departamentos (documento digitalizado, sem texto) |
+| `resolucao-cepe-056-2015-libras-disciplina-especial.pdf` | Resolução CEPE 056/2015 | Libras como disciplina especial nos bacharelados, contada como atividade acadêmica complementar e vedada como optativa (documento digitalizado, sem texto) |
 
 ## Regras da Resolução CEPE 071/2021 que afetam a proposta
 
@@ -56,6 +60,7 @@ MEC não respondeu; a redação deve ser conferida na fonte oficial antes de ser
 - Resolução CONAES 1/2010 (NDE) e o instrumento de avaliação de cursos do INEP: os
   portais do MEC e do INEP não responderam.
 - Da UEL: Estatuto e Regimento Geral; Resolução CU 089/2019 (institui a creditação da
-  extensão); norma de atividades acadêmicas complementares; resolução do PPC vigente de
-  Física.
+  extensão); norma de atividades acadêmicas complementares; Resolução CEPE/CA 030/2012 e
+  Deliberação da Câmara de Graduação 004/2010, citadas pela Resolução CEPE 056/2015 para
+  o número de estudantes e a carga horária de Libras.
 - Deliberação CEE/PR 04/2006 (relações étnico-raciais, texto original).
