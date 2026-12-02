@@ -11,17 +11,14 @@ cargas horárias em [Grade Horária](../timetable.qmd).
 ## Articulação do semestre
 
 No quinto semestre o estudante retoma a mecânica (Mecânica Geral) e o
-eletromagnetismo (Eletromagnetismo I) em nível formal, estuda a relatividade
-restrita e os resultados experimentais que levaram à teoria quântica (Física
-Moderna, com o Laboratório de Física Moderna I). Física Matemática II desenvolve
-as funções especiais que Eletromagnetismo I usa no mesmo semestre; Relatividade
-Restrita introduz o cálculo tensorial usado no restante do ciclo avançado.
+eletromagnetismo (Eletromagnetismo I) em nível formal e estuda os resultados
+experimentais que levaram à teoria quântica (Física Moderna, com o Laboratório de
+Física Moderna I). Física Matemática II desenvolve as funções especiais que
+Eletromagnetismo I usa no mesmo semestre.
 
 {{< include _courses/s5-general-mechanics.qmd >}}
 
 {{< include _courses/s5-electromagnetism-1.qmd >}}
-
-{{< include _courses/s5-special-relativity.qmd >}}
 
 {{< include _courses/s5-modern-physics.qmd >}}
 

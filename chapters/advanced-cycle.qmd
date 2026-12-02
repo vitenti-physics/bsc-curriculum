@@ -25,28 +25,26 @@ continuando um eixo do núcleo comum. A distribuição pelos semestres é uma
 
 | Sequência | 5º semestre | 6º semestre | 7º semestre | 8º semestre |
 |---|---|---|---|---|
-| Mecânica | [Mecânica Geral](advanced-cycle-year3.qmd#sec-mecanica-geral) | [Mecânica Analítica I](advanced-cycle-year3.qmd#sec-mecanica-analitica-i) | [Mecânica Analítica II](advanced-cycle-year4.qmd#sec-mecanica-analitica-ii) | |
-| Eletromagnetismo e Relatividade | [Eletromagnetismo I](advanced-cycle-year3.qmd#sec-eletromagnetismo-i), [Relatividade Restrita](advanced-cycle-year3.qmd#sec-relatividade-restrita) | [Eletromagnetismo II](advanced-cycle-year3.qmd#sec-eletromagnetismo-ii) | | |
+| Mecânica | [Mecânica Geral](advanced-cycle-year3.qmd#sec-mecanica-geral) | [Mecânica Analítica I](advanced-cycle-year3.qmd#sec-mecanica-analitica-i) | | |
+| Eletromagnetismo e Relatividade | [Eletromagnetismo I](advanced-cycle-year3.qmd#sec-eletromagnetismo-i) | [Eletromagnetismo II](advanced-cycle-year3.qmd#sec-eletromagnetismo-ii) | [Relatividade Restrita](advanced-cycle-year4.qmd#sec-relatividade-restrita) | |
 | Física Moderna e Quântica | [Física Moderna](advanced-cycle-year3.qmd#sec-fisica-moderna), [Lab. de Física Moderna I](advanced-cycle-year3.qmd#sec-lab-fisica-moderna-i) | [Lab. de Física Moderna II](advanced-cycle-year3.qmd#sec-lab-fisica-moderna-ii) | [Mecânica Quântica I](advanced-cycle-year4.qmd#sec-mecanica-quantica-i) | [Mecânica Quântica II](advanced-cycle-year4.qmd#sec-mecanica-quantica-ii), [Introdução à Física do Estado Sólido](advanced-cycle-year4.qmd#sec-estado-solido) |
 | Termodinâmica e Física Estatística | | [Termodinâmica](advanced-cycle-year3.qmd#sec-termodinamica) | [Mecânica Estatística](advanced-cycle-year4.qmd#sec-mecanica-estatistica) | |
-| Física Matemática | [Física Matemática II](advanced-cycle-year3.qmd#sec-fisica-matematica-ii) | [Física Matemática III](advanced-cycle-year3.qmd#sec-fisica-matematica-iii) | | |
+| Física Matemática | [Física Matemática II](advanced-cycle-year3.qmd#sec-fisica-matematica-ii) | | | |
 
-: Sequências do ciclo avançado (proposta). Todas as disciplinas têm 60 h. {.striped}
+: Sequências de disciplinas obrigatórias do ciclo avançado (proposta). Todas as disciplinas têm 60 h. {.striped}
 
-**Mecânica.** Mecânica Geral (ponto material e sistemas de partículas), Mecânica
-Analítica I (princípio de ação, formalismos lagrangeano e hamiltoniano) e
-Mecânica Analítica II (transformações canônicas, teoria de Hamilton-Jacobi,
-introdução à teoria clássica de campos). A sequência tem a mesma carga horária do
-currículo vigente (Mecânica Geral A, 90 h, e Mecânica Analítica, 90 h, somam
-180 h), distribuída em três disciplinas semestrais de 60 h. Com isso a mecânica
-segue o formato semestral das demais disciplinas, e o formalismo hamiltoniano e a
-teoria de campos, hoje tratados no final de um único curso, têm uma disciplina
-própria.
+**Mecânica.** Mecânica Geral (ponto material e sistemas de partículas) e Mecânica
+Analítica I (princípio de ação, formalismos lagrangeano e hamiltoniano). No
+currículo vigente a mecânica tem 180 h obrigatórias (Mecânica Geral A, 90 h, e
+Mecânica Analítica, 90 h); na proposta, a parte obrigatória tem 120 h, em duas
+disciplinas semestrais de 60 h. As transformações canônicas, a teoria de
+Hamilton-Jacobi e a introdução à teoria clássica de campos ficam na optativa
+Mecânica Analítica II.
 
 **Eletromagnetismo e Relatividade.** Eletromagnetismo I trata os campos
-estáticos como problemas de contorno; Relatividade Restrita, no mesmo semestre,
-fornece a linguagem tensorial em que o eletromagnetismo é manifestamente
-covariante; Eletromagnetismo II trata a eletrodinâmica, das ondas à radiação.
+estáticos como problemas de contorno; Eletromagnetismo II trata a eletrodinâmica,
+das ondas à radiação; Relatividade Restrita, no 7º semestre, como no currículo
+vigente, reescreve a mecânica e o eletromagnetismo na forma covariante.
 
 **Física Moderna e Quântica.** Física Moderna apresenta os resultados
 experimentais que levaram à teoria quântica e a mecânica ondulatória em uma
@@ -63,9 +61,32 @@ Estatística obtém a partir da contagem de microestados.
 
 **Física Matemática.** Física Matemática II continua Física Matemática I (4º
 semestre) com as funções especiais e as funções de Green dependentes do tempo,
-usadas em Eletromagnetismo I e em Mecânica Quântica I. Física Matemática III
-trata a geometria diferencial e os grupos de Lie; a sua ementa ainda está
-incompleta.
+usadas em Eletromagnetismo I e em Mecânica Quântica I. A geometria diferencial e
+os grupos de Lie ficam na optativa Física Matemática III.
+
+## Optativas e Tópicos Especiais
+
+Além das obrigatórias, o curso tem dois tipos de disciplinas:
+
+- **Optativas:** disciplinas ofertadas regularmente, das quais o estudante escolhe
+  um subconjunto. O Departamento oferta seis optativas todo ano, três teóricas e três
+  experimentais: duas no 1º semestre do ano letivo, cursadas no 7º semestre, e quatro
+  no 2º, cursadas no 6º e no 8º. O estudante cursa uma optativa por semestre
+  do 6º ao 8º (180 h), teórica ou experimental, no horário de optativa da grade.
+- **Tópicos Especiais em Física:** duas disciplinas obrigatórias de 60 h, Tópicos
+  Especiais em Física I no 7º semestre e Tópicos Especiais em Física II no 8º.
+  Diferem das optativas por não terem relação fixa de disciplinas: a cada ano a
+  chefia do Departamento define as duas disciplinas ofertadas.
+
+| Optativa | Tipo | Oferta | Carga horária |
+|---|:--:|:--:|:--:|
+| [Física Matemática III](advanced-cycle-year3.qmd#sec-fisica-matematica-iii) | teórica | 2º semestre do ano letivo | 60 h |
+| [Mecânica Analítica II](advanced-cycle-year4.qmd#sec-mecanica-analitica-ii) | teórica | 1º semestre do ano letivo | 60 h |
+| Introdução à Física Nuclear (2FIS110) | teórica | a definir | 60 h |
+| Teoria Clássica de Campos (ementa a definir) | teórica | a definir | 60 h |
+| *Três optativas experimentais a definir* | experimental | | |
+
+: Relação de optativas (em construção): seis ofertadas por ano, três teóricas e três experimentais. Há quatro candidatas teóricas para três vagas. {.striped}
 
 ## Disciplinas ainda não alocadas
 
@@ -73,9 +94,11 @@ Além das sequências acima, a formação obrigatória hoje ofertada pelo
 Departamento inclui disciplinas que o NDE ainda vai manter como obrigatórias,
 converter em optativas ou reorganizar:
 
-- **Introdução à Física Nuclear** (2FIS110);
 - **Evolução dos Conceitos e Teorias da Física** (2FIS113) e **Introdução às
   Técnicas de Ensino e Pesquisa em Física** (2FIS107).
+
+**Introdução à Física Nuclear** (2FIS110) passa a ser uma das
+[optativas](#optativas-e-tópicos-especiais).
 
 O **Trabalho de Conclusão de Curso** é mantido sem alteração do currículo vigente
 (2TCC314, 180 h, anual no 4º ano); ver
@@ -95,28 +118,24 @@ Pendências a serem resolvidas pelo NDE:
      esféricos que Física Matemática II (5º) desenvolve;
    - a parte quântica de Mecânica Estatística (7º) usa estados e operadores de
      Mecânica Quântica I (7º), e o ensemble clássico usa o teorema de Liouville
-     de Mecânica Analítica II (7º);
+     de Mecânica Analítica II (7º), que é optativa: uma disciplina obrigatória
+     depende de conteúdo de uma optativa;
    - o teorema de Bloch, em Introdução à Física do Estado Sólido (8º), usa a
-     simetria de translação de Mecânica Quântica II (8º).
-
-   Introdução à Física do Estado Sólido está no 8º semestre, como no currículo
-   vigente (2FIS114, 4ª série, 2º semestre); falta decidir se é obrigatória ou
-   optativa.
-2. **Física Matemática III.** A ementa está incompleta. Não deve repetir
+     simetria de translação de Mecânica Quântica II (8º); o campo de
+     deslocamentos e a elasticidade, na mesma disciplina, usam a teoria clássica
+     de campos de Mecânica Analítica II (7º), que é optativa.
+2. **Física Matemática III.** A ementa desta optativa está incompleta. Não deve repetir
    conteúdo de Física Matemática I e II.
 3. **Demais disciplinas.** Ementa e alocação das disciplinas listadas em
    [Disciplinas ainda não alocadas](#disciplinas-ainda-não-alocadas).
-4. **Laboratórios de Física Moderna I e II.** Falta definir os roteiros e a
-   divisão dos experimentos entre as duas disciplinas (o laboratório anual
-   vigente, 2FIS098, cobre partículas e ondas, estado sólido e física nuclear), e
-   verificar quais experimentos o Departamento tem condições de montar.
-5. **Aplicações da teoria clássica de campos.** O item de aplicações da
+4. **Aplicações da teoria clássica de campos.** O item de aplicações da
    introdução à teoria clássica de campos, em Mecânica Analítica II, está marcado
    como *a completar* nas notas do NDE.
-6. **Relação de optativas.** Falta o conjunto de disciplinas optativas do ciclo
-   avançado. A carga mínima exigida do estudante está provisoriamente em quatro
-   optativas de 60 h (240 h).
-7. **Carga horária total.** O total de horas do ciclo avançado, e portanto o
+5. **Optativas e Tópicos Especiais.** Das seis optativas, faltam as três experimentais, e
+   há quatro candidatas para as três teóricas. Faltam também o semestre de oferta e
+   o horário de cada optativa e a ementa de Teoria Clássica de Campos. Falta definir
+   como a escolha anual dos Tópicos Especiais pela chefia do Departamento é aprovada.
+6. **Carga horária total.** O total de horas do ciclo avançado, e portanto o
    total do curso, depende das pendências anteriores. A carga de AEX é de no
    mínimo 10% do total do curso, em múltiplo de 30 h; a conta está em
    [Total do curso](timetable.qmd#total-do-curso).

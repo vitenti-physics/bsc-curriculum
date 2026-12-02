@@ -2,6 +2,7 @@
 
 - Carga horária: 60 h
 - Semestre: 7º (4º ano)
+- Modalidade: optativa
 - Situação: proposta do NDE
 
 ## Ementa

@@ -2,6 +2,8 @@
 
 **Status:** a elaborar (ementa incompleta).
 
+**Modalidade:** optativa.
+
 Continua [Física Matemática II](semester-5.qmd#física-matemática-ii) com a
 geometria diferencial (variedades, espaço tangente e cotangente, derivada de Lie,
 formas diferenciais) e os grupos de Lie, e termina com o fluxo hamiltoniano e a

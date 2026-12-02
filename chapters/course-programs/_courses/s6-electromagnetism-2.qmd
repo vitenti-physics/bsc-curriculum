@@ -10,5 +10,6 @@ continuidade, o teorema de Poynting e a conservação do momento linear e angula
 campo. Segue com as transformações de calibre, a equação de onda e a propagação de
 ondas no vácuo, na matéria, em guias de onda e em cavidades ressonantes, e com a
 dispersão óptica. Termina com os **potenciais retardados** e a **radiação** de
-sistemas simples; o retardamento usa a causalidade discutida em
-[Relatividade Restrita](semester-5.qmd#relatividade-restrita).
+sistemas simples; o retardamento usa a causalidade (velocidade finita de
+propagação), que [Relatividade Restrita](semester-7.qmd#relatividade-restrita)
+retoma no 7º semestre.

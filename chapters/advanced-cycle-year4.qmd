@@ -16,7 +16,7 @@ A alocação em semestres é uma **proposta de trabalho**. As pendências estão
 
 ## Sétimo semestre
 
-### Mecânica Analítica II {#sec-mecanica-analitica-ii}
+### Mecânica Analítica II (optativa) {#sec-mecanica-analitica-ii}
 
 Trata as transformações canônicas, a teoria de Hamilton-Jacobi e a introdução à
 teoria clássica de campos.
@@ -49,6 +49,51 @@ teoria clássica de campos.
 - Simetrias e leis de conservação para campos clássicos (teorema de Noether).
 - Aplicações: *a definir* (ver
   [Pontos em aberto](advanced-cycle.qmd#sec-pontos-abertos-ca)).
+:::
+
+### Relatividade Restrita {#sec-relatividade-restrita}
+
+Consolida, na forma covariante, a mecânica e o eletromagnetismo estudados até o 6º
+semestre.
+
+A disciplina vem depois de Física Moderna, Mecânica Analítica I e Eletromagnetismo I
+e II. Por isso não introduz a relatividade a partir da relatividade galileana: parte
+dos postulados e da geometria do espaço-tempo de Minkowski e reescreve na forma
+tensorial o que o estudante já conhece. O efeito Compton, os potenciais retardados e
+o teorema de Poynting voltam aqui na forma covariante.
+
+::: {.ementa}
+**Ementa** (60 h)
+
+**1. Espaço-tempo e formalismo tensorial**
+
+- Postulados da relatividade restrita e transformações de Lorentz como
+  isometrias do espaço-tempo de Minkowski: intervalo, tempo próprio, cones de
+  luz e causalidade.
+- Quadrivetores e tensores: métrica, índices contravariantes e covariantes,
+  álgebra e cálculo tensorial no espaço-tempo plano; o grupo de Lorentz
+  (rotações e transformações de velocidade).
+
+**2. Mecânica relativística**
+
+- Quadrivelocidade, quadrimomento e relação energia-momento; colisões e
+  decaimentos; o efeito Compton revisto.
+- Princípio variacional para a partícula livre e para a partícula carregada no
+  campo eletromagnético.
+
+**3. Eletromagnetismo covariante**
+
+- Quadripotencial, quadricorrente e tensor eletromagnético; transformação dos
+  campos; equações de Maxwell e equação da continuidade na forma covariante.
+- Calibre de Lorenz e potenciais retardados na forma covariante; campos de uma
+  carga em movimento uniforme e de uma carga acelerada; radiação.
+- Tensor energia-momento do campo eletromagnético; teorema de Poynting e
+  conservação do momento como leis de conservação covariantes.
+- Óptica relativística: efeito Doppler e aberração.
+
+**4. Além da relatividade restrita**
+
+- Referenciais acelerados e princípio da equivalência.
 :::
 
 ### Mecânica Quântica I {#sec-mecanica-quantica-i}
@@ -101,6 +146,18 @@ ensembles clássicos e na estatística quântica.
 - Gases ideais quânticos de bósons e férmions.
 - Radiação de corpo negro, gás de fótons e gás de elétrons livres.
 - Modelo de Debye para o calor específico dos sólidos.
+:::
+
+### Tópicos Especiais em Física I {#sec-topicos-especiais-i}
+
+Disciplina obrigatória de conteúdo variável, no 7º semestre. Não há relação fixa de
+disciplinas: a cada ano a chefia do Departamento define a disciplina ofertada como
+Tópicos Especiais em Física I.
+
+::: {.ementa}
+**Ementa** (60 h)
+
+*[PENDENTE] Conteúdo variável, definido a cada ano pela chefia do Departamento.*
 :::
 
 ### Demais disciplinas do sétimo semestre
@@ -164,6 +221,18 @@ rede e a estrutura de bandas eletrônica.
 - Estrutura de bandas.
 - Modelos de ligação forte (*tight-binding*).
 - Metais, isolantes e semicondutores.
+:::
+
+### Tópicos Especiais em Física II {#sec-topicos-especiais-ii}
+
+Disciplina obrigatória de conteúdo variável, no 8º semestre. Não há relação fixa de
+disciplinas: a cada ano a chefia do Departamento define a disciplina ofertada como
+Tópicos Especiais em Física II.
+
+::: {.ementa}
+**Ementa** (60 h)
+
+*[PENDENTE] Conteúdo variável, definido a cada ano pela chefia do Departamento.*
 :::
 
 ### Demais disciplinas do oitavo semestre

@@ -7,7 +7,7 @@ nova ou alterada entra aqui primeiro e depois é transcrita para a página do an
 ## Organização
 
 - `courses/`: uma nota por disciplina da proposta. O nome do arquivo começa pelo
-  semestre (`s1-` a `s8-`).
+  semestre (`s1-` a `s8-`), ou por `opt-` quando é uma optativa sem semestre definido.
 - `curriculum-2023/`: uma nota por disciplina do currículo vigente (2023), com ementa,
   carga horária e pré-requisitos, transcritas de `support_docs/curriculum-2023/`.
 - `planning/`: planos de trabalho que não são ementas.
@@ -34,11 +34,17 @@ nova ou alterada entra aqui primeiro e depois é transcrita para a página do an
 - **Carga horária**: horas totais. As disciplinas de Prática têm 30 h (15 h em cada uma das
   Práticas bimestrais de Física Geral IIa e IIb).
 - **Semestre**: semestre do curso e ano entre parênteses; bimestre quando a disciplina é
-  bimestral.
+  bimestral. Para uma optativa, o semestre sugerido.
+- **Modalidade**: só nas optativas (`optativa`); as demais são obrigatórias.
 - **Situação**: *proposta do NDE*; *ementa incompleta*; *ementa a definir pelo NDE*;
-  *proposta de roteiros, pendente de aprovação pelo NDE*; *mantida do currículo vigente
-  (2023)*, quando a disciplina foi transposta sem alteração; ou *ementa sem fonte nas notas
-  do NDE*, quando a ementa foi escrita a partir do curso principal e ainda não foi revista.
+  *proposta de roteiros, pendente de aprovação pelo NDE*; *ementa variável, definida a cada ano
+  pela chefia do Departamento* (os Tópicos Especiais em Física); *ementa provisória (lista de
+  experimentos), pendente de aprovação pelo NDE*; *mantida do currículo vigente
+  (2023)*, quando a disciplina foi transposta sem alteração; ou *ementa provisória, a
+  detalhar*, quando a ementa de uma Prática é só o texto genérico e falta a lista de
+  exercícios.
+- **Pendências dentro das ementas**: uma linha que começa com `[PENDENTE]`, nas notas e nas
+  páginas de ementas (`grep -rn "\[PENDENTE\]" notes chapters`).
 - **Ementa**: um item por linha, cada um terminado em ponto. Uma ementa dividida em partes
   usa subtítulos `###` dentro da seção. Os laboratórios têm também `## Roteiros previstos`.
 - **Notas**: seção opcional; comentários, referências e decisões sobre a disciplina.
@@ -62,41 +68,47 @@ As notas do currículo de 2023 usam o mesmo formato, com o código no título e 
 | 2º | [Física Geral IIa](courses/s2-general-physics-2a.md) | 30 h | proposta do NDE |
 | 2º | [Física Geral IIb](courses/s2-general-physics-2b.md) | 30 h | proposta do NDE |
 | 2º | [Prática de Física Geral IIa](courses/s2-general-physics-2a-practice.md) | 15 h | proposta do NDE |
-| 2º | [Prática de Física Geral IIb](courses/s2-general-physics-2b-practice.md) | 15 h | ementa sem fonte nas notas do NDE (escrita a partir da ementa do curso principal), pendente de revisão |
+| 2º | [Prática de Física Geral IIb](courses/s2-general-physics-2b-practice.md) | 15 h | ementa provisória, a detalhar |
 | 2º | [Laboratório de Física Geral II](courses/s2-general-physics-2-lab.md) | 60 h | proposta do NDE |
 | 3º | [Cálculo III](courses/s3-calculus-3.md) | 60 h | proposta do NDE |
-| 3º | [Práticas de Cálculo III](courses/s3-calculus-3-practice.md) | 30 h | ementa sem fonte nas notas do NDE (escrita a partir da ementa do curso principal), pendente de revisão |
+| 3º | [Práticas de Cálculo III](courses/s3-calculus-3-practice.md) | 30 h | ementa provisória, a detalhar |
 | 3º | [Computação para Física](courses/s3-computing-for-physics.md) | 60 h | proposta do NDE |
 | 3º | [Física Geral III](courses/s3-general-physics-3.md) | 60 h | proposta do NDE |
-| 3º | [Prática de Física Geral III](courses/s3-general-physics-3-practice.md) | 30 h | ementa sem fonte nas notas do NDE (escrita a partir da ementa do curso principal), pendente de revisão |
+| 3º | [Prática de Física Geral III](courses/s3-general-physics-3-practice.md) | 30 h | ementa provisória, a detalhar |
 | 3º | [Laboratório de Física Geral III](courses/s3-general-physics-3-lab.md) | 60 h | proposta de roteiros, pendente de aprovação pelo NDE |
 | 3º | [Métodos de Variáveis Complexas para a Física](courses/s3-complex-variables.md) | 60 h | proposta do NDE |
 | 4º | [Cálculo IV](courses/s4-calculus-4.md) | 60 h | proposta do NDE |
-| 4º | [Práticas de Cálculo IV](courses/s4-calculus-4-practice.md) | 30 h | ementa sem fonte nas notas do NDE (escrita a partir da ementa do curso principal), pendente de revisão |
+| 4º | [Práticas de Cálculo IV](courses/s4-calculus-4-practice.md) | 30 h | ementa provisória, a detalhar |
 | 4º | [Física Geral IV](courses/s4-general-physics-4.md) | 60 h | proposta do NDE |
-| 4º | [Prática de Física Geral IV](courses/s4-general-physics-4-practice.md) | 30 h | ementa sem fonte nas notas do NDE (escrita a partir da ementa do curso principal), pendente de revisão |
+| 4º | [Prática de Física Geral IV](courses/s4-general-physics-4-practice.md) | 30 h | ementa provisória, a detalhar |
 | 4º | [Laboratório de Física Geral IV](courses/s4-general-physics-4-lab.md) | 60 h | proposta de roteiros, pendente de aprovação pelo NDE |
 | 4º | [Física Matemática I](courses/s4-mathematical-physics-1.md) | 60 h | proposta do NDE |
 | 5º | [Mecânica Geral](courses/s5-general-mechanics.md) | 60 h | proposta do NDE |
 | 5º | [Eletromagnetismo I](courses/s5-electromagnetism-1.md) | 60 h | proposta do NDE |
-| 5º | [Relatividade Restrita](courses/s5-special-relativity.md) | 60 h | proposta do NDE |
 | 5º | [Física Moderna](courses/s5-modern-physics.md) | 60 h | proposta do NDE |
-| 5º | [Laboratório de Física Moderna I](courses/s5-modern-physics-lab-1.md) | 60 h | ementa a definir pelo NDE |
+| 5º | [Laboratório de Física Moderna I](courses/s5-modern-physics-lab-1.md) | 60 h | ementa provisória (lista de experimentos), pendente de aprovação pelo NDE |
 | 5º | [Física Matemática II](courses/s5-mathematical-physics-2.md) | 60 h | proposta do NDE |
 | 6º | [Mecânica Analítica I](courses/s6-analytical-mechanics-1.md) | 60 h | proposta do NDE |
 | 6º | [Eletromagnetismo II](courses/s6-electromagnetism-2.md) | 60 h | proposta do NDE |
 | 6º | [Termodinâmica](courses/s6-thermodynamics.md) | 60 h | proposta do NDE |
-| 6º | [Laboratório de Física Moderna II](courses/s6-modern-physics-lab-2.md) | 60 h | ementa a definir pelo NDE |
+| 6º | [Laboratório de Física Moderna II](courses/s6-modern-physics-lab-2.md) | 60 h | ementa provisória (lista de experimentos), pendente de aprovação pelo NDE |
 | 6º | [Física Matemática III](courses/s6-mathematical-physics-3.md) | 60 h | ementa incompleta, em elaboração pelo NDE |
 | 7º | [Mecânica Analítica II](courses/s7-analytical-mechanics-2.md) | 60 h | proposta do NDE |
 | 7º | [Mecânica Quântica I](courses/s7-quantum-mechanics-1.md) | 60 h | proposta do NDE |
 | 7º | [Mecânica Estatística](courses/s7-statistical-mechanics.md) | 60 h | proposta do NDE |
+| 7º | [Relatividade Restrita](courses/s7-special-relativity.md) | 60 h | proposta do NDE |
+| 7º | [Tópicos Especiais em Física I](courses/s7-special-topics-1.md) | 60 h | ementa variável, definida a cada ano pela chefia do Departamento |
 | 7º e 8º (anual) | [Trabalho de Conclusão de Curso](courses/s7-undergraduate-thesis.md) | 180 h | mantida do currículo vigente (2023) |
 | 8º | [Mecânica Quântica II](courses/s8-quantum-mechanics-2.md) | 60 h | proposta do NDE |
 | 8º | [Introdução à Física do Estado Sólido](courses/s8-solid-state-physics.md) | 60 h | proposta do NDE |
+| 8º | [Tópicos Especiais em Física II](courses/s8-special-topics-2.md) | 60 h | ementa variável, definida a cada ano pela chefia do Departamento |
 
-Ainda sem nota: Introdução à Física Nuclear, Evolução dos Conceitos e Teorias da Física e
-Introdução às Técnicas de Ensino e Pesquisa em Física (ver as notas de 2023).
+Optativas: Física Matemática III, Mecânica Analítica II, Introdução à Física Nuclear (sem
+nota) e [Teoria Clássica de Campos](courses/opt-classical-field-theory.md).
+
+Ainda sem nota: Evolução dos Conceitos e Teorias da Física e Introdução às Técnicas de
+Ensino e Pesquisa em Física (ver as notas de 2023). Introdução à Física Nuclear passa a
+ser optativa e também não tem nota.
 
 ## Currículo vigente (2023)
 

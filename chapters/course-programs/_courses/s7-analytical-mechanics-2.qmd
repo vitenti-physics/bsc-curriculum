@@ -2,6 +2,8 @@
 
 **Status:** rascunho.
 
+**Modalidade:** optativa.
+
 Conclui a sequência de Mecânica com o formalismo hamiltoniano introduzido em
 [Mecânica Analítica I](semester-6.qmd#mecânica-analítica-i). As **transformações
 canônicas** mudam as coordenadas e os momentos preservando a forma das equações de

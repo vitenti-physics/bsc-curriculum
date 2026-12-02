@@ -1,21 +1,40 @@
 # Relatividade Restrita
 
 - Carga horária: 60 h
-- Semestre: 5º (3º ano)
+- Semestre: 7º (4º ano)
 - Situação: proposta do NDE
 
 ## Ementa
 
-### Parte 1: formalismo
+### 1. Espaço-tempo e formalismo tensorial
 
-- Princípio da relatividade clássica: referenciais inerciais; transformações de Galileu; incompatibilidade entre a mecânica clássica e as equações de Maxwell; a luz como onda no éter; o experimento de Michelson-Morley.
-- Postulados da relatividade restrita: finitude e invariância da velocidade da luz; relatividade da simultaneidade; transformações de Lorentz; composição relativística de velocidades; dilatação temporal; contração espacial; pseudo-paradoxos da relatividade.
-- Formulação geométrica da relatividade restrita: espaço-tempo de Minkowski; intervalo espaço-temporal; tempo próprio; métrica de Minkowski; noção de linha-mundo; cones de luz; diagramas de espaço-tempo.
-- Vetores e tensores no espaço-tempo de Minkowski: quadrivetores; métrica e levantamento e abaixamento de índices; produto tensorial; álgebra tensorial (soma, produto, contração, simetrização e antissimetrização); tensores constantes.
-- Cálculo tensorial no espaço-tempo de Minkowski: derivadas de campos tensoriais; quadrigradiente; operadores divergente e d'Alembertiano; equações covariantes em espaço-tempo plano.
+- Postulados da relatividade restrita e transformações de Lorentz como isometrias do espaço-tempo de Minkowski: intervalo, tempo próprio, cones de luz e causalidade.
+- Quadrivetores e tensores: métrica, índices contravariantes e covariantes, álgebra e cálculo tensorial no espaço-tempo plano; o grupo de Lorentz (rotações e transformações de velocidade).
 
-### Parte 2: aplicações
+### 2. Mecânica relativística
 
-- Dinâmica relativística: massa de repouso; quadrivelocidade, quadriaceleração e quadrimomento; relação energia-momento; conservação relativística de energia, momento linear e momento angular; colisões relativísticas; força de Lorentz; movimento de partículas relativísticas; introdução ao princípio variacional para a partícula livre.
-- Óptica relativística: vetores nulos; efeito Doppler relativístico; transformação relativística do ângulo sólido; aberração da luz; aplicações.
-- Formulação covariante do eletromagnetismo: quadripotencial e quadricorrente; tensor eletromagnético; transformação dos campos elétrico e magnético; equações de Maxwell em forma covariante; tensor energia-momento do campo eletromagnético; leis de conservação; campos produzidos por partículas em movimento uniforme.
+- Quadrivelocidade, quadrimomento e relação energia-momento; colisões e decaimentos; o efeito Compton revisto.
+- Princípio variacional para a partícula livre e para a partícula carregada no campo eletromagnético.
+
+### 3. Eletromagnetismo covariante
+
+- Quadripotencial, quadricorrente e tensor eletromagnético; transformação dos campos; equações de Maxwell e equação da continuidade na forma covariante.
+- Calibre de Lorenz e potenciais retardados na forma covariante; campos de uma carga em movimento uniforme e de uma carga acelerada; radiação.
+- Tensor energia-momento do campo eletromagnético; teorema de Poynting e conservação do momento como leis de conservação covariantes.
+- Óptica relativística: efeito Doppler e aberração.
+
+### 4. Além da relatividade restrita
+
+- Referenciais acelerados e princípio da equivalência.
+
+## Notas
+
+- No 7º semestre, como 2FIS108 no currículo de 2023. Física Moderna (5º) e Eletromagnetismo
+  II (6º) vêm antes e precisam tratar o que usam da relatividade (ver as notas dessas
+  disciplinas).
+- Ementa reformulada em 2026-11-25 para o 7º semestre: a disciplina vem depois de Física
+  Moderna, Mecânica Analítica I e Eletromagnetismo I e II e consolida esses conteúdos na
+  forma covariante. A versão do 5º semestre introduzia a relatividade a partir da
+  relatividade galileana e do experimento de Michelson-Morley.
+- Os tópicos retomados (efeito Compton, potenciais retardados, teorema de Poynting) são
+  repetições intencionais, na forma covariante.

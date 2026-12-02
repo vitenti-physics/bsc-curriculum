@@ -23,3 +23,8 @@
 - Compostos carbonílicos.
 - Compostos aromáticos.
 - Isomeria.
+
+## Notas
+
+- Não fará parte do novo PPC (registrado em 2026-11-11). O estudante pode ser orientado a
+  cursar uma disciplina de Química de outro curso.

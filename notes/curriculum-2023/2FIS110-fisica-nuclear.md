@@ -21,3 +21,7 @@
 - Decaimento alfa.
 - Estudo de caso.
 - Trabalho de Campo.
+
+## Notas
+
+- Passa a ser uma das optativas do novo PPC (registrado em 2026-11-11).

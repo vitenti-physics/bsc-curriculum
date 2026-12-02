@@ -58,57 +58,12 @@ campos na matéria.
   campo auxiliar $\mathbf{H}$; meios lineares e não lineares.
 :::
 
-### Relatividade Restrita {#sec-relatividade-restrita}
-
-Reconstrói a cinemática a partir dos postulados de Einstein e introduz o
-espaço-tempo de Minkowski e o cálculo tensorial, aplicados à dinâmica
-relativística e à formulação covariante do eletromagnetismo.
-
-::: {.ementa}
-**Ementa** (60 h)
-
-**1. Formalismo**
-
-- Princípio da relatividade clássica: referenciais inerciais; transformações de
-  Galileu; incompatibilidade entre a mecânica clássica e as equações de Maxwell;
-  a luz como onda no éter; o experimento de Michelson-Morley.
-- Postulados da relatividade restrita: finitude e invariância da velocidade da
-  luz; relatividade da simultaneidade; transformações de Lorentz; composição
-  relativística de velocidades; dilatação temporal; contração espacial;
-  pseudo-paradoxos da relatividade.
-- Formulação geométrica: espaço-tempo de Minkowski; intervalo espaço-temporal;
-  tempo próprio; métrica de Minkowski; linha-mundo; cones de luz; diagramas de
-  espaço-tempo.
-- Vetores e tensores no espaço-tempo de Minkowski: quadrivetores; métrica e
-  levantamento/abaixamento de índices; produto tensorial; álgebra tensorial
-  (soma, produto, contração, simetrização e antissimetrização); tensores
-  constantes.
-- Cálculo tensorial no espaço-tempo de Minkowski: derivadas de campos
-  tensoriais; quadri-gradiente; operadores divergente e d'Alembertiano; equações
-  covariantes em espaço-tempo plano.
-
-**2. Aplicações**
-
-- Dinâmica relativística: massa de repouso; quadrivelocidade, quadriaceleração e
-  quadrimomento; relação energia-momento; conservação relativística de energia,
-  momento linear e momento angular; colisões relativísticas; força de Lorentz;
-  movimento de partículas relativísticas; introdução ao princípio variacional
-  para a partícula livre.
-- Óptica relativística: vetores nulos; efeito Doppler relativístico;
-  transformação relativística do ângulo sólido; aberração da luz; aplicações.
-- Formulação covariante do eletromagnetismo: quadripotencial e quadricorrente;
-  tensor eletromagnético; transformação dos campos elétrico e magnético; equações
-  de Maxwell em forma covariante; tensor energia-momento do campo
-  eletromagnético; leis de conservação; campos produzidos por partículas em
-  movimento uniforme.
-:::
-
 ### Física Moderna {#sec-fisica-moderna}
 
 Apresenta os resultados experimentais que levaram à teoria quântica, as primeiras
 respostas teóricas a eles e a equação de Schrödinger em uma dimensão. Unifica as
 antigas Física Moderna I A e I B (2FIS099 e 2FIS100); a parte de relatividade de
-Física Moderna I A passou para [Relatividade Restrita](#sec-relatividade-restrita).
+Física Moderna I A passou para [Relatividade Restrita](advanced-cycle-year4.qmd#sec-relatividade-restrita), no 7º semestre.
 
 ::: {.ementa}
 **Ementa** (60 h)
@@ -137,9 +92,27 @@ Física Moderna I A passou para [Relatividade Restrita](#sec-relatividade-restri
 
 ### Laboratório de Física Moderna I {#sec-lab-fisica-moderna-i}
 
-**Ementa a definir pelo NDE.** Primeira parte, com 60 h, do laboratório de física
-moderna (no currículo vigente, a disciplina anual 2FIS098, de 120 h), com os
-experimentos que acompanham [Física Moderna](#sec-fisica-moderna).
+Primeira parte, com 60 h, do laboratório de física moderna (no currículo vigente,
+a disciplina anual 2FIS098, de 120 h), com os experimentos que acompanham
+[Física Moderna](#sec-fisica-moderna).
+
+::: {.ementa}
+**Ementa (provisória)** (60 h)
+
+Experimentos que acompanham os tópicos de Física Moderna:
+
+- Radiação térmica: leis de Stefan-Boltzmann e de Wien com uma lâmpada de
+  filamento.
+- Efeito fotoelétrico: determinação da constante de Planck.
+- Razão carga/massa do elétron (bobinas de Helmholtz).
+- Experimento de Millikan: quantização da carga elétrica.
+- Espectros atômicos: série de Balmer do hidrogênio e constante de Rydberg
+  (espectrômetro de rede de difração).
+- Experimento de Franck-Hertz: níveis discretos de energia do átomo.
+- Difração de elétrons: comprimento de onda de De Broglie.
+
+*[PENDENTE] Verificar quais experimentos o Departamento tem condições de montar e aprovar a lista.*
+:::
 
 ### Física Matemática II {#sec-fisica-matematica-ii}
 
@@ -241,11 +214,29 @@ Constrói a termodinâmica a partir de postulados sobre a entropia.
 
 ### Laboratório de Física Moderna II {#sec-lab-fisica-moderna-ii}
 
-**Ementa a definir pelo NDE.** Segunda parte, com 60 h, do laboratório de física
-moderna; candidatos: experimentos de física do estado sólido e de física nuclear,
-incluídos na ementa vigente de 2FIS098.
+Segunda parte, com 60 h, do laboratório de física moderna, com experimentos de
+física atômica, de física do estado sólido e de física nuclear, como na ementa
+vigente de 2FIS098.
 
-### Física Matemática III {#sec-fisica-matematica-iii}
+::: {.ementa}
+**Ementa (provisória)** (60 h)
+
+- Efeito Zeeman.
+- Difração de raios X: lei de Bragg e estrutura cristalina.
+- Resistividade de metais e de semicondutores em função da temperatura; largura
+  da banda proibida.
+- Efeito Hall em semicondutores: densidade e sinal dos portadores de carga.
+- Curva característica de diodos emissores de luz: estimativa da constante de
+  Planck.
+- Contador Geiger-Müller: estatística das contagens (distribuição de Poisson) e
+  radiação de fundo.
+- Absorção de radiação beta e gama na matéria; lei do inverso do quadrado da
+  distância.
+
+*[PENDENTE] Verificar quais experimentos o Departamento tem condições de montar, em particular as fontes radioativas, e aprovar a lista.*
+:::
+
+### Física Matemática III (optativa) {#sec-fisica-matematica-iii}
 
 Continua Física Matemática II com a geometria diferencial e os grupos de Lie.
 

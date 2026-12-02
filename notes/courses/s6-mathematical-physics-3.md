@@ -2,6 +2,7 @@
 
 - Carga horária: 60 h
 - Semestre: 6º (3º ano)
+- Modalidade: optativa
 - Situação: ementa incompleta, em elaboração pelo NDE
 
 ## Ementa

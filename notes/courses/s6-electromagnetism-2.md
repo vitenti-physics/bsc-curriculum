@@ -16,3 +16,9 @@
 - Dispersão óptica nos materiais.
 - Potenciais retardados.
 - Radiação de sistemas simples.
+
+## Notas
+
+- Os potenciais retardados usam a causalidade (velocidade finita de propagação). Com
+  Relatividade Restrita no 7º semestre, o argumento é feito aqui; Relatividade Restrita
+  o retoma na formulação covariante.

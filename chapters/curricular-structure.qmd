@@ -30,7 +30,10 @@ O curso é organizado em **dois blocos**:
    que permitem ao estudante aprofundar-se em temas de seu interesse. O plano
    não adota ênfases (trajetórias fechadas de aprofundamento): as obrigatórias
    do ciclo avançado são as mesmas para todos os estudantes, e a escolha do
-   estudante se dá entre as optativas, cuja relação o NDE ainda vai definir.
+   estudante se dá entre as optativas, disciplinas ofertadas regularmente das quais
+   ele escolhe um subconjunto. No 4º ano há também duas disciplinas de Tópicos
+   Especiais em Física, obrigatórias e sem relação fixa: a cada ano a chefia do Departamento define as
+   duas ofertadas.
    Ver [Ciclo Avançado](advanced-cycle.qmd).
 
 ## Por que um núcleo comum

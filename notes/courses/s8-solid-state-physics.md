@@ -37,8 +37,7 @@
 
 - Corresponde a 2FIS114 do currículo de 2023 (4ª série, 2º semestre, 60 h); ver
   `notes/curriculum-2023/2FIS114-fisica-estado-solido.md`.
-- A alocação no 8º semestre é uma proposta de trabalho; falta o NDE decidir se a
-  disciplina é obrigatória ou optativa.
+- A alocação no 8º semestre é uma proposta de trabalho.
 - Usa a quantização e os sistemas de muitas partículas de Mecânica Quântica I (7º), as
   estatísticas quânticas de Mecânica Estatística (7º) e a teoria clássica de campos de
   Mecânica Analítica II (7º, campo de deslocamentos).

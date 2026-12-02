@@ -6,7 +6,7 @@ title: "Grade Horária"
 ## Grade preliminar
 A grade do núcleo comum segue a *Planilha de horários* (2024-2) e supõe 60 h para
 os Laboratórios de Física Geral III e IV, cujos roteiros ainda estão em discussão
-(ver [Pontos em aberto](common-core.qmd#sec-pontos-abertos)). O total do ciclo
+(ver [Segundo Ano](common-core-year2.qmd)). O total do ciclo
 avançado depende das disciplinas ainda a definir
 (ver [Pontos em aberto](advanced-cycle.qmd#sec-pontos-abertos-ca)).
 :::
@@ -74,7 +74,6 @@ disciplinas obrigatórias e as optativas forem definidas.
 |---|:--:|:--:|
 | Mecânica Geral | 5º | 60 h |
 | Eletromagnetismo I | 5º | 60 h |
-| Relatividade Restrita | 5º | 60 h |
 | Física Moderna | 5º | 60 h |
 | Laboratório de Física Moderna I | 5º | 60 h |
 | Física Matemática II | 5º | 60 h |
@@ -82,16 +81,17 @@ disciplinas obrigatórias e as optativas forem definidas.
 | Eletromagnetismo II | 6º | 60 h |
 | Termodinâmica | 6º | 60 h |
 | Laboratório de Física Moderna II | 6º | 60 h |
-| Física Matemática III | 6º | 60 h |
-| Mecânica Analítica II | 7º | 60 h |
 | Mecânica Quântica I | 7º | 60 h |
 | Mecânica Estatística | 7º | 60 h |
+| Relatividade Restrita | 7º | 60 h |
+| Tópicos Especiais em Física I⁸ | 7º | 60 h |
 | Mecânica Quântica II | 8º | 60 h |
 | Introdução à Física do Estado Sólido | 8º | 60 h |
+| Tópicos Especiais em Física II⁸ | 8º | 60 h |
 | Trabalho de Conclusão de Curso⁴ | 7º e 8º (anual) | 180 h |
 | **Subtotal definido** | | **1140 h** |
 | Demais disciplinas obrigatórias | 5º a 8º | a definir |
-| Optativas⁶ (4 × 60 h) | 5º a 8º | 240 h |
+| Optativas⁶ (3 × 60 h) | 5º a 8º | 180 h |
 | **Total do ciclo avançado** | | **a definir** |
 
 ### Total do curso
@@ -111,10 +111,10 @@ arredondada para a hora inteira.
 | Componente | Carga horária |
 |---|:--:|
 | Disciplinas obrigatórias e TCC (núcleo comum e ciclo avançado) | 2400 h definidas |
-| Optativas⁶ (4 × 60 h) | 240 h |
+| Optativas⁶ (3 × 60 h) | 180 h |
 | Atividades acadêmicas complementares⁵ | 60 h |
 | AEX (no mínimo 10% do total, múltiplo de 30 h) | 300 h com as cargas já definidas |
-| **Total do curso** | **a definir** (3000 h com as cargas já definidas) |
+| **Total do curso** | **a definir** (2940 h com as cargas já definidas) |
 
 : A carga de AEX passa ao múltiplo de 30 h seguinte a cada 270 h acrescentadas às demais componentes. {.striped}
 
@@ -166,32 +166,32 @@ reservados** para as disciplinas que o NDE ainda definirá, não horários livre
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
 | 08:20–10:00 | Mecânica Geral | Eletromagnetismo I | Mecânica Geral | Eletromagnetismo I | Lab. de Física Moderna I |
-| 10:15–11:55 | Relatividade Restrita | Física Moderna | Relatividade Restrita | Física Moderna | Lab. de Física Moderna I |
-| 14:00–15:40 | —² | Física Matemática II³ | —² | Física Matemática II³ | —² |
+| 10:15–11:55 | Física Matemática II | Física Moderna | Física Matemática II | Física Moderna | Lab. de Física Moderna I |
+| 14:00–15:40 | —² | —² | —² | —² | —² |
 
 ### 3º ano · 6º semestre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
 | 08:20–10:00 | Mecânica Analítica I | Termodinâmica | Mecânica Analítica I | Termodinâmica | Lab. de Física Moderna II |
-| 10:15–11:55 | Eletromagnetismo II | Física Matemática III³ | Eletromagnetismo II | Física Matemática III³ | Lab. de Física Moderna II |
+| 10:15–11:55 | Eletromagnetismo II | Optativa A (teórica ou experimental)⁷ | Eletromagnetismo II | Optativa A (teórica ou experimental)⁷ | Lab. de Física Moderna II |
 | 14:00–15:40 | —² | —² | —² | —² | —² |
 
 ### 4º ano · 7º semestre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
-| 08:20–10:00 | Mecânica Analítica II | Mecânica Quântica I | Mecânica Analítica II | Mecânica Quântica I | —² |
-| 10:15–11:55 | Mecânica Estatística³ | —² | Mecânica Estatística³ | —² | —² |
-| 14:00–15:40 | —² | —² | —² | —² | —² |
+| 08:20–10:00 | Relatividade Restrita | Mecânica Quântica I | Relatividade Restrita | Mecânica Quântica I | —² |
+| 10:15–11:55 | Optativa B (teórica ou experimental)⁷ | Mecânica Estatística³ | Optativa B (teórica ou experimental)⁷ | Mecânica Estatística³ | —² |
+| 14:00–15:40 | Tópicos Especiais em Física I⁸ | TCC⁴ | Tópicos Especiais em Física I⁸ | TCC⁴ | TCC⁴ |
 
 ### 4º ano · 8º semestre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
 | 08:20–10:00 | Mecânica Quântica II | Introdução à Física do Estado Sólido³ | Mecânica Quântica II | Introdução à Física do Estado Sólido³ | —² |
-| 10:15–11:55 | —² | —² | —² | —² | —² |
-| 14:00–15:40 | —² | —² | —² | —² | —² |
+| 10:15–11:55 | Tópicos Especiais em Física II⁸ | —² | Tópicos Especiais em Física II⁸ | —² | —² |
+| 14:00–15:40 | Optativa C (teórica ou experimental)⁷ | TCC⁴ | Optativa C (teórica ou experimental)⁷ | TCC⁴ | TCC⁴ |
 
 :::
 
@@ -205,12 +205,31 @@ necessitem.
 ³ Horário provisório, ocupando um horário antes reservado; a escolha do horário
 não foi discutida pelo NDE.
 
-⁴ Mantido do currículo vigente (2TCC314): 90 h teóricas e 90 h práticas, sem horário
-fixo na grade semanal.
+⁴ Trabalho de Conclusão de Curso, mantido do currículo vigente (2TCC314): 180 h no
+ano, 90 h teóricas e 90 h práticas. Na grade, três horários semanais do 7º e do 8º
+semestres (terça, quinta e sexta, 14:00 às 15:40), 90 h por semestre, ficam reservados
+ao TCC, para a orientação e o trabalho do estudante.
 
-⁵ Proposta: 60 h, que o estudante pode cumprir com uma disciplina eletiva de 60 h ou
-com qualquer combinação das demais atividades acadêmicas complementares (no currículo
-vigente, 50 h).
+⁵ Proposta: 60 h (no currículo vigente, 50 h). A forma de cumprimento ainda será
+definida pelo NDE; os Tópicos Especiais não contam como atividades acadêmicas complementares.
 
-⁶ Provisório: quatro optativas de 60 h; a relação de optativas ainda será definida
-pelo NDE.
+⁶ O Departamento oferta seis optativas por ano, três teóricas e três experimentais: duas
+no 1º semestre do ano letivo e quatro no 2º. O estudante cursa uma optativa por semestre
+do 6º ao 8º, chamadas aqui A, B e C (ver [Optativas e Tópicos
+Especiais](advanced-cycle.qmd#optativas-e-tópicos-especiais)).
+
+⁷ Horário de optativa, visto pelo estudante: no 6º semestre ele cursa a optativa A,
+no 7º a B e no 8º a C, cada uma teórica ou experimental. Horários: no 6º semestre,
+terça e quinta, 10:15 às 11:55; no 7º, segunda e quarta, 10:15 às 11:55; no 8º, segunda
+e quarta, 14:00 às 15:40. Nenhum coincide com as obrigatórias do semestre. As duas
+optativas do 1º semestre do ano letivo são ministradas no horário do 7º, em paralelo,
+em salas diferentes. As quatro do 2º semestre, cursadas pelos estudantes do 6º e do 8º,
+são divididas entre o horário do 6º e o do 8º, duas em cada; os dois
+horários estão livres nas duas grades, de modo que o estudante do 6º ou do 8º pode
+cursar duas optativas no mesmo semestre, por exemplo depois de uma reprovação.
+
+⁸ Tópicos Especiais em Física: disciplinas obrigatórias sem relação fixa; a cada ano a
+chefia do Departamento define as disciplinas ofertadas como Tópicos Especiais em Física
+I (7º semestre) e II (8º) (ver
+[Optativas e Tópicos Especiais](advanced-cycle.qmd#optativas-e-tópicos-especiais)). Os
+horários propostos não coincidem com as obrigatórias, com as optativas nem com o TCC.
