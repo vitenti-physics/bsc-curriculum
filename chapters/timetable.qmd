@@ -88,8 +88,9 @@ disciplinas obrigatórias e as optativas forem definidas.
 | Mecânica Quântica II | 8º | 60 h |
 | Introdução à Física do Estado Sólido | 8º | 60 h |
 | Tópicos Especiais em Física II⁸ | 8º | 60 h |
+| Seminários em Física, Tecnologia, Sociedade e Ambiente | 8º | 60 h |
 | Trabalho de Conclusão de Curso⁴ | 7º e 8º (anual) | 180 h |
-| **Subtotal definido** | | **1140 h** |
+| **Subtotal definido** | | **1200 h** |
 | Demais disciplinas obrigatórias | 5º a 8º | a definir |
 | Optativas⁶ (3 × 60 h) | 5º a 8º | 180 h |
 | **Total do ciclo avançado** | | **a definir** |
@@ -110,11 +111,11 @@ arredondada para a hora inteira.
 
 | Componente | Carga horária |
 |---|:--:|
-| Disciplinas obrigatórias e TCC (núcleo comum e ciclo avançado) | 2400 h definidas |
+| Disciplinas obrigatórias e TCC (núcleo comum e ciclo avançado) | 2460 h definidas |
 | Optativas⁶ (3 × 60 h) | 180 h |
 | Atividades acadêmicas complementares⁵ | 60 h |
 | AEX (no mínimo 10% do total, múltiplo de 30 h) | 300 h com as cargas já definidas |
-| **Total do curso** | **a definir** (2940 h com as cargas já definidas) |
+| **Total do curso** | **a definir** (3000 h com as cargas já definidas) |
 
 : A carga de AEX passa ao múltiplo de 30 h seguinte a cada 270 h acrescentadas às demais componentes. {.striped}
 
@@ -189,8 +190,8 @@ reservados** para as disciplinas que o NDE ainda definirá, não horários livre
 
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
 |---|---|---|---|---|---|
-| 08:20–10:00 | Mecânica Quântica II | Introdução à Física do Estado Sólido³ | Mecânica Quântica II | Introdução à Física do Estado Sólido³ | —² |
-| 10:15–11:55 | Tópicos Especiais em Física II⁸ | —² | Tópicos Especiais em Física II⁸ | —² | —² |
+| 08:20–10:00 | Mecânica Quântica II | Introdução à Física do Estado Sólido³ | Mecânica Quântica II | Introdução à Física do Estado Sólido³ | Seminários em Física, Tecnologia, Sociedade e Ambiente |
+| 10:15–11:55 | Tópicos Especiais em Física II⁸ | —² | Tópicos Especiais em Física II⁸ | —² | Seminários em Física, Tecnologia, Sociedade e Ambiente |
 | 14:00–15:40 | Optativa C (teórica ou experimental)⁷ | TCC⁴ | Optativa C (teórica ou experimental)⁷ | TCC⁴ | TCC⁴ |
 
 :::

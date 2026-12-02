@@ -90,12 +90,9 @@ Além das obrigatórias, o curso tem dois tipos de disciplinas:
 
 ## Disciplinas ainda não alocadas
 
-Além das sequências acima, a formação obrigatória hoje ofertada pelo
-Departamento inclui disciplinas que o NDE ainda vai manter como obrigatórias,
-converter em optativas ou reorganizar:
-
-- **Evolução dos Conceitos e Teorias da Física** (2FIS113) e **Introdução às
-  Técnicas de Ensino e Pesquisa em Física** (2FIS107).
+**Evolução dos Conceitos e Teorias da Física** (2FIS113) e **Introdução às Técnicas
+de Ensino e Pesquisa em Física** (2FIS107) são substituídas por
+[Seminários em Física, Tecnologia, Sociedade e Ambiente](advanced-cycle-year4.qmd#sec-seminarios-ctsa), no 8º semestre.
 
 **Introdução à Física Nuclear** (2FIS110) passa a ser uma das
 [optativas](#optativas-e-tópicos-especiais).

@@ -235,6 +235,31 @@ Tópicos Especiais em Física II.
 *[PENDENTE] Conteúdo variável, definido a cada ano pela chefia do Departamento.*
 :::
 
+### Seminários em Física, Tecnologia, Sociedade e Ambiente {#sec-seminarios-ctsa}
+
+Seminários de profissionais convidados sobre a Física e suas relações com a tecnologia,
+a sociedade e o ambiente, seguidos de debate. Contém os conteúdos exigidos por lei:
+direitos humanos, relações étnico-raciais e história e cultura afro-brasileira, africana
+e indígena, e educação ambiental.
+
+::: {.ementa}
+**Ementa** (60 h)
+
+Seminários de profissionais convidados sobre:
+
+- A Física como atividade humana: história, filosofia e ética da ciência.
+- Física, energia, clima e sustentabilidade socioambiental.
+- Direitos humanos, diversidade e inclusão na ciência e na atividade
+  profissional.
+- Educação das relações étnico-raciais; história e cultura afro-brasileira,
+  africana e indígena, e as contribuições desses povos à ciência e à tecnologia.
+- Ciência, tecnologia e inovação: a Física na indústria, na saúde e em outras
+  áreas de atuação.
+- Política científica, divulgação científica e a Física nos meios de
+  comunicação.
+- Atuação profissional do bacharel em Física.
+:::
+
 ### Demais disciplinas do oitavo semestre
 
 **A definir pelo NDE.**
