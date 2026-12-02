@@ -8,6 +8,9 @@
 
 Experimentos de óptica física acompanhando os tópicos de Física Geral IV.
 
+[PENDENTE] Aprovação dos roteiros previstos pelo NDE e desenvolvimento dos roteiros de
+interferência e de ondas eletromagnéticas, que não existem na coleção de 2010.
+
 ## Roteiros previstos
 
 - Difração da luz: difração por fenda simples, fenda dupla e rede de difração; medida de

@@ -33,12 +33,11 @@ e os teoremas de Green, Gauss e Stokes.
 Prática de Cálculo III.
 
 ::: {.ementa}
-**Ementa**
+**Ementa** (provisória)
 
-- Exercícios e problemas sobre campos vetoriais e integrais de linha.
-- Exercícios sobre integrais de superfície, fluxo e os teoremas de Green, Gauss e
-  Stokes.
-- Aplicações físicas (campos conservativos, equação da continuidade).
+- Exercícios relacionados aos tópicos de Cálculo III.
+
+*[PENDENTE] Detalhar a lista de exercícios por tópico, como em Práticas de Cálculo I.*
 :::
 
 ### Computação para Física
@@ -93,25 +92,16 @@ analítica; o formalismo de Maxwell é desenvolvido em Física Geral IV.
 Prática de Física Geral III.
 
 ::: {.ementa}
-**Ementa**
+**Ementa** (provisória)
 
-- Exercícios e problemas sobre lei de Coulomb, campo elétrico, lei de Gauss e
-  potencial elétrico.
-- Exercícios sobre capacitores, corrente, resistência e circuitos de corrente
-  contínua.
-- Exercícios sobre campo magnético, indução e circuitos de corrente alternada.
+- Exercícios relacionados aos tópicos de Física Geral III.
+
+*[PENDENTE] Detalhar a lista de exercícios por tópico, como em Práticas de Cálculo I.*
 :::
 
 ### Laboratório de Física Geral III
 
 Experimentos de eletromagnetismo que acompanham Física Geral III.
-
-::: {.callout-important}
-## Roteiros propostos, pendentes de aprovação pelo NDE
-Os roteiros abaixo foram tirados dos blocos *EDC* e *EAC* da coleção de roteiros
-existente (`support_docs/lab-scripts/lab-2-2010`) e ajustados à ementa de Física Geral III.
-Ver [Pontos em aberto](common-core.qmd#sec-pontos-abertos).
-:::
 
 ::: {.ementa}
 **Ementa (proposta)**
@@ -129,6 +119,8 @@ Experimentos de eletromagnetismo acompanhando os tópicos de Física Geral III.
 - **Corrente alternada:** medidas elétricas em corrente alternada (uso do
   osciloscópio); circuitos simples em CA (resistor, capacitor e indutor); filtros
   RC, RL e RLC ressonante; circuitos retificadores (diodo).
+
+*[PENDENTE] Aprovação dos roteiros previstos pelo NDE. Os roteiros vêm dos blocos EDC e EAC da coleção de 2010 (`support_docs/lab-scripts/lab-2-2010`).*
 :::
 
 ### Métodos de Variáveis Complexas para a Física
@@ -172,12 +164,11 @@ soluções em séries de potências.
 Prática de Cálculo IV.
 
 ::: {.ementa}
-**Ementa**
+**Ementa** (provisória)
 
-- Exercícios sobre sequências, séries e critérios de convergência.
-- Exercícios sobre séries de potências.
-- Resolução de equações diferenciais ordinárias de primeira e segunda ordem e
-  suas aplicações.
+- Exercícios relacionados aos tópicos de Cálculo IV.
+
+*[PENDENTE] Detalhar a lista de exercícios por tópico, como em Práticas de Cálculo I.*
 :::
 
 ### Física Geral IV
@@ -205,24 +196,16 @@ luz.
 Prática de Física Geral IV.
 
 ::: {.ementa}
-**Ementa**
+**Ementa** (provisória)
 
-- Exercícios sobre a revisão de cálculo vetorial e as equações de Maxwell.
-- Exercícios sobre oscilações e ondas eletromagnéticas.
-- Problemas de polarização, interferência e difração da luz.
+- Exercícios relacionados aos tópicos de Física Geral IV.
+
+*[PENDENTE] Detalhar a lista de exercícios por tópico, como em Práticas de Cálculo I.*
 :::
 
 ### Laboratório de Física Geral IV
 
 Experimentos de **óptica física** que acompanham Física Geral IV.
-
-::: {.callout-important}
-## Roteiros propostos, pendentes de aprovação pelo NDE
-Os roteiros de difração e de polarização foram tirados dos roteiros *OPT* da
-coleção existente (`support_docs/lab-scripts/lab-2-2010`). Os de interferência e de ondas
-eletromagnéticas não existem na coleção e precisam ser desenvolvidos. Ver
-[Pontos em aberto](common-core.qmd#sec-pontos-abertos).
-:::
 
 ::: {.ementa}
 **Ementa (proposta)**
@@ -240,6 +223,8 @@ Experimentos de óptica física acompanhando os tópicos de Física Geral IV.
   fenda dupla com medida de comprimento de onda.
 - **Ondas eletromagnéticas:** por exemplo, bancada de micro-ondas (reflexão,
   refração, polarização e ondas estacionárias) ou medida da velocidade da luz.
+
+*[PENDENTE] Aprovação dos roteiros previstos pelo NDE e desenvolvimento dos roteiros de interferência e de ondas eletromagnéticas, que não existem na coleção de 2010.*
 :::
 
 ### Física Matemática I

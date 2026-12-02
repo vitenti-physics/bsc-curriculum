@@ -24,6 +24,9 @@
 - Condutividade térmica.
 - Calor latente.
 
+[PENDENTE] Confirmar a seleção dos roteiros de óptica geométrica (índice de refração,
+dispersão por prisma, elementos ópticos) para o item Óptica.
+
 ## Notas
 
 - Os roteiros correspondentes estão em `support_docs/lab-scripts/lab-1-2010/` (blocos

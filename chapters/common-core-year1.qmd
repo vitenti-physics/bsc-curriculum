@@ -244,13 +244,11 @@ Prática de Física Geral IIa, centrada em sistemas oscilatórios.
 Prática de Física Geral IIb.
 
 ::: {.ementa}
-**Ementa**
+**Ementa** (provisória)
 
-- Exercícios e problemas sobre propriedades dos fluidos, pressão e princípio de
-  Arquimedes.
-- Exercícios sobre temperatura, calor e as leis da termodinâmica.
-- Exercícios sobre teoria cinética dos gases e a distribuição de
-  Maxwell-Boltzmann.
+- Exercícios relacionados aos tópicos de Física Geral IIb.
+
+*[PENDENTE] Detalhar a lista de exercícios por tópico, como em Práticas de Cálculo I.*
 :::
 
 ### Laboratório de Física Geral II
@@ -268,4 +266,6 @@ Experimentos de oscilações, ondas, fluidos e termodinâmica.
 - Gases ideais.
 - Calor específico de metais; equivalência entre energia e caloria.
 - Resfriamento de Newton; condutividade térmica; calor latente.
+
+*[PENDENTE] Confirmar a seleção dos roteiros de óptica geométrica (índice de refração, dispersão por prisma, elementos ópticos) para o item Óptica.*
 :::

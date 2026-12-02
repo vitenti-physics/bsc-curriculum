@@ -2,13 +2,13 @@
 
 - Carga horária: 15 h
 - Semestre: 2º (1º ano), 4º bimestre
-- Situação: ementa sem fonte nas notas do NDE (escrita a partir da ementa do curso principal), pendente de revisão
+- Situação: ementa provisória, a detalhar
 
 ## Ementa
 
-- Exercícios e problemas sobre propriedades dos fluidos, pressão e princípio de Arquimedes.
-- Exercícios sobre temperatura, calor e as leis da termodinâmica.
-- Exercícios sobre teoria cinética dos gases e a distribuição de Maxwell-Boltzmann.
+- Exercícios relacionados aos tópicos de Física Geral IIb.
+
+[PENDENTE] Detalhar a lista de exercícios por tópico, como em Práticas de Cálculo I.
 
 ## Notas
 

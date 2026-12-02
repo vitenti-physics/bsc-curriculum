@@ -8,6 +8,8 @@
 
 Experimentos de eletromagnetismo acompanhando os tópicos de Física Geral III.
 
+[PENDENTE] Aprovação dos roteiros previstos pelo NDE.
+
 ## Roteiros previstos
 
 - Eletrostática e corrente contínua: mapeamento de curvas equipotenciais (cuba
@@ -26,3 +28,4 @@ Experimentos de eletromagnetismo acompanhando os tópicos de Física Geral III.
 - Roteiros dos blocos *EDC* e *EAC* em `support_docs/lab-scripts/lab-2-2010/`; a
   correspondência entre tópicos de Física Geral III e roteiros está em
   `support_docs/lab-scripts/lab-2-2010/roteiros-por-topico.txt`.
+- Os roteiros previstos cobrem toda a ementa de Física Geral III.

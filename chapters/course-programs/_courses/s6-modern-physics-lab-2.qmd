@@ -1,10 +1,11 @@
 ## Laboratório de Física Moderna II
 
-**Status:** a elaborar.
+**Status:** rascunho.
 
 Segunda parte, com 60 h, do laboratório de física moderna; sucede o
 [Laboratório de Física Moderna I](semester-5.qmd#laboratório-de-física-moderna-i).
-A ementa vigente do laboratório anual (2FIS098) inclui também experimentos de
-**física do estado sólido** e de **física nuclear**, candidatos a esta segunda
-parte. Os roteiros ainda precisam ser definidos (ver
-[Pontos em aberto](../advanced-cycle.qmd#sec-pontos-abertos-ca)).
+Como a ementa vigente do laboratório anual (2FIS098), trata de **física atômica**
+(efeito Zeeman), de **física do estado sólido** (difração de raios X,
+resistividade e efeito Hall em semicondutores, diodos emissores de luz) e de
+**física nuclear** (contador Geiger-Müller, absorção de radiação beta e gama). A
+lista é provisória e depende dos equipamentos disponíveis.
