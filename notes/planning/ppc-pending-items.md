@@ -42,68 +42,46 @@ Falta:
 
 ## 4. Conteúdos obrigatórios por lei
 
-Nenhuma ementa da proposta contém direitos humanos, relações étnico-raciais e história e
-cultura afro-brasileira, africana e indígena, nem educação ambiental (Resoluções CNE/CP
-1/2004, 1/2012 e 2/2012; Deliberações CEE/PR 04/2010 e 02/2015). Em 2023 estavam em
-Física Básica, nos laboratórios e nas disciplinas 2FIS107 e 2FIS113. Falta também definir
-a oferta de Libras (disciplina especial, Resolução CEPE 56/2015).
+Os conteúdos exigidos por lei (direitos humanos; relações étnico-raciais e história e
+cultura afro-brasileira, africana e indígena; educação ambiental) ficam em *Seminários
+em Física, Tecnologia, Sociedade e Ambiente* (8º semestre, 60 h): seminários de
+profissionais convidados, que substituem 2FIS107 e 2FIS113. Precedente na UEL: Ciclo de
+Seminários (2QUI174) do Bacharelado em Química.
 
-**Proposta:** uma disciplina obrigatória de 60 h, *Física, Tecnologia, Sociedade e
-Ambiente* (alternativa: *Física e Sociedade*), que substitui 2FIS107 e 2FIS113 e contém
-os três conteúdos; as três resoluções admitem a inserção como conteúdo de uma disciplina.
-Atende também às disciplinas complementares de ciências humanas do Parecer CNE/CES
-1.304/2001 (item 4.1 E). Sugestão de alocação: 8º semestre. Disciplina semelhante:
-[Física e Sociedade (UFS)](https://daffy.ufs.br/uploads/page_attach/path/5940/FISI0274_-__F_SICA_E_SOCIEDADE.pdf).
+Falta:
 
-*I. História e filosofia da Física*
-
-- A física pré-copernicana e a revolução científica.
-- Desenvolvimento conceitual e formal das teorias clássicas.
-- Origens e formalização da física moderna; principais áreas da física contemporânea.
-- Teorias físicas: previsões, limites de validade e substituição de teorias.
-- Contribuições de povos africanos, afro-brasileiros e indígenas à ciência e à tecnologia.
-
-*II. Ciência e sociedade*
-
-- Ética na pesquisa e na atividade profissional.
-- Direitos humanos e ciência: acesso ao conhecimento, diversidade e combate à
-  discriminação.
-- Educação das relações étnico-raciais; história e cultura afro-brasileira e africana.
-- Física, energia e meio ambiente: recursos energéticos, clima e sustentabilidade
-  socioambiental.
-- Política científica e organização da pesquisa no Brasil.
-
-*III. Comunicação e ensino da Física*
-
-- A Física nos meios de comunicação; divulgação científica.
-- Técnicas de ensino e de aprendizagem em Física; escolha do ferramental matemático para
-  um dado público.
-- Pesquisa bibliográfica e elaboração de textos científicos.
-
-O item 4.1 E do Parecer pede também outras ciências naturais, que ficam sem disciplina
-com a saída de Química (2QUI198).
+- aprovar a ementa e definir a organização dos seminários (responsável, convidados,
+  avaliação);
+- Libras. Os nove PPCs de bacharelado da UEL consultados citam o Decreto 5.626/2005, o
+  Parecer CEE/CES 23/2011 e a Resolução CEPE 56/2015, que oferta Libras como disciplina
+  especial aos bacharelados; o de Química registra essa disciplina especial, e o de
+  Engenharia Elétrica diz que o estudante pode cursá-la como disciplina eletiva. A
+  Resolução CEPE 56/2015 registra a carga de Libras como atividade acadêmica
+  complementar (Art. 1º) e veda sua oferta como optativa nos bacharelados (Art. 5º).
+  Os textos das seções 4 e 9.3.2 do formulário já estão redigidos em
+  `notes/planning/ppc-draft-texts.md`: Libras como disciplina especial, contada nas
+  atividades acadêmicas complementares. Falta o NDE aprová-los;
+- outras ciências naturais (Parecer CNE/CES 1.304/2001, item 4.1 E), sem disciplina
+  desde a saída de Química (2QUI198).
 
 ## 5. Carga horária
 
 | Componente | Currículo 2023 | Proposta: cursada pelo estudante | Proposta: ofertada por ano |
 |---|:--:|:--:|:--:|
-| Disciplinas obrigatórias e TCC | 2640 h | 2280 h | 2340 h (com a reoferta de Física Básica) |
+| Disciplinas obrigatórias e TCC | 2640 h | 2340 h | 2400 h (com a reoferta de Física Básica) |
 | Tópicos Especiais em Física | | 120 h | 120 h |
 | Optativas | 60 h | 180 h | 360 h |
 | AEX | 306 h | 300 h | não se aplica |
 | Atividades acadêmicas complementares | 50 h | 60 h | não se aplica |
-| **Total** | **3056 h** | **2940 h** | **2820 h** |
+| **Total** | **3056 h** | **3000 h** | **2880 h** |
 
 A carga de AEX é o mínimo de 10% do total arredondado para cima até um múltiplo de 30 h;
-a conta está na seção *Total do curso* da página Grade Horária. Com a disciplina da
-pendência 4 como obrigatória, o total passa a 3000 h e a AEX continua 300 h.
+a conta está na seção *Total do curso* da página Grade Horária.
 
-**Oferta anual do Departamento de Física:** 2580 h, contra 2160 h em 2023 (420 h a
-mais). As obrigatórias e o TCC somam 2100 h nos dois currículos. A diferença vem das
-optativas, uma de 60 h ofertada em 2023 e seis (360 h) na proposta, e dos Tópicos
-Especiais (120 h). Com a disciplina da pendência 4, mais
-60 h. Todas as disciplinas da proposta são do Departamento, exceto Cálculo I a IV (240 h,
-Matemática).
+**Oferta anual do Departamento de Física:** 2640 h, contra 2160 h em 2023 (480 h a
+mais). As obrigatórias e o TCC passam de 2100 h para 2160 h (os Seminários); as optativas,
+de uma (60 h) para seis (360 h); entram os Tópicos Especiais (120 h). Todas as
+disciplinas da proposta são do Departamento, exceto Cálculo I a IV (240 h, Matemática).
 
 Falta:
 

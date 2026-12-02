@@ -10,7 +10,8 @@ nova ou alterada entra aqui primeiro e depois é transcrita para a página do an
   semestre (`s1-` a `s8-`), ou por `opt-` quando é uma optativa sem semestre definido.
 - `curriculum-2023/`: uma nota por disciplina do currículo vigente (2023), com ementa,
   carga horária e pré-requisitos, transcritas de `support_docs/curriculum-2023/`.
-- `planning/`: planos de trabalho que não são ementas.
+- `planning/`: planos de trabalho que não são ementas; `ppc-pending-items.md` lista as
+  pendências do PPC e `ppc-draft-texts.md` reúne textos prontos para o PPC.
 
 ## Formato de uma nota de disciplina
 
@@ -102,6 +103,7 @@ As notas do currículo de 2023 usam o mesmo formato, com o código no título e 
 | 8º | [Mecânica Quântica II](courses/s8-quantum-mechanics-2.md) | 60 h | proposta do NDE |
 | 8º | [Introdução à Física do Estado Sólido](courses/s8-solid-state-physics.md) | 60 h | proposta do NDE |
 | 8º | [Tópicos Especiais em Física II](courses/s8-special-topics-2.md) | 60 h | ementa variável, definida a cada ano pela chefia do Departamento |
+| 8º | [Seminários em Física, Tecnologia, Sociedade e Ambiente](courses/s8-seminars-ctsa.md) | 60 h | proposta do NDE |
 
 Optativas: Física Matemática III, Mecânica Analítica II, Introdução à Física Nuclear (sem
 nota) e [Teoria Clássica de Campos](courses/opt-classical-field-theory.md).
