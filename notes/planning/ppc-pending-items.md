@@ -1,142 +1,156 @@
 # Pendências para concluir o PPC
 
-Levantamento de 2026-11-11. Compara a proposta (site e `notes/`) com o currículo de 2023
-(`OldDocs/`, `support_docs/curriculum-2023/`) e com o formulário único de reformulação da
-Prograd (`support_docs/legislation/uel/formulario-unico-reformulacao-curricular.docx`).
-
-As pendências 1, 2, 3, 4 e 5 dependem de decisão do NDE. As pendências 6 e 7 são
-sobretudo de redação.
+Atualizado em 2026-12-02. As pendências 1 a 6 dependem de decisão do NDE; as pendências 7
+e 8 são de redação. As pendências dos laboratórios e das Práticas estão nas próprias
+ementas, em linhas que começam com [PENDENTE].
 
 ## 1. Ementas
 
-- **Sem ementa:** Laboratório de Física Moderna I e Laboratório de Física Moderna II.
-- **Ementa incompleta:** Física Matemática III, em elaboração pelo NDE. Não deve repetir
-  conteúdo de Física Matemática I e II.
-- **Roteiros propostos, não aprovados:** Laboratórios de Física Geral III e IV. A proposta
-  do Laboratório IV não tem roteiros de interferência nem de ondas eletromagnéticas, que
-  não existem na coleção de 2010.
-- **Ementa escrita a partir da disciplina principal, sem revisão do NDE:** Práticas de
-  Física Geral IIb, III e IV; Práticas de Cálculo III e IV.
-- **Prática de Física Geral IIa:** a ementa descreve um estudo experimental (pêndulo
-  simples, pêndulo amortecido), não a resolução de exercícios que define as disciplinas
-  de Prática.
-- As demais pendências estão nas seções *Pontos em aberto* das páginas do núcleo comum e
-  do ciclo avançado.
+- Física Matemática III (optativa): ementa incompleta, em elaboração pelo NDE. Não deve
+  repetir conteúdo de Física Matemática I e II.
+- Teoria Clássica de Campos (optativa): ementa a definir.
+- Física Moderna (5º): decidir se a ementa ganha um item de cinemática relativística,
+  usada no efeito Compton, já que Relatividade Restrita passou para o 7º semestre.
 
-## 2. Disciplinas de 2023 sem lugar na proposta
+## 2. Optativas
 
-Já listadas no site como ainda não alocadas:
+O Departamento oferta seis optativas por ano, três teóricas e três experimentais: duas
+no 1º semestre do ano letivo e quatro no 2º. O estudante cursa três, uma por semestre do
+6º ao 8º.
 
-| Código | Disciplina | Carga em 2023 |
-|---|---|:--:|
-| 2FIS110 | Introdução à Física Nuclear | 60 h |
-| 2FIS113 | Evolução dos Conceitos e Teorias da Física | 60 h |
-| 2FIS107 | Introdução às Técnicas de Ensino e Pesquisa em Física | 60 h |
+Falta:
 
-O Trabalho de Conclusão de Curso (2TCC314) foi mantido sem alteração: 180 h, anual no 4º
-ano.
+- escolher três das quatro candidatas teóricas: Física Matemática III, Mecânica
+  Analítica II, Introdução à Física Nuclear e Teoria Clássica de Campos;
+- criar as três optativas experimentais: ementa, roteiros e equipamentos;
+- definir o semestre de oferta de Introdução à Física Nuclear e de Teoria Clássica de
+  Campos. Mecânica Analítica II, no 1º semestre do ano letivo, só pode ser cursada no 7º
+  semestre: o estudante tem uma única oportunidade.
 
-Introdução à Física do Estado Sólido (2FIS114) já tem ementa proposta e está no 8º
-semestre, como no currículo de 2023; falta decidir se é obrigatória ou optativa.
+## 3. Tópicos Especiais em Física
 
-Estrutura da Matéria (2FIS090, 60 h) não fará parte do novo PPC.
+Duas disciplinas obrigatórias de 60 h, uma no 7º e outra no 8º semestre, cujo conteúdo a
+chefia do Departamento define a cada ano.
 
-Química (2QUI198, 120 h) não está listada em nenhuma página e não tem disciplina
-correspondente na proposta; o NDE precisa registrar se ela sai do currículo.
+Falta:
 
-## 3. Conteúdos obrigatórios por lei
+- definir se são ofertadas exatamente duas por ano ou mais, para que o estudante escolha;
+- definir como a escolha anual é aprovada e com que antecedência;
+- verificar como a Prograd registra uma disciplina obrigatória de ementa variável. O nome
+  segue o precedente de Tópicos Especiais em Engenharia (Engenharia Elétrica, Resolução
+  CEPE/CA 09/2023).
 
-No currículo de 2023:
+## 4. Conteúdos obrigatórios por lei
 
-- Direitos Humanos e História e Cultura Afro-Brasileira e Africana estão nas ementas de
-  Física Básica (2FIS091) e de Introdução às Técnicas de Ensino e Pesquisa em Física
-  (2FIS107);
-- educação ambiental e sustentabilidade estão nas ementas dos três laboratórios (2FIS092,
-  2FIS095, 2FIS098).
+Nenhuma ementa da proposta contém direitos humanos, relações étnico-raciais e história e
+cultura afro-brasileira, africana e indígena, nem educação ambiental (Resoluções CNE/CP
+1/2004, 1/2012 e 2/2012; Deliberações CEE/PR 04/2010 e 02/2015). Em 2023 estavam em
+Física Básica, nos laboratórios e nas disciplinas 2FIS107 e 2FIS113. Falta também definir
+a oferta de Libras (disciplina especial, Resolução CEPE 56/2015).
 
-Nenhuma ementa da proposta contém esses conteúdos. São exigidos pelas Resoluções CNE/CP
-1/2004 (relações étnico-raciais), 1/2012 (direitos humanos) e 2/2012 (educação
-ambiental), e pelas Deliberações CEE/PR 04/2010 e 02/2015. O formulário pede também a
-forma de oferta de Libras (disciplina especial, Resolução CEPE 56/2015).
+**Proposta:** uma disciplina obrigatória de 60 h, *Física, Tecnologia, Sociedade e
+Ambiente* (alternativa: *Física e Sociedade*), que substitui 2FIS107 e 2FIS113 e contém
+os três conteúdos; as três resoluções admitem a inserção como conteúdo de uma disciplina.
+Atende também às disciplinas complementares de ciências humanas do Parecer CNE/CES
+1.304/2001 (item 4.1 E). Sugestão de alocação: 8º semestre. Disciplina semelhante:
+[Física e Sociedade (UFS)](https://daffy.ufs.br/uploads/page_attach/path/5940/FISI0274_-__F_SICA_E_SOCIEDADE.pdf).
 
-## 4. Carga horária
+*I. História e filosofia da Física*
 
-| Componente | Currículo 2023 | Proposta |
-|---|:--:|:--:|
-| Disciplinas obrigatórias | 2640 h | 2400 h definidas (núcleo comum 1260 h, ciclo avançado 1140 h, com o TCC) |
-| Disciplinas optativas | 60 h | 240 h (provisório: 4 optativas de 60 h) |
-| AEX (indicadas e livres) | 306 h | no mínimo 10% do total, em múltiplo de 30 h: 300 h com as cargas já definidas |
-| Atividades acadêmicas complementares | 50 h | 60 h (proposta: uma disciplina eletiva de 60 h as completa) |
-| **Total** | **3056 h** | **a definir** (3000 h com as cargas já definidas) |
+- A física pré-copernicana e a revolução científica.
+- Desenvolvimento conceitual e formal das teorias clássicas.
+- Origens e formalização da física moderna; principais áreas da física contemporânea.
+- Teorias físicas: previsões, limites de validade e substituição de teorias.
+- Contribuições de povos africanos, afro-brasileiros e indígenas à ciência e à tecnologia.
 
-Falta definir:
+*II. Ciência e sociedade*
 
-- as disciplinas obrigatórias que faltam (pendência 2);
-- a relação de optativas; a carga mínima que o estudante deve cumprir está
-  provisoriamente em 4 optativas de 60 h (240 h);
-- a distribuição da carga de AEX entre indicadas e livres (Resolução CEPE/CA 039/2021);
-  a carga de AEX é o mínimo de 10% da carga total do curso (Resolução CNE/CES 7/2018)
-  arredondado para cima até um múltiplo de 30 h, e a conta está na seção *Total do
-  curso* da página Grade Horária;
-- a aprovação pelo NDE da carga de 60 h de atividades acadêmicas complementares, que o
-  estudante pode cumprir com uma disciplina eletiva de 60 h, escolhida por ele
-  (formulário da Prograd, seção 9.3.2, com base na Resolução CEPE 203/2007); as normas
-  não fixam mínimo, e a Resolução CNE/CES 2/2007 limita estágios e atividades
-  complementares a 20% da carga total. A norma da UEL sobre essas atividades e a
-  instrução do Colegiado não estão em `support_docs/`.
+- Ética na pesquisa e na atividade profissional.
+- Direitos humanos e ciência: acesso ao conhecimento, diversidade e combate à
+  discriminação.
+- Educação das relações étnico-raciais; história e cultura afro-brasileira e africana.
+- Física, energia e meio ambiente: recursos energéticos, clima e sustentabilidade
+  socioambiental.
+- Política científica e organização da pesquisa no Brasil.
 
-A carga mínima de um bacharelado em Física é 2400 h (Resolução CNE/CES 2/2007).
+*III. Comunicação e ensino da Física*
 
-## 5. Pré-requisitos
+- A Física nos meios de comunicação; divulgação científica.
+- Técnicas de ensino e de aprendizagem em Física; escolha do ferramental matemático para
+  um dado público.
+- Pesquisa bibliográfica e elaboração de textos científicos.
 
-A proposta ainda não tem mapa de pré-requisitos. A Resolução CEPE 071/2021 (Art. 2º),
-no sistema de matrícula por atividade acadêmica, determina:
+O item 4.1 E do Parecer pede também outras ciências naturais, que ficam sem disciplina
+com a saída de Química (2QUI198).
 
-- no máximo 2 pré-requisitos diretos por disciplina;
-- cadeias de pré-requisitos com no máximo 4 disciplinas;
-- nenhum correquisito (§4º).
+## 5. Carga horária
 
-Três dependências entre disciplinas do mesmo semestre não podem ser resolvidas por
-correquisito; exigem mudar a alocação ou o conteúdo:
+| Componente | Currículo 2023 | Proposta: cursada pelo estudante | Proposta: ofertada por ano |
+|---|:--:|:--:|:--:|
+| Disciplinas obrigatórias e TCC | 2640 h | 2280 h | 2340 h (com a reoferta de Física Básica) |
+| Tópicos Especiais em Física | | 120 h | 120 h |
+| Optativas | 60 h | 180 h | 360 h |
+| AEX | 306 h | 300 h | não se aplica |
+| Atividades acadêmicas complementares | 50 h | 60 h | não se aplica |
+| **Total** | **3056 h** | **2940 h** | **2820 h** |
 
-- Eletromagnetismo I (5º) usa a separação de variáveis e os harmônicos esféricos de
-  Física Matemática II (5º);
-- Mecânica Estatística (7º) usa estados e operadores de Mecânica Quântica I (7º) e o
-  teorema de Liouville de Mecânica Analítica II (7º);
-- o teorema de Bloch, em Introdução à Física do Estado Sólido (8º), usa a simetria de
-  translação de Mecânica Quântica II (8º).
+A carga de AEX é o mínimo de 10% do total arredondado para cima até um múltiplo de 30 h;
+a conta está na seção *Total do curso* da página Grade Horária. Com a disciplina da
+pendência 4 como obrigatória, o total passa a 3000 h e a AEX continua 300 h.
 
-## 6. Programas das disciplinas
+**Oferta anual do Departamento de Física:** 2580 h, contra 2460 h em 2023. As
+obrigatórias e o TCC somam 2100 h nos dois currículos, e as seis optativas, 360 h nos
+dois; a diferença são os Tópicos Especiais (120 h). Com a disciplina da pendência 4, mais
+60 h. Todas as disciplinas da proposta são do Departamento, exceto Cálculo I a IV (240 h,
+Matemática).
 
-- Física Geral I é a única disciplina com programa completo, no formato do rascunho
-  anterior do PPC (`support_docs/ppc-draft/apresentacao.tex`).
-- As outras 43 disciplinas e atividades têm um parágrafo de rascunho, sem os marcadores *Item da
-  ementa* (exceto 2) e sem bibliografia.
+Falta:
+
+- a distribuição da AEX entre indicadas e livres (Resolução CEPE/CA 039/2021);
+- aprovar as 60 h de atividades acadêmicas complementares e a forma de cumpri-las;
+- confirmar Cálculo I a IV no Departamento de Matemática;
+- confirmar que as optativas de 2023 têm 60 h cada.
+
+## 6. Pré-requisitos
+
+Falta o mapa de pré-requisitos. Pela Resolução CEPE 071/2021 (Art. 2º), cada disciplina
+tem no máximo 2 pré-requisitos diretos, uma cadeia tem no máximo 4 disciplinas, e não há
+correquisitos.
+
+Dependências que exigem mudar a alocação ou o conteúdo:
+
+- Eletromagnetismo I (5º) usa harmônicos esféricos de Física Matemática II (5º);
+- Mecânica Estatística (7º) usa estados e operadores de Mecânica Quântica I (7º);
+- Introdução à Física do Estado Sólido (8º) usa a simetria de translação de Mecânica
+  Quântica II (8º);
+- Mecânica Estatística e Introdução à Física do Estado Sólido usam conteúdo da optativa
+  Mecânica Analítica II (teorema de Liouville; teoria clássica de campos).
+
+## 7. Programas das disciplinas
+
+- Só Física Geral I tem programa completo; os demais são um parágrafo de rascunho, sem
+  bibliografia.
 - Nenhum programa tem as seções 4 a 7 da estrutura definida em *Programas das
-  disciplinas*: tópicos compartilhados, distribuição da carga horária, bibliografia e
-  status com o responsável pelo texto.
-- Os tópicos repetidos entre disciplinas são intencionais, por razões didáticas, e devem
-  ser documentados e explicados: na seção 4 (tópicos compartilhados) de cada programa e
-  na página *Temas recorrentes*, que ainda é um rascunho.
+  disciplinas*.
+- Os tópicos repetidos entre disciplinas são intencionais e devem ser explicados na
+  seção 4 de cada programa e na página *Temas recorrentes*.
 
-## 7. Seções do formulário da Prograd ainda não redigidas
+## 8. Seções do formulário da Prograd ainda não redigidas
 
-O site cobre a matriz curricular (seção 9.1), as ementas e a grade. Faltam:
-
-| Seção do formulário | Conteúdo |
+| Seção | Conteúdo |
 |---|---|
-| 1. Apresentação | Dados de identificação do curso, histórico, contextualização nacional e regional |
-| 2. Justificativa da reformulação | Contexto, exigências legais, indicadores |
-| 3. Avaliação do PPC em vigor | Evasão, reprovação e retenção; os dados estão em `DadosFisica/` |
+| 1. Apresentação | Identificação do curso, histórico, contexto nacional e regional |
+| 2. Justificativa | Contexto, exigências legais, indicadores |
+| 3. Avaliação do PPC em vigor | Evasão, reprovação e retenção (dados em `DadosFisica/`) |
 | 4. Legislação básica | DCN de Física e normas de conteúdos obrigatórios |
 | 5. Perfil acadêmico e profissional | Perfil do egresso |
 | 6. Objetivos | Geral e específicos |
 | 7. Fundamentação teórica | Concepção do curso |
-| 8. Sistema acadêmico | Matrícula por atividade acadêmica e regras de reprovação |
-| 9.2 e 9.3 | Resumo das atividades; creditação da extensão (a carga de AEX já está fixada: no mínimo 10% do total, em múltiplo de 30 h), AAC e TCC (regulamento) |
-| 10. Sistema de avaliação e promoção | Média, frequência, exame final, retenção |
-| 12. Plano de implementação da matriz | Transição entre os currículos |
-| 13. Recursos necessários | Docentes, laboratórios, equipamentos |
-| 14. Avaliação e acompanhamento do PPC | Autoavaliação do curso |
-| Anexo 1. Ementário | Para cada disciplina: departamento, forma de oferta, carga teórica e prática, forma de desenvolvimento, contribuição ao perfil do egresso |
-| Quadro de equivalência | Disciplinas de 2023 e suas equivalentes na proposta (Resolução CEPE 071/2021, Art. 9º) |
+| 8. Sistema acadêmico | Matrícula por atividade acadêmica |
+| 9.2 e 9.3 | Resumo das atividades; extensão, AAC e regulamento do TCC |
+| 10. Avaliação e promoção | Média, frequência, retenção |
+| 12. Plano de implementação | Transição entre os currículos |
+| 13. Recursos necessários | Docentes, laboratórios (inclusive das optativas experimentais), equipamentos |
+| 14. Acompanhamento do PPC | Autoavaliação do curso |
+| Anexo 1. Ementário | Departamento, oferta, carga teórica e prática, perfil do egresso |
+| Quadro de equivalência | Disciplinas de 2023 e equivalentes (Resolução CEPE 071/2021, Art. 9º) |
