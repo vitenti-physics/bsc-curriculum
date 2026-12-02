@@ -52,15 +52,6 @@ Falta:
 
 - aprovar a ementa e definir a organização dos seminários (responsável, convidados,
   avaliação);
-- Libras. Os nove PPCs de bacharelado da UEL consultados citam o Decreto 5.626/2005, o
-  Parecer CEE/CES 23/2011 e a Resolução CEPE 56/2015, que oferta Libras como disciplina
-  especial aos bacharelados; o de Química registra essa disciplina especial, e o de
-  Engenharia Elétrica diz que o estudante pode cursá-la como disciplina eletiva. A
-  Resolução CEPE 56/2015 registra a carga de Libras como atividade acadêmica
-  complementar (Art. 1º) e veda sua oferta como optativa nos bacharelados (Art. 5º).
-  Os textos das seções 4 e 9.3.2 do formulário já estão redigidos em
-  `notes/planning/ppc-draft-texts.md`: Libras como disciplina especial, contada nas
-  atividades acadêmicas complementares. Falta o NDE aprová-los;
 - outras ciências naturais (Parecer CNE/CES 1.304/2001, item 4.1 E), sem disciplina
   desde a saída de Química (2QUI198).
 
