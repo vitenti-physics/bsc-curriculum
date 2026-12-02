@@ -98,9 +98,10 @@ A carga de AEX é o mínimo de 10% do total arredondado para cima até um múlti
 a conta está na seção *Total do curso* da página Grade Horária. Com a disciplina da
 pendência 4 como obrigatória, o total passa a 3000 h e a AEX continua 300 h.
 
-**Oferta anual do Departamento de Física:** 2580 h, contra 2460 h em 2023. As
-obrigatórias e o TCC somam 2100 h nos dois currículos, e as seis optativas, 360 h nos
-dois; a diferença são os Tópicos Especiais (120 h). Com a disciplina da pendência 4, mais
+**Oferta anual do Departamento de Física:** 2580 h, contra 2160 h em 2023 (420 h a
+mais). As obrigatórias e o TCC somam 2100 h nos dois currículos. A diferença vem das
+optativas, uma de 60 h ofertada em 2023 e seis (360 h) na proposta, e dos Tópicos
+Especiais (120 h). Com a disciplina da pendência 4, mais
 60 h. Todas as disciplinas da proposta são do Departamento, exceto Cálculo I a IV (240 h,
 Matemática).
 
@@ -108,8 +109,7 @@ Falta:
 
 - a distribuição da AEX entre indicadas e livres (Resolução CEPE/CA 039/2021);
 - aprovar as 60 h de atividades acadêmicas complementares e a forma de cumpri-las;
-- confirmar Cálculo I a IV no Departamento de Matemática;
-- confirmar que as optativas de 2023 têm 60 h cada.
+- confirmar Cálculo I a IV no Departamento de Matemática.
 
 ## 6. Pré-requisitos
 
