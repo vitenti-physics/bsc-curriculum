@@ -1,10 +1,11 @@
-/* Árvore de habilidades interativa.
+/* Árvore de habilidades interativa, no formato de árvore de tecnologias.
  *
- * Lê skill-tree/skills.yml (fonte única), desenha as disciplinas em anéis — um por
- * semestre, do 1º no centro ao 8º na borda — e as habilidades de cada disciplina como
- * satélites ao redor dela. O estudante marca as disciplinas concluídas; as que ficam
- * disponíveis (todos os pré-requisitos de semestres anteriores cumpridos) passam a
- * pulsar. O progresso fica salvo apenas no navegador (localStorage).
+ * Lê skill-tree/skills.yml (fonte única) e desenha as disciplinas da esquerda para a
+ * direita: uma coluna por semestre e uma faixa por eixo. Cada disciplina é um cartão
+ * com as suas habilidades (os quadrados pequenos). As linhas ligam cada disciplina às
+ * que dependem diretamente dela. O estudante marca as disciplinas concluídas; as que
+ * ficam disponíveis (todos os pré-requisitos de semestres anteriores cumpridos) passam
+ * a pulsar. O progresso fica salvo apenas no navegador (localStorage).
  */
 (function () {
   "use strict";
@@ -18,15 +19,7 @@
     experimental: { nome: "Experimental", cor: "#e0a86b" },
     computacao: { nome: "Computação", cor: "#9fb0c3" },
   };
-  const ORDEM = Object.keys(EIXOS); // sentido horário a partir do topo
-
-  const SIGLA = {
-    fb: "FB", c1: "C I", c2: "C II", c3: "C III", c4: "C IV", ml: "ML", mvc: "VC", fm1: "FM I",
-    fg1: "FG I", fg2a: "FG IIa", fg2b: "FG IIb", fg3: "FG III", fg4: "FG IV",
-    lab1: "L I", lab2: "L II", lab3: "L III", lab4: "L IV", labfm1: "LFM I", labfm2: "LFM II", comp: "CP",
-    mg: "MG", ma1: "MA I", ma2: "MA II", em1: "EM I", em2: "EM II", rr: "RR",
-    fmod: "FMod", mq1: "MQ I", mq2: "MQ II", termo: "TD",
-  };
+  const ORDEM = ["matematica", "mecanica", "ondas-termo", "eletromagnetismo", "quantica", "experimental", "computacao"]; // faixas, de cima para baixo
 
   const EMENTA = {
     nde: "Ementa do NDE",
@@ -35,7 +28,9 @@
     "a-definir": "Ementa a definir",
   };
 
-  const R0 = 200, DR = 138, R_SKILL = 50, R_COURSE = 25, R_SAT = 7;
+  // Geometria: colunas de COLW (cartão de CW), linhas de ROWH (cartão de CH).
+  const COLW = 330, CW = 236, ROWH = 104, CH = 72, LANE_GAP = 22, PIP = 13, PIP_GAP = 5;
+  const X_START = -330, LANE_X = -244, TOP = -118;   // nó de ingresso, início das faixas, topo dos rótulos
   const STORE = "bsc-skilltree-v1";
   const SVGNS = "http://www.w3.org/2000/svg";
 
@@ -49,7 +44,6 @@
     if (parent) parent.appendChild(e);
     return e;
   };
-  const ring = (sem) => R0 + (sem - 1) * DR;
 
   fetch(root.dataset.src)
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
@@ -100,38 +94,42 @@
   }
 
   function layout(model) {
-    const { courses } = model;
-    // Largura de cada setor = maior número de disciplinas do eixo num mesmo semestre.
-    const weight = {};
-    for (const e of ORDEM) {
-      const counts = {};
-      for (const c of courses) if (c.eixo === e) counts[c.semestre] = (counts[c.semestre] || 0) + 1;
-      weight[e] = Math.max(1, ...Object.values(counts));
+    const { courses, C } = model;
+    // Linha de cada disciplina dentro da faixa do seu eixo: a mesma linha do
+    // pré-requisito mais recente do mesmo eixo, quando ela está livre no semestre.
+    const nrows = Object.fromEntries(ORDEM.map((e) => [e, 1]));
+    for (let sem = 1; sem <= 8; sem++) for (const e of ORDEM) {
+      const taken = new Set();
+      for (const c of courses.filter((c) => c.eixo === e && c.semestre === sem)) {
+        const prev = [...c.pre].map((p) => C[p]).filter((p) => p.eixo === e).sort((p, q) => q.semestre - p.semestre)[0];
+        let r = prev && !taken.has(prev.sub) ? prev.sub : 0;
+        while (taken.has(r)) r++;
+        taken.add(r);
+        c.sub = r;
+        nrows[e] = Math.max(nrows[e], r + 1);
+      }
     }
-    const total = ORDEM.reduce((a, e) => a + weight[e], 0);
-    const sector = {};
-    let a = -Math.PI / 2 - (weight[ORDEM[0]] / total) * Math.PI;
+    const lane = {};
+    let y = 0, row = 0;
     for (const e of ORDEM) {
-      const w = (weight[e] / total) * 2 * Math.PI;
-      sector[e] = { start: a, width: w, mid: a + w / 2 };
-      a += w;
+      lane[e] = { y, h: nrows[e] * ROWH, row };
+      y += nrows[e] * ROWH + LANE_GAP;
+      row += nrows[e];
     }
-    for (const e of ORDEM) for (let sem = 1; sem <= 8; sem++) {
-      const list = courses.filter((c) => c.eixo === e && c.semestre === sem);
-      list.forEach((c, j) => {
-        const ang = sector[e].start + ((j + 0.5) / list.length) * sector[e].width;
-        c.ang = ang;
-        c.x = ring(sem) * Math.cos(ang);
-        c.y = ring(sem) * Math.sin(ang);
-        const n = c.skills.length;
-        c.skills.forEach((s, i) => {
-          const t = -Math.PI / 2 + (i * 2 * Math.PI) / Math.max(n, 1);
-          s.x = c.x + R_SKILL * Math.cos(t);
-          s.y = c.y + R_SKILL * Math.sin(t);
-        });
+    for (const c of courses) {
+      c.row = lane[c.eixo].row + c.sub;          // linha global, para o traçado das arestas
+      c.left = (c.semestre - 1) * COLW;
+      c.top = lane[c.eixo].y + c.sub * ROWH + (ROWH - CH) / 2;
+      c.x = c.left + CW / 2;
+      c.y = c.top + CH / 2;
+      c.skills.forEach((s, i) => {
+        s.x = c.left + 16 + i * (PIP + PIP_GAP) + PIP / 2;
+        s.y = c.top + CH - 20;
       });
     }
-    model.sector = sector;
+    model.lane = lane;
+    model.width = 7 * COLW + CW;
+    model.height = y - LANE_GAP;
   }
 
   // ───────────────────────────── Estado ─────────────────────────────
@@ -155,7 +153,12 @@
     const { courses, C, S } = model;
     let done = loadDone(model);
     let selected = null;
-    let hudCollapsed = (() => { try { return localStorage.getItem(STORE + "-hud") === "1"; } catch (e) { return false; } })();
+    // Quadro de progresso: fechado por padrão quando o mapa é estreito (ele cobriria as
+    // primeiras colunas); a escolha do estudante, quando existe, prevalece.
+    let hudCollapsed = (() => {
+      const narrow = root.getBoundingClientRect().width < 1250;
+      try { const v = localStorage.getItem(STORE + "-hud"); return v === null ? narrow : v === "1"; } catch (e) { return narrow; }
+    })();
 
     const courseState = (c) => (done.has(c.id) ? "done" : [...c.pre].every((p) => done.has(p)) ? "available" : "locked");
     const skillState = (s) => (done.has(s.course) ? "done" : courseState(C[s.course]) === "available" ? "available" : "locked");
@@ -199,81 +202,117 @@
     const grad = el("radialGradient", { id: "st-bg", cx: "50%", cy: "50%", r: "60%" }, defs);
     el("stop", { offset: "0%", "stop-color": "#15204a" }, grad);
     el("stop", { offset: "100%", "stop-color": "#0a0f1e" }, grad);
-    const RMAX = ring(8) + 230;
-    el("rect", { x: -RMAX * 2, y: -RMAX * 2, width: RMAX * 4, height: RMAX * 4, fill: "url(#st-bg)" }, svg);
+    const W = model.width, H = model.height;
+    const BOX_ALL = [LANE_X - 10, TOP - 10, W + 40, H + 24];
+    const BOX_CORE = [LANE_X - 10, TOP - 10, 3 * COLW + CW + 50, H + 24];
+    el("rect", { x: -W, y: -H * 2, width: W * 3, height: H * 5, fill: "url(#st-bg)" }, svg);
     const stars = el("g", { opacity: "0.7" }, svg);
     let seed = 7;
     const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
     for (let i = 0; i < 260; i++) {
-      el("circle", { cx: (rnd() - 0.5) * RMAX * 2.6, cy: (rnd() - 0.5) * RMAX * 2.6, r: (rnd() * 1.3 + 0.3).toFixed(2), fill: "#cfd8ff", opacity: (rnd() * 0.6 + 0.1).toFixed(2) }, stars);
+      el("circle", { cx: (rnd() * 1.8 - 0.4) * W, cy: (rnd() * 2.4 - 0.7) * H, r: (rnd() * 1.3 + 0.3).toFixed(2), fill: "#cfd8ff", opacity: (rnd() * 0.6 + 0.1).toFixed(2) }, stars);
     }
 
-    // Anéis, divisória núcleo comum / ciclo avançado, setores
+    // Faixas dos eixos, colunas dos semestres e divisória núcleo comum / ciclo avançado
     const deco = el("g", {}, svg);
-    const labelAng = model.sector[ORDEM[0]].start;
-    for (let sem = 1; sem <= 8; sem++) {
-      el("circle", { class: "st-ring", r: ring(sem) }, deco);
-      const t = el("text", { class: "st-ring-label", x: (ring(sem) + 8) * Math.cos(labelAng), y: (ring(sem) + 8) * Math.sin(labelAng), "text-anchor": "middle" }, deco);
-      t.textContent = `${sem}º`;
-    }
-    const rDiv = (ring(4) + ring(5)) / 2;
-    el("circle", { class: "st-divider", r: rDiv }, deco);
-    for (const [txt, rr, dy] of [["Núcleo comum", rDiv - 14, 0], ["Ciclo avançado", rDiv + 24, 0]]) {
-      const t = el("text", { class: "st-divider-label", x: 0, y: -rr + dy, "text-anchor": "middle" }, deco);
-      t.textContent = txt;
-    }
     for (const e of ORDEM) {
-      const rr = ring(8) + 165, m = model.sector[e].mid;
-      const t = el("text", { class: "st-sector-label", x: rr * Math.cos(m), y: rr * Math.sin(m), "text-anchor": "middle", "dominant-baseline": "central", fill: EIXOS[e].cor }, deco);
+      const ln = model.lane[e];
+      el("rect", { class: "st-lane", x: LANE_X, y: ln.y, width: W - LANE_X + 24, height: ln.h, rx: 14, style: `--c:${EIXOS[e].cor}` }, deco);
+      const t = el("text", { class: "st-lane-label", x: -28, y: ln.y + 30, "text-anchor": "end", fill: EIXOS[e].cor }, deco);
       t.textContent = EIXOS[e].nome;
     }
+    for (let sem = 1; sem <= 8; sem++) {
+      const t = el("text", { class: "st-col-label", x: (sem - 1) * COLW + CW / 2, y: TOP + 74, "text-anchor": "middle" }, deco);
+      t.textContent = `${sem}º semestre`;
+    }
+    const xDiv = 4 * COLW - (COLW - CW) / 2;
+    el("line", { class: "st-divider", x1: xDiv, y1: TOP + 10, x2: xDiv, y2: H + 14 }, deco);
+    for (const [txt, x] of [["Núcleo comum", 1.5 * COLW + CW / 2], ["Ciclo avançado", 5.5 * COLW + CW / 2]]) {
+      const t = el("text", { class: "st-divider-label", x, y: TOP + 34, "text-anchor": "middle" }, deco);
+      t.textContent = txt;
+    }
 
-    // Arestas entre disciplinas
+    // Arestas entre disciplinas: saem pela direita, sobem ou descem em um canal entre as
+    // colunas e, quando atravessam mais de uma coluna, correm no vão entre duas linhas.
     const edgeG = el("g", { class: "st-edges" }, svg);
-    const curve = (a, b) => {
-      const ra = Math.hypot(a.x, a.y), rb = Math.hypot(b.x, b.y);
-      const mx = a.x + b.x, my = a.y + b.y;
-      const ang = Math.atan2(my, mx);
-      const rm = ((ra + rb) / 2) * 0.93;
-      return `M${a.x.toFixed(1)},${a.y.toFixed(1)} Q${(rm * Math.cos(ang)).toFixed(1)},${(rm * Math.sin(ang)).toFixed(1)} ${b.x.toFixed(1)},${b.y.toFixed(1)}`;
+    const rounded = (pts, r = 9) => {
+      let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+      for (let i = 1; i < pts.length - 1; i++) {
+        const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
+        const l1 = Math.hypot(x1 - x0, y1 - y0), l2 = Math.hypot(x2 - x1, y2 - y1);
+        const k = Math.min(r, l1 / 2, l2 / 2);
+        if (k < 0.5) { d += ` L${x1.toFixed(1)},${y1.toFixed(1)}`; continue; }
+        const ax = x1 - ((x1 - x0) / l1) * k, ay = y1 - ((y1 - y0) / l1) * k;
+        const bx = x1 + ((x2 - x1) / l2) * k, by = y1 + ((y2 - y1) / l2) * k;
+        d += ` L${ax.toFixed(1)},${ay.toFixed(1)} Q${x1.toFixed(1)},${y1.toFixed(1)} ${bx.toFixed(1)},${by.toFixed(1)}`;
+      }
+      const last = pts[pts.length - 1];
+      return d + ` L${last[0].toFixed(1)},${last[1].toFixed(1)}`;
     };
-    const edgeEls = model.edges.map(([a, b]) => {
-      const p = el("path", { class: "st-edge", d: curve(C[a], C[b]), style: `--c:${EIXOS[C[a].eixo].cor}` }, edgeG);
-      return { a, b, p };
-    });
-    const startEdges = courses.filter((c) => c.pre.size === 0).map((c) =>
-      el("path", { class: "st-edge lit", d: `M0,0 L${c.x.toFixed(1)},${c.y.toFixed(1)}`, style: "--c:#9ec5ff; opacity:.35" }, edgeG));
-    void startEdges;
+    // Canal vertical de cada disciplina: um à direita (saída) e um à esquerda (chegada),
+    // deslocados pela posição da disciplina na coluna, para que os troncos não coincidam.
+    const rank = {};
+    for (let sem = 1; sem <= 8; sem++) {
+      courses.filter((c) => c.semestre === sem).sort((a, b) => a.row - b.row).forEach((c, i) => { rank[c.id] = i; });
+    }
+    const outX = (c) => c.left + CW + 14 + rank[c.id] * 5;
+    const inX = (c) => c.left - 14 - rank[c.id] * 5;
+    const rowTop = (c) => c.top - (ROWH - CH) / 2;
+    const occupied = (row, s0, s1) => courses.some((c) => c.row === row && c.semestre > s0 && c.semestre < s1);
+    const track = {};   // deslocamento, dentro de um vão entre linhas, por disciplina de origem
+    const route = (a, b) => {
+      const p0 = [a.left + CW, a.y], p3 = [b.left, b.y];
+      if (b.semestre === a.semestre + 1) return rounded([p0, [outX(a), a.y], [outX(a), b.y], p3]);
+      if (a.row === b.row && !occupied(a.row, a.semestre, b.semestre)) return rounded([p0, p3]);
+      const below = a.row >= b.row;
+      const key = `${b.row}${below ? "b" : "a"}`;
+      track[key] = track[key] || new Map();
+      if (!track[key].has(a.id)) track[key].set(a.id, track[key].size);
+      const k = track[key].get(a.id) % 5;
+      const yg = below ? rowTop(b) + ROWH - 4 - k * 4 : rowTop(b) + 4 + k * 4;
+      return rounded([p0, [outX(a), a.y], [outX(a), yg], [inX(b), yg], [inX(b), b.y], p3]);
+    };
+    const edgeEls = model.edges
+      .slice().sort((p, q) => C[p[0]].semestre - C[q[0]].semestre || C[p[0]].row - C[q[0]].row)
+      .map(([a, b]) => ({ a, b, p: el("path", { class: "st-edge", d: route(C[a], C[b]), style: `--c:${EIXOS[C[a].eixo].cor}` }, edgeG) }));
+    const startY = H / 2;
+    for (const c of courses.filter((c) => c.pre.size === 0)) {
+      el("path", { class: "st-edge lit", d: rounded([[X_START + 30, startY], [X_START + 62, startY], [X_START + 62, c.y], [c.left, c.y]]), style: "--c:#9ec5ff; opacity:.3" }, edgeG);
+    }
 
-    const hlG = el("g", {}, svg);
-
-    // Nó central
-    const st = el("g", { class: "st-start" }, svg);
+    // Nó de ingresso
+    const st = el("g", { class: "st-start", transform: `translate(${X_START},${startY})` }, svg);
     el("circle", { class: "halo", r: 42, filter: "url(#st-glow)" }, st);
     el("circle", { class: "core", r: 30 }, st);
     const stT = el("text", { y: 0 }, st);
     stT.textContent = "INGRESSO";
 
-    // Disciplinas e satélites
+    // Cartões das disciplinas, com as habilidades
     const nodeG = el("g", {}, svg);
     for (const c of courses) {
-      const cls = ["st-course", c.ementa === "legado-2023" ? "legado" : "", c.ementa === "a-definir" ? "adefinir" : ""].join(" ");
-      const g = el("g", { class: cls, transform: `translate(${c.x.toFixed(1)},${c.y.toFixed(1)})`, style: `--c:${EIXOS[c.eixo].cor}`, tabindex: "0", role: "button", "data-id": c.id }, nodeG);
-      for (const s of c.skills) el("line", { class: "st-spoke", x1: 0, y1: 0, x2: (s.x - c.x).toFixed(1), y2: (s.y - c.y).toFixed(1) }, g);
-      el("circle", { class: "halo", r: R_COURSE + 12, filter: "url(#st-glow)" }, g);
-      el("circle", { class: "core", r: R_COURSE }, g);
-      const sg = el("text", { class: "sigla" }, g);
-      sg.textContent = SIGLA[c.id] || c.id;
-      const nm = el("text", { class: "nome", y: R_SKILL + 22 }, g);
+      const cls = ["st-course", c.optativa ? "optativa" : "", c.ementa === "legado-2023" ? "legado" : "", c.ementa === "a-definir" ? "adefinir" : ""].join(" ");
+      const g = el("g", { class: cls, transform: `translate(${c.left.toFixed(1)},${c.top.toFixed(1)})`, style: `--c:${EIXOS[c.eixo].cor}`, tabindex: "0", role: "button", "data-id": c.id }, nodeG);
+      el("rect", { class: "halo", x: -8, y: -8, width: CW + 16, height: CH + 16, rx: 16, filter: "url(#st-glow)" }, g);
+      el("rect", { class: "core", width: CW, height: CH, rx: 10 }, g);
+      el("rect", { class: "stripe", width: 7, height: CH - 16, x: 0, y: 8, rx: 3.5 }, g);
+      const nm = el("text", { class: "nome", x: 16, y: 26 }, g);
       nm.textContent = c.curto || c.nome;
+      if (c.optativa) { const t = el("text", { class: "tag", x: CW - 10, y: 20, "text-anchor": "end" }, g); t.textContent = "optativa"; }
+      const mark = el("text", { class: "check", x: CW - 12, y: CH - 12, "text-anchor": "end" }, g);
+      mark.textContent = "✔";
       c.g = g;
       for (const s of c.skills) {
-        s.el = el("circle", { class: "st-skill", cx: (s.x - c.x).toFixed(1), cy: (s.y - c.y).toFixed(1), r: R_SAT, "data-skill": s.id }, g);
+        s.el = el("rect", { class: "st-skill", x: (s.x - c.left - PIP / 2).toFixed(1), y: (s.y - c.top - PIP / 2).toFixed(1), width: PIP, height: PIP, rx: 3, "data-skill": s.id }, g);
       }
     }
+    const hlG = el("g", {}, svg);   // destaques desenhados sobre os cartões
 
     // ───────── Destaques de dependências de habilidades ─────────
-    const line = (a, b, cls, color) => el("path", { class: `st-hl ${cls}`, d: `M${a.x},${a.y} L${b.x},${b.y}`, style: color ? `--c:${color}` : "" }, hlG);
+    const line = (a, b, cls, color) => {
+      const k = Math.max(40, Math.abs(b.x - a.x) * 0.45);
+      const d = `M${a.x.toFixed(1)},${a.y.toFixed(1)} C${(a.x + k).toFixed(1)},${a.y.toFixed(1)} ${(b.x - k).toFixed(1)},${b.y.toFixed(1)} ${b.x.toFixed(1)},${b.y.toFixed(1)}`;
+      return el("path", { class: `st-hl ${cls}`, d, style: color ? `--c:${color}` : "" }, hlG);
+    };
     function highlightSkills(ids) {
       hlG.innerHTML = "";
       for (const id of ids) {
@@ -301,6 +340,7 @@
       for (const { a, b, p } of edgeEls) {
         p.classList.toggle("lit", done.has(a) && done.has(b));
         p.classList.toggle("active", done.has(a) && !done.has(b));
+        p.classList.toggle("sel", selected === a || selected === b);
       }
       renderHud();
       renderPanel();
@@ -345,19 +385,20 @@
       if (!selected) {
         panel.innerHTML = `
           <h2>Como usar</h2>
-          <p>Cada <b>anel</b> é um semestre — o 1º no centro, o 8º na borda — e cada cor é um
-          <b>eixo</b> do curso. Os pontos pequenos em volta de cada disciplina são as
-          <b>habilidades</b> que ela desenvolve.</p>
+          <p>Cada <b>coluna</b> é um semestre, do 1º, à esquerda, ao 8º, à direita, e cada
+          faixa colorida é um <b>eixo</b> do curso. Os quadrados pequenos em cada disciplina
+          são as <b>habilidades</b> que ela desenvolve. Uma linha liga uma disciplina às que
+          dependem diretamente dela.</p>
           <p>Clique numa disciplina para ver o que ela exige e o que ela abre; clique de novo
           (ou use o botão no painel) para marcá-la como <b>concluída</b>. As disciplinas que
           passam a ter todos os pré-requisitos cumpridos começam a <b>pulsar</b>.</p>
           <p>Passe o mouse sobre uma habilidade para ver de quais habilidades ela depende
           (linhas brancas tracejadas) e quais ela prepara (linhas coloridas).</p>
           <div class="st-legend">
-            <div><svg width="18" height="18"><circle cx="9" cy="9" r="7" fill="#161d31" stroke="#3a4563" stroke-width="2"/></svg> bloqueada</div>
-            <div><svg width="18" height="18"><circle cx="9" cy="9" r="7" fill="#18223d" stroke="#5aa9ff" stroke-width="3"/></svg> disponível</div>
-            <div><svg width="18" height="18"><circle cx="9" cy="9" r="7" fill="#5aa9ff" stroke="#fff" stroke-width="1.5"/></svg> concluída</div>
-            <div><svg width="18" height="18"><circle cx="9" cy="9" r="7" fill="#18223d" stroke="#bb86ff" stroke-width="2" stroke-dasharray="4 2"/></svg> ementa transcrita (2023)</div>
+            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#161d31" stroke="#3a4563" stroke-width="2"/></svg> bloqueada</div>
+            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#18223d" stroke="#5aa9ff" stroke-width="2.5"/></svg> disponível</div>
+            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#24487e" stroke="#5aa9ff" stroke-width="2"/></svg> concluída</div>
+            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#18223d" stroke="#bb86ff" stroke-width="2" stroke-dasharray="5 3"/></svg> optativa</div>
           </div>
           <p class="st-meta" style="margin-top:14px">O progresso fica salvo apenas neste navegador.
           As habilidades são uma <b>proposta preliminar</b> do NDE.</p>`;
@@ -368,7 +409,7 @@
       const missing = [...c.pre].filter((p) => !done.has(p));
       const eixo = EIXOS[c.eixo];
       let html = `<h2>${esc(c.nome)}</h2>
-        <div class="st-meta">${c.semestre}º semestre
+        <div class="st-meta">${c.semestre}º semestre${c.optativa ? " · optativa" : ""}
           ${c.praticas.length ? " · com " + c.praticas.map(esc).join(", ") : ""}</div>
         <div><span class="st-badge eixo" style="--c:${eixo.cor}">${esc(eixo.nome)}</span>
           <span class="st-badge ${c.ementa === "legado-2023" ? "legado" : ""}">${esc(EMENTA[c.ementa] || c.ementa)}</span></div>
@@ -424,15 +465,22 @@
     // ───────── Câmera (pan/zoom) ─────────
     let vb = { x: 0, y: 0, w: 1, h: 1 };
     const apply = () => svg.setAttribute("viewBox", `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
-    function fit(radius) {
+    // Enquadra a caixa na área livre do mapa: à direita do quadro de progresso (quando ele
+    // está aberto e a janela é larga) e acima dos botões.
+    function fit([x0, y0, x1, y1]) {
       const r = svg.getBoundingClientRect();
-      const aspect = r.width / Math.max(r.height, 1) || 1;
-      const h = aspect >= 1 ? 2 * radius : (2 * radius) / aspect;
-      vb = { w: h * aspect, h, x: -(h * aspect) / 2, y: -h / 2 };
+      const wide = r.width > 900 && !hudCollapsed;
+      const left = wide ? hud.getBoundingClientRect().width + 28 : 0;
+      const bottom = root.querySelector(".st-controls").getBoundingClientRect().height + 20;
+      if (!wide) x0 = X_START - 50;   // sem a margem do quadro, o nó de ingresso entra na caixa
+      const bw = x1 - x0, bh = y1 - y0;
+      const aw = Math.max(r.width - left, 1), ah = Math.max(r.height - bottom, 1);
+      const k = Math.min(aw / bw, ah / bh);
+      vb = { w: r.width / k, h: r.height / k, x: x0 - left / k - (aw / k - bw) / 2, y: y0 - (ah / k - bh) / 2 };
       apply();
     }
     function zoomAt(px, py, k) {
-      const nw = Math.min(Math.max(vb.w / k, 250), RMAX * 3.2);
+      const nw = Math.min(Math.max(vb.w / k, 420), W * 2.2);
       k = vb.w / nw;
       vb.x = px - (px - vb.x) / k;
       vb.y = py - (py - vb.y) / k;
@@ -590,8 +638,8 @@
       }
       if (act === "in") zoomAt(vb.x + vb.w / 2, vb.y + vb.h / 2, 1.35);
       if (act === "out") zoomAt(vb.x + vb.w / 2, vb.y + vb.h / 2, 1 / 1.35);
-      if (act === "fit") fit(RMAX);
-      if (act === "core") fit(ring(4) + 90);
+      if (act === "fit") fit(BOX_ALL);
+      if (act === "core") fit(BOX_CORE);
       if (act === "reset") { select(null); setDone(new Set()); }
     });
     root.querySelector(".st-select").addEventListener("change", (e) => {
@@ -600,8 +648,9 @@
       e.target.value = "";
     });
 
-    new ResizeObserver(() => { if (vb.w === 1) fit(ring(4) + 90); }).observe(svg);
-    fit(ring(4) + 90);
+    renderHud();   // o enquadramento inicial usa a largura do quadro de progresso
+    new ResizeObserver(() => { if (vb.w === 1) fit(BOX_CORE); }).observe(svg);
+    fit(BOX_CORE);
     // Atalho de demonstração: #sim=N marca os semestres 1..N e #sel=id seleciona uma
     // disciplina (útil para apresentar um cenário). Não altera o progresso salvo.
     const hash = new URLSearchParams(location.hash.slice(1));

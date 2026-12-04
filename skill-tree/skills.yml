@@ -338,7 +338,7 @@ disciplinas:
     nome: Física Computacional
     semestre: 3
     eixo: computacao
-    curto: Computação
+    curto: Fís. Computacional
     ementa: nde
     habilidades:
       - id: comp.python

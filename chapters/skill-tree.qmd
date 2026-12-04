@@ -12,8 +12,9 @@ preliminar**, derivada dos conceitos-chave das ementas e ainda não discutida pe
 A fonte única dos dados é `skill-tree/skills.yml`.
 :::
 
-Cada anel é um semestre, do 1º, no centro, ao 8º, na borda; cada cor é um eixo do
-curso. Marque as disciplinas já concluídas para ver quais habilidades você já tem e
+Cada coluna é um semestre, do 1º, à esquerda, ao 8º, à direita; cada faixa colorida é um
+eixo do curso. Cada cartão é uma disciplina, e os quadrados pequenos são as habilidades que
+ela desenvolve. Marque as disciplinas já concluídas para ver quais habilidades você já tem e
 quais disciplinas se abrem a seguir. Para uma visão maior, use o botão **Tela cheia** ou
 [abra a árvore em uma aba própria](../skill-tree/index.html){target="_blank"}.
 
