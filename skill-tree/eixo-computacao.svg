@@ -28,7 +28,7 @@
 <text xml:space="preserve" text-anchor="middle" x="867.12" y="-160.3" font-family="Helvetica,sans-Serif" font-size="11.00">Organização de projetos e reprodutibilidade</text>
 </g>
 <!-- comp.python&#45;&gt;comp.projetos -->
-<g id="edge2" class="edge">
+<g id="edge7" class="edge">
 <title>comp.python&#45;&gt;comp.projetos</title>
 <path fill="none" stroke="#888888" d="M620.27,-147.04C654.67,-149.41 693.62,-152.1 730.21,-154.62"/>
 <polygon fill="#888888" stroke="#888888" points="729.85,-156.7 735.98,-155.02 730.14,-152.51 729.85,-156.7"/>
@@ -40,7 +40,7 @@
 <text xml:space="preserve" text-anchor="middle" x="867.12" y="-113.3" font-family="Helvetica,sans-Serif" font-size="11.00">NumPy, SciPy e Matplotlib</text>
 </g>
 <!-- comp.python&#45;&gt;comp.bibliotecas -->
-<g id="edge6" class="edge">
+<g id="edge4" class="edge">
 <title>comp.python&#45;&gt;comp.bibliotecas</title>
 <path fill="none" stroke="#888888" d="M620.27,-133.25C670.62,-129.93 730.72,-125.95 778.89,-122.77"/>
 <polygon fill="#888888" stroke="#888888" points="778.85,-124.87 784.7,-122.38 778.58,-120.68 778.85,-124.87"/>
@@ -64,27 +64,13 @@
 <text xml:space="preserve" text-anchor="middle" x="1200.5" y="-160.3" font-family="Helvetica,sans-Serif" font-size="11.00">Métodos numéricos (raízes, integrais, EDOs)</text>
 </g>
 <!-- comp.bibliotecas&#45;&gt;comp.numericos -->
-<g id="edge3" class="edge">
+<g id="edge1" class="edge">
 <title>comp.bibliotecas&#45;&gt;comp.numericos</title>
 <path fill="none" stroke="#888888" d="M947.92,-128.32C982.08,-133.16 1022.98,-138.96 1061.78,-144.47"/>
 <polygon fill="#888888" stroke="#888888" points="1061.26,-146.51 1067.5,-145.28 1061.85,-142.36 1061.26,-146.51"/>
 </g>
-<!-- lab1.python -->
-<g id="node6" class="node">
-<title>lab1.python</title>
-<polygon fill="#f4f4f4" stroke="#bbbbbb" stroke-width="1.1" points="323.5,-158 0,-158 0,-122 329.5,-122 329.5,-152 323.5,-158"/>
-<polyline fill="none" stroke="#bbbbbb" stroke-width="1.1" points="323.5,-158 323.5,-152"/>
-<polyline fill="none" stroke="#bbbbbb" stroke-width="1.1" points="329.5,-152 323.5,-152"/>
-<text xml:space="preserve" text-anchor="middle" x="164.75" y="-137.07" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#555555">Laboratório de Física Geral I · Primeiros passos em Python para dados</text>
-</g>
-<!-- lab1.python&#45;&gt;comp.python -->
-<g id="edge1" class="edge">
-<title>lab1.python&#45;&gt;comp.python</title>
-<path fill="none" stroke="#888888" d="M329.97,-140C356.22,-140 382.79,-140 407.34,-140"/>
-<polygon fill="#888888" stroke="#888888" points="407.03,-142.1 413.03,-140 407.03,-137.9 407.03,-142.1"/>
-</g>
 <!-- c2.integral -->
-<g id="node7" class="node">
+<g id="node6" class="node">
 <title>c2.integral</title>
 <polygon fill="#f4f4f4" stroke="#bbbbbb" stroke-width="1.1" points="974.12,-259 754.12,-259 754.12,-223 980.12,-223 980.12,-253 974.12,-259"/>
 <polyline fill="none" stroke="#bbbbbb" stroke-width="1.1" points="974.12,-259 974.12,-253"/>
@@ -92,13 +78,13 @@
 <text xml:space="preserve" text-anchor="middle" x="867.12" y="-238.07" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#555555">Cálculo II · Integral de Riemann e antiderivada</text>
 </g>
 <!-- c2.integral&#45;&gt;comp.numericos -->
-<g id="edge4" class="edge">
+<g id="edge2" class="edge">
 <title>c2.integral&#45;&gt;comp.numericos</title>
 <path fill="none" stroke="#888888" d="M980.36,-226.55C996.83,-223.78 1013.54,-220.59 1029.25,-217 1066.86,-208.4 1108.2,-195.61 1140.73,-184.75"/>
 <polygon fill="#888888" stroke="#888888" points="1141.08,-186.85 1146.1,-182.95 1139.74,-182.87 1141.08,-186.85"/>
 </g>
 <!-- pc2.edo&#45;separaveis -->
-<g id="node8" class="node">
+<g id="node7" class="node">
 <title>pc2.edo&#45;separaveis</title>
 <polygon fill="#f4f4f4" stroke="#bbbbbb" stroke-width="1.1" points="968.12,-83 760.12,-83 760.12,-47 974.12,-47 974.12,-77 968.12,-83"/>
 <polyline fill="none" stroke="#bbbbbb" stroke-width="1.1" points="968.12,-83 968.12,-77"/>
@@ -106,13 +92,13 @@
 <text xml:space="preserve" text-anchor="middle" x="867.12" y="-62.08" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#555555">Cálculo II · Equações diferenciais separáveis</text>
 </g>
 <!-- pc2.edo&#45;separaveis&#45;&gt;comp.numericos -->
-<g id="edge5" class="edge">
+<g id="edge3" class="edge">
 <title>pc2.edo&#45;separaveis&#45;&gt;comp.numericos</title>
 <path fill="none" stroke="#888888" d="M974.38,-67.5C993.75,-71.55 1012.96,-78.25 1029.25,-89 1051.9,-103.95 1038.73,-125.86 1061.25,-141 1061.7,-141.31 1062.16,-141.61 1062.62,-141.91"/>
 <polygon fill="#888888" stroke="#888888" points="1061.22,-143.51 1067.44,-144.81 1063.38,-139.91 1061.22,-143.51"/>
 </g>
 <!-- ml.matrizes -->
-<g id="node9" class="node">
+<g id="node8" class="node">
 <title>ml.matrizes</title>
 <polygon fill="#f4f4f4" stroke="#bbbbbb" stroke-width="1.1" points="667,-83 361.5,-83 361.5,-47 673,-47 673,-77 667,-83"/>
 <polyline fill="none" stroke="#bbbbbb" stroke-width="1.1" points="667,-83 667,-77"/>
@@ -120,10 +106,24 @@
 <text xml:space="preserve" text-anchor="middle" x="517.25" y="-62.08" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#555555">Métodos Lineares para Física · Transformações lineares e matrizes</text>
 </g>
 <!-- ml.matrizes&#45;&gt;comp.bibliotecas -->
-<g id="edge7" class="edge">
+<g id="edge5" class="edge">
 <title>ml.matrizes&#45;&gt;comp.bibliotecas</title>
 <path fill="none" stroke="#888888" d="M641.88,-83.48C687.2,-90.25 737.5,-97.77 778.97,-103.97"/>
 <polygon fill="#888888" stroke="#888888" points="778.59,-106.04 784.84,-104.85 779.22,-101.89 778.59,-106.04"/>
+</g>
+<!-- lab1.python -->
+<g id="node9" class="node">
+<title>lab1.python</title>
+<polygon fill="#f4f4f4" stroke="#bbbbbb" stroke-width="1.1" points="323.5,-158 0,-158 0,-122 329.5,-122 329.5,-152 323.5,-158"/>
+<polyline fill="none" stroke="#bbbbbb" stroke-width="1.1" points="323.5,-158 323.5,-152"/>
+<polyline fill="none" stroke="#bbbbbb" stroke-width="1.1" points="329.5,-152 323.5,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="164.75" y="-137.07" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#555555">Laboratório de Física Geral I · Primeiros passos em Python para dados</text>
+</g>
+<!-- lab1.python&#45;&gt;comp.python -->
+<g id="edge6" class="edge">
+<title>lab1.python&#45;&gt;comp.python</title>
+<path fill="none" stroke="#888888" d="M329.97,-140C356.22,-140 382.79,-140 407.34,-140"/>
+<polygon fill="#888888" stroke="#888888" points="407.03,-142.1 413.03,-140 407.03,-137.9 407.03,-142.1"/>
 </g>
 <!-- lab1.ajuste -->
 <g id="node10" class="node">

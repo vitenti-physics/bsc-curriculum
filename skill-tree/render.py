@@ -32,6 +32,7 @@ EMENTA_STYLE = {
     "nde": "rounded,filled",
     "proposta": "rounded,filled",
     "legado-2023": "rounded,filled,dashed",
+    "incompleta": "rounded,filled,dotted",
     "a-definir": "rounded,filled,dotted",
 }
 FONT = 'fontname="Helvetica"'
@@ -140,7 +141,7 @@ h = ["digraph habilidades {", "rankdir=LR; newrank=true; nodesep=0.12; ranksep=0
      'edge [color="#99999988", arrowsize=0.5];']
 for c in mains:
     nome, fill, border = EIXOS[c["eixo"]]
-    style = {"legado-2023": "rounded,filled,dashed", "a-definir": "rounded,filled,dotted"}.get(c["ementa"], "rounded,filled")
+    style = {"legado-2023": "rounded,filled,dashed", "incompleta": "rounded,filled,dotted", "a-definir": "rounded,filled,dotted"}.get(c["ementa"], "rounded,filled")
     h.append(f'subgraph cluster_{c["id"]} {{ label={q(f"{c["semestre"]}º · {c["nome"]}")}; fontsize=13; '
              f'style="{style}"; fillcolor="{fill}"; color="{border}";')
     for s in c["habilidades"]:
@@ -179,7 +180,7 @@ for eixo, (titulo, fill, border) in EIXOS.items():
          f'node [{FONT}, fontsize=11, shape=box, style="rounded,filled", fillcolor=white, penwidth=1.1];',
          'edge [color="#888888", arrowsize=0.6];']
     for c in sorted(cs, key=lambda c: c["semestre"]):
-        style = {"legado-2023": "rounded,filled,dashed", "a-definir": "rounded,filled,dotted"}.get(c["ementa"], "rounded,filled")
+        style = {"legado-2023": "rounded,filled,dashed", "incompleta": "rounded,filled,dotted", "a-definir": "rounded,filled,dotted"}.get(c["ementa"], "rounded,filled")
         e.append(f'subgraph cluster_{c["id"]} {{ label={q(str(c["semestre"]) + "º · " + c["nome"])}; fontsize=13; '
                  f'style="{style}"; fillcolor="{fill}"; color="{border}";')
         for s in c["habilidades"]:

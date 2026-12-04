@@ -1,4 +1,4 @@
-# Árvore de habilidades — PROPOSTA PRELIMINAR (rascunho para discussão no NDE)
+# Árvore de habilidades: PROPOSTA PRELIMINAR (rascunho para discussão no NDE)
 #
 # Habilidades derivadas dos "conceitos-chave" e das ementas das páginas do núcleo comum
 # e do ciclo avançado. Cada disciplina desenvolve algumas habilidades; cada habilidade
@@ -8,7 +8,7 @@
 # - `pratica_de`: disciplina de Prática que reforça as habilidades do curso principal;
 #   só lista `habilidades` próprias quando a ementa traz algo que o curso principal não tem.
 # - `ementa`: nde (proposta do NDE) | legado-2023 (transcrita do currículo vigente) |
-#   proposta (roteiros pendentes) | a-definir.
+#   proposta (roteiros ou experimentos pendentes) | incompleta | a-definir.
 # - `eixo`: fio temático, usado para colorir a visualização.
 # - `curto`: rótulo curto do nó na árvore; `ancora`: id da seção da ementa (se não for o
 #   gerado automaticamente a partir do nome).
@@ -617,6 +617,9 @@ disciplinas:
       - id: fmod.estados
         nome: Estados ligados, tunelamento e valores esperados
         requer: [fmod.schrodinger-1d, c2.improprias]
+      - id: fmod.spin
+        nome: Spin do elétron, princípio de exclusão e átomos multieletrônicos (qualitativo)
+        requer: [fmod.atomo]
 
   - id: labfm1
     nome: Laboratório de Física Moderna I
@@ -624,14 +627,20 @@ disciplinas:
     eixo: experimental
     curto: Lab. Moderna I
     ancora: sec-lab-fisica-moderna-i
-    ementa: a-definir
+    ementa: proposta
     habilidades:
       - id: labfm1.radiacao
-        nome: Experimentos sobre a quantização da radiação
+        nome: Experimentos sobre a quantização da radiação (radiação térmica, efeito fotoelétrico)
         requer: [fmod.foton, lab3.instrumentacao, lab1.relatorio, comp.dados]
+      - id: labfm1.eletron
+        nome: Experimentos sobre o elétron (razão carga/massa, Millikan)
+        requer: [fg3.magnetismo, lab3.instrumentacao, lab1.incertezas]
       - id: labfm1.atomo
-        nome: Experimentos sobre a estrutura atômica
-        requer: [fmod.atomo, lab3.instrumentacao]
+        nome: Experimentos sobre a estrutura atômica (espectros atômicos, Franck-Hertz)
+        requer: [fmod.atomo, lab3.instrumentacao, lab4.difracao]
+      - id: labfm1.difracao-eletrons
+        nome: Difração de elétrons e comprimento de onda de De Broglie
+        requer: [fmod.onda-particula, lab4.difracao]
 
   - id: fm2
     nome: Física Matemática II
@@ -696,22 +705,22 @@ disciplinas:
         requer: [em1.eletrostatica, em1.magnetostatica, fg4.maxwell]
       - id: em2.conservacao
         nome: Leis de conservação (continuidade, Poynting, momento do campo)
-        requer: [em2.maxwell, c3.teoremas]
+        requer: [em2.maxwell, c3.continuidade]
       - id: em2.calibre
         nome: Transformações de calibre
         requer: [em2.maxwell]
       - id: em2.ondas
         nome: Ondas eletromagnéticas no vácuo e na matéria
-        requer: [em2.maxwell, em1.dieletricos, fm1.fourier]
+        requer: [em2.maxwell, em1.dieletricos, em1.meios-magneticos, fg4.ondas-em, fm1.fourier]
       - id: em2.ondas-guiadas
         nome: Guias de ondas e cavidades ressonantes
         requer: [em2.ondas, em1.contorno]
       - id: em2.dispersao
         nome: Dispersão óptica nos materiais
-        requer: [em2.ondas]
+        requer: [em2.ondas, mg.oscilacoes]
       - id: em2.radiacao
         nome: Potenciais retardados e radiação de sistemas simples
-        requer: [em2.calibre, fm2.green]
+        requer: [em2.calibre, em2.conservacao, fm2.green]
 
   - id: termo
     nome: Termodinâmica
@@ -746,11 +755,17 @@ disciplinas:
     eixo: experimental
     curto: Lab. Moderna II
     ancora: sec-lab-fisica-moderna-ii
-    ementa: a-definir
+    ementa: proposta
     habilidades:
-      - id: labfm2.experimentos
-        nome: Experimentos de física moderna (a definir — estado sólido, nuclear?)
-        requer: [labfm1.radiacao, labfm1.atomo, fmod.estados]
+      - id: labfm2.atomica
+        nome: Experimentos de física atômica (efeito Zeeman)
+        requer: [labfm1.atomo, fmod.spin]
+      - id: labfm2.estado-solido
+        nome: Experimentos de física do estado sólido (raios X, resistividade, efeito Hall, diodos)
+        requer: [labfm1.radiacao, lab4.difracao, lab3.instrumentacao]
+      - id: labfm2.nuclear
+        nome: Experimentos de física nuclear (contagens, absorção de radiação)
+        requer: [labfm1.radiacao, lab1.estatistica]
 
   - id: fm3
     nome: Física Matemática III
@@ -759,11 +774,11 @@ disciplinas:
     eixo: matematica
     curto: Fís. Mat. III
     ancora: sec-fisica-matematica-iii
-    ementa: a-definir
+    ementa: incompleta
     habilidades:
       - id: fm3.variedades
         nome: Variedades; espaços tangente e cotangente
-        requer: [c3.teoremas, ml.mudanca-base]
+        requer: [c3.campos, ml.mudanca-base]
       - id: fm3.lie
         nome: Derivada de Lie e grupos de Lie
         requer: [fm3.variedades, ml.rotacoes]
@@ -796,7 +811,7 @@ disciplinas:
         requer: [ma2.canonicas, mg.dois-corpos]
       - id: ma2.campos
         nome: Teoria clássica de campos e Noether para campos
-        requer: [ma1.noether, rr.tensores]
+        requer: [ma1.noether]
 
   - id: mq1
     nome: Mecânica Quântica I
@@ -808,7 +823,7 @@ disciplinas:
     habilidades:
       - id: mq1.estrutura
         nome: Espaços lineares, operadores e notação de Dirac
-        requer: [fmod.onda-particula, ml.autovalores, fm2.hilbert]
+        requer: [fmod.onda-particula, ml.autovalores, fm2.hilbert, fm1.distribuicoes]
       - id: mq1.observaveis
         nome: Observáveis como geradores de transformações; quantização canônica
         requer: [mq1.estrutura, ma1.hamilton]
@@ -820,13 +835,13 @@ disciplinas:
         requer: [mq1.observaveis, fmod.estados]
       - id: mq1.pacote
         nome: Pacote de onda gaussiano (evolução e dispersão)
-        requer: [mq1.sistemas-1d, fm1.fourier]
+        requer: [mq1.sistemas-1d, fm1.fourier, fm2.green]
       - id: mq1.momento-angular
         nome: Momento angular, spin e adição de momento angular
         requer: [mq1.observaveis, ml.rotacoes]
       - id: mq1.hidrogenio
         nome: Potenciais centrais e átomo de hidrogênio
-        requer: [mq1.momento-angular, fm2.contorno]
+        requer: [mq1.momento-angular, mq1.sistemas-1d, fm2.contorno]
 
   - id: mest
     nome: Mecânica Estatística
@@ -837,20 +852,20 @@ disciplinas:
     ementa: nde
     habilidades:
       - id: mest.microcanonico
-        nome: Contagem de microestados e ensemble microcanônico
-        requer: [termo.estabilidade, fg2b.cinetica]
+        nome: Caminho aleatório, contagem de microestados e ensemble microcanônico
+        requer: [termo.estabilidade, fg2b.cinetica, ma1.hamilton]
       - id: mest.canonico
-        nome: Ensemble canônico e função de partição
+        nome: Ensemble canônico e função de partição (inclui o modelo de Ising unidimensional)
         requer: [mest.microcanonico, termo.legendre]
       - id: mest.grande-canonico
         nome: Ensemble grande canônico e potencial químico
         requer: [mest.canonico]
       - id: mest.quantica
         nome: Mecânica estatística quântica; estatísticas de Bose-Einstein e Fermi-Dirac
-        requer: [mest.grande-canonico, mq1.estrutura]
+        requer: [mest.grande-canonico, mq1.estrutura, fmod.spin]
       - id: mest.gases-quanticos
         nome: Gases ideais quânticos (corpo negro, elétrons livres, modelo de Debye)
-        requer: [mest.quantica, fmod.radiacao-termica]
+        requer: [mest.quantica, fmod.radiacao-termica, fmod.estados]
 
   - id: rr
     nome: Relatividade Restrita
@@ -865,13 +880,13 @@ disciplinas:
         requer: [fg1.referenciais, fg4.ondas-em]
       - id: rr.tensores
         nome: Quadrivetores, tensores e o grupo de Lorentz
-        requer: [rr.lorentz, ml.mudanca-base, c3.teoremas]
+        requer: [rr.lorentz, ml.mudanca-base, ml.rotacoes, c3.teoremas]
       - id: rr.dinamica
         nome: Dinâmica relativística, colisões e efeito Compton
         requer: [rr.tensores, mg.conservacao, fmod.foton]
       - id: rr.variacional
         nome: Princípio variacional para a partícula livre e para a partícula carregada
-        requer: [rr.dinamica, ma1.variacional]
+        requer: [rr.dinamica, ma1.lagrange, em2.calibre]
       - id: rr.em-covariante
         nome: Eletromagnetismo covariante; potenciais retardados e radiação
         requer: [rr.tensores, em2.calibre, em2.radiacao]
@@ -883,7 +898,7 @@ disciplinas:
         requer: [rr.tensores, fg4.ondas-em]
       - id: rr.equivalencia
         nome: Referenciais acelerados e princípio da equivalência
-        requer: [rr.dinamica]
+        requer: [rr.dinamica, mg.nao-inerciais]
 
   # ───────────────────────── 8º semestre ─────────────────────────
 
@@ -906,13 +921,13 @@ disciplinas:
         requer: [mq1.observaveis, mq1.momento-angular, ma1.noether]
       - id: mq2.perturbacao
         nome: Teoria de perturbação independente e dependente do tempo
-        requer: [mq1.sistemas-1d, c1.taylor]
+        requer: [mq1.sistemas-1d]
       - id: mq2.aproximacoes
         nome: Métodos de aproximação WKB e variacional
-        requer: [mq2.perturbacao]
+        requer: [mq1.sistemas-1d]
       - id: mq2.alem
         nome: Equações relativísticas e integrais de caminho
-        requer: [mq2.simetrias, rr.tensores]
+        requer: [mq2.simetrias, rr.dinamica]
 
   - id: es
     nome: Introdução à Física do Estado Sólido
@@ -923,7 +938,7 @@ disciplinas:
     ementa: nde
     habilidades:
       - id: es.redes
-        nome: Simetrias espaciais, redes de Bravais e rede recíproca
+        nome: Simetrias espaciais, cristais como quebra de simetria, redes de Bravais e rede recíproca
         requer: [ml.rotacoes, fm1.fourier]
       - id: es.difracao
         nome: Difração e fator de estrutura
@@ -932,14 +947,14 @@ disciplinas:
         nome: Elasticidade linear e ondas elásticas
         requer: [es.redes, mg.oscilacoes]
       - id: es.fonons
-        nome: Vibrações da rede, fônons e propriedades térmicas
+        nome: Vibrações da rede, fônons (modos de Nambu-Goldstone) e propriedades térmicas
         requer: [es.elasticidade, mq1.sistemas-1d, mest.gases-quanticos]
       - id: es.eletrons-livres
         nome: Gás de elétrons livres
         requer: [mest.gases-quanticos]
       - id: es.bandas
-        nome: Teorema de Bloch e estrutura de bandas
-        requer: [es.redes, es.eletrons-livres, mq2.simetrias]
+        nome: Teorema de Bloch, elétrons quase livres, ligação forte e estrutura de bandas
+        requer: [es.redes, es.eletrons-livres, mq2.simetrias, mq2.perturbacao]
       - id: es.materiais
         nome: Metais, isolantes e semicondutores
         requer: [es.bandas]
