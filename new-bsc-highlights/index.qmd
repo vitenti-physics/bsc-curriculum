@@ -280,7 +280,7 @@ format:
     <g class="plano"><rect x="810" y="204" width="240" height="84" rx="10"/><text class="h" x="930" y="254" text-anchor="middle">Plano de ensino</text></g>
   </g>
   <g class="fragment" data-fragment-index="2">
-    <line class="arrow" x1="686" y1="350" x2="846" y2="414" marker-end="url(#arr)"/><text class="verb" x="752" y="408" text-anchor="middle">referência</text>
+    <line class="arrow" x1="686" y1="350" x2="846" y2="414" marker-end="url(#arr)"/><text class="verb" x="722" y="424" text-anchor="middle">referência</text>
     <g class="who"><g transform="translate(896,424) scale(1.2)"><circle cx="0" cy="-14" r="9"/><path d="M-17 16c0-10 7.6-17 17-17s17 7 17 17z"/></g><g transform="translate(930,418) scale(1.5)"><circle cx="0" cy="-14" r="9"/><path d="M-17 16c0-10 7.6-17 17-17s17 7 17 17z"/></g><g transform="translate(964,424) scale(1.2)"><circle cx="0" cy="-14" r="9"/><path d="M-17 16c0-10 7.6-17 17-17s17 7 17 17z"/></g></g><text class="h" x="1000" y="428">Colegiado</text>
     <line class="arrow" x1="930" y1="378" x2="930" y2="296" marker-end="url(#arr)"/><text class="verb" x="944" y="344">avalia</text>
   </g>
