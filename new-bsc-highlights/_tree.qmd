@@ -1,0 +1,145 @@
+```{=html}
+<div class="ltree-cap">
+  <span class="base">Uma seta: a disciplina usa habilidades da anterior (proposta preliminar, a partir das ementas)</span>
+  <span class="fragment fade-in-then-out sel-up" data-fragment-index="1">O que <strong>Mecânica Quântica I</strong> exige</span>
+  <span class="fragment fade-in-then-out sel-down" data-fragment-index="2">O que <strong>Métodos Lineares para Física</strong> prepara</span>
+</div>
+<svg class="ltree" viewBox="0 0 1280 492" width="1280" height="492" role="img" aria-label="Dependências entre as disciplinas, por semestre e por eixo">
+  <defs><marker id="lt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 1L10 5L0 9z" fill="context-stroke"/></marker></defs>
+  <rect x="152" y="0" width="556" height="492" rx="10" fill="#f2f5f3"/>
+  <rect x="712" y="0" width="556" height="492" rx="10" fill="#e3e9e6"/>
+  <text class="bandt" x="430" y="26" text-anchor="middle">Núcleo comum</text>
+  <text class="bandt" x="990" y="26" text-anchor="middle">Ciclo avançado</text>
+  <text class="semt" x="220.0" y="54" text-anchor="middle">1º</text>
+  <text class="semt" x="360.0" y="54" text-anchor="middle">2º</text>
+  <text class="semt" x="500.0" y="54" text-anchor="middle">3º</text>
+  <text class="semt" x="640.0" y="54" text-anchor="middle">4º</text>
+  <text class="semt" x="780.0" y="54" text-anchor="middle">5º</text>
+  <text class="semt" x="920.0" y="54" text-anchor="middle">6º</text>
+  <text class="semt" x="1060.0" y="54" text-anchor="middle">7º</text>
+  <text class="semt" x="1200.0" y="54" text-anchor="middle">8º</text>
+  <text class="rowt" x="140" y="131" text-anchor="end">Matemática</text>
+  <text class="rowt" x="140" y="200" text-anchor="end">Mecânica</text>
+  <text class="rowt" x="140" y="237" text-anchor="end">Ondas e</text>
+  <text class="rowt" x="140" y="255" text-anchor="end">termodinâmica</text>
+  <text class="rowt" x="140" y="283" text-anchor="end">Eletromagnetismo e</text>
+  <text class="rowt" x="140" y="301" text-anchor="end">relatividade</text>
+  <text class="rowt" x="140" y="352" text-anchor="end">Moderna e</text>
+  <text class="rowt" x="140" y="370" text-anchor="end">quântica</text>
+  <text class="rowt" x="140" y="430" text-anchor="end">Experimental</text>
+  <text class="rowt" x="140" y="476" text-anchor="end">Computação</text>
+  <path class="edge u-sel" data-a="c1" data-b="c2" d="M282.0,103.0 C290.0,103.0 290.0,103.0 297.0,103.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="c1" data-b="fg1" d="M282.0,103.0 C308.0,103.0 308.0,195.0 283.0,195.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="c1" data-b="lab1" d="M282.0,103.0 C308.0,103.0 308.0,425.0 283.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="c2" data-b="c3" d="M422.0,103.0 C430.0,103.0 430.0,103.0 437.0,103.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="c2" data-b="comp" d="M422.0,103.0 C430.0,103.0 430.0,471.0 437.0,471.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="c2" data-b="fg2b" d="M422.0,103.0 C448.0,103.0 448.0,241.0 423.0,241.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="c3" data-b="fg3" d="M562.0,103.0 C588.0,103.0 588.0,287.0 563.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="c3" data-b="mvc" d="M562.0,103.0 C588.0,103.0 588.0,149.0 563.0,149.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="c4" data-b="fm1" d="M702.0,103.0 C728.0,103.0 728.0,149.0 703.0,149.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="c4" data-b="mg" d="M702.0,103.0 C710.0,103.0 710.0,195.0 717.0,195.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="comp" data-b="labfm1" d="M562.0,471.0 C640.0,471.0 640.0,425.0 717.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="em1" data-b="em2" d="M842.0,287.0 C850.0,287.0 850.0,287.0 857.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="em2" data-b="rr" d="M982.0,287.0 C990.0,287.0 990.0,287.0 997.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="fb" data-b="c1" d="M282.0,149.0 C308.0,149.0 308.0,103.0 283.0,103.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="fg1" data-b="c3" d="M282.0,195.0 C360.0,195.0 360.0,103.0 437.0,103.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="fg1" data-b="fg2a" d="M282.0,195.0 C290.0,195.0 290.0,241.0 297.0,241.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="fg1" data-b="fg2b" d="M282.0,195.0 C322.0,195.0 322.0,241.0 361.0,241.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="fg1" data-b="ml" d="M282.0,195.0 C290.0,195.0 290.0,149.0 297.0,149.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="fg2a" data-b="fg3" d="M358.0,241.0 C398.0,241.0 398.0,287.0 437.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="fg2a" data-b="lab2" d="M358.0,241.0 C384.0,241.0 448.0,425.0 423.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="fg2a" data-b="mg" d="M358.0,241.0 C538.0,241.0 538.0,195.0 717.0,195.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="fg2b" data-b="fmod" d="M422.0,241.0 C570.0,241.0 570.0,333.0 717.0,333.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="fg2b" data-b="lab2" d="M422.0,241.0 C448.0,241.0 448.0,425.0 423.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="fg2b" data-b="termo" d="M422.0,241.0 C640.0,241.0 640.0,241.0 857.0,241.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="fg3" data-b="em1" d="M562.0,287.0 C640.0,287.0 640.0,287.0 717.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="fg3" data-b="fg4" d="M562.0,287.0 C570.0,287.0 570.0,287.0 577.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="fg3" data-b="lab3" d="M562.0,287.0 C588.0,287.0 588.0,425.0 563.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="fg4" data-b="em2" d="M702.0,287.0 C780.0,287.0 780.0,287.0 857.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="fg4" data-b="fmod" d="M702.0,287.0 C710.0,287.0 710.0,333.0 717.0,333.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="fg4" data-b="lab4" d="M702.0,287.0 C728.0,287.0 728.0,425.0 703.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="fm1" data-b="fm2" d="M702.0,149.0 C710.0,149.0 710.0,149.0 717.0,149.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="fm1" data-b="fmod" d="M702.0,149.0 C710.0,149.0 710.0,333.0 717.0,333.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="fm2" data-b="em1" d="M842.0,149.0 C868.0,149.0 868.0,287.0 843.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="fm2" data-b="mq1" d="M842.0,149.0 C920.0,149.0 920.0,333.0 997.0,333.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="fmod" data-b="labfm1" d="M842.0,333.0 C868.0,333.0 868.0,425.0 843.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="fmod" data-b="mq1" d="M842.0,333.0 C920.0,333.0 920.0,333.0 997.0,333.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="fmod" data-b="rr" d="M842.0,333.0 C920.0,333.0 920.0,287.0 997.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="lab1" data-b="comp" d="M282.0,425.0 C360.0,425.0 360.0,471.0 437.0,471.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="lab1" data-b="lab2" d="M282.0,425.0 C290.0,425.0 290.0,425.0 297.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="lab1" data-b="lab3" d="M282.0,425.0 C360.0,425.0 360.0,425.0 437.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="lab1" data-b="lab4" d="M282.0,425.0 C430.0,425.0 430.0,425.0 577.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="lab3" data-b="labfm1" d="M562.0,425.0 C640.0,425.0 640.0,425.0 717.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="labfm1" data-b="labfm2" d="M842.0,425.0 C850.0,425.0 850.0,425.0 857.0,425.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="ma1" data-b="fm3" d="M982.0,195.0 C1008.0,195.0 1008.0,149.0 983.0,149.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="ma1" data-b="mq1" d="M982.0,195.0 C990.0,195.0 990.0,333.0 997.0,333.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="ma1" data-b="rr" d="M982.0,195.0 C990.0,195.0 990.0,287.0 997.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="mest" data-b="es" d="M1122.0,241.0 C1130.0,241.0 1130.0,379.0 1137.0,379.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="mg" data-b="ma1" d="M842.0,195.0 C850.0,195.0 850.0,195.0 857.0,195.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="ml" data-b="comp" d="M422.0,149.0 C430.0,149.0 430.0,471.0 437.0,471.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="ml" data-b="fg3" d="M422.0,149.0 C430.0,149.0 430.0,287.0 437.0,287.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="ml" data-b="fm1" d="M422.0,149.0 C500.0,149.0 500.0,149.0 577.0,149.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel d-sel" data-a="ml" data-b="mg" d="M422.0,149.0 C570.0,149.0 570.0,195.0 717.0,195.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="mq1" data-b="mest" d="M1122.0,333.0 C1148.0,333.0 1148.0,241.0 1123.0,241.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="mq1" data-b="mq2" d="M1122.0,333.0 C1130.0,333.0 1130.0,333.0 1137.0,333.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="mq2" data-b="es" d="M1262.0,333.0 C1288.0,333.0 1288.0,379.0 1263.0,379.0" marker-end="url(#lt-arr)"/>
+  <path class="edge u-sel" data-a="mvc" data-b="c4" d="M562.0,149.0 C570.0,149.0 570.0,103.0 577.0,103.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="rr" data-b="ma2" d="M1122.0,287.0 C1148.0,287.0 1148.0,195.0 1123.0,195.0" marker-end="url(#lt-arr)"/>
+  <path class="edge d-sel" data-a="rr" data-b="mq2" d="M1122.0,287.0 C1130.0,287.0 1130.0,333.0 1137.0,333.0" marker-end="url(#lt-arr)"/>
+  <path class="edge " data-a="termo" data-b="mest" d="M982.0,241.0 C990.0,241.0 990.0,241.0 997.0,241.0" marker-end="url(#lt-arr)"/>
+  <g class="node nc u-sel" data-id="fb"><title>Física Básica</title><rect x="158.0" y="132.0" width="124.0" height="34" rx="6"/><text x="220.0" y="154.0" text-anchor="middle">Física Básica</text></g>
+  <g class="node nc u-sel" data-id="c1"><title>Cálculo I</title><rect x="158.0" y="86.0" width="124.0" height="34" rx="6"/><text x="220.0" y="108.0" text-anchor="middle">Cálculo I</text></g>
+  <g class="node nc u-sel" data-id="fg1"><title>Física Geral I</title><rect x="158.0" y="178.0" width="124.0" height="34" rx="6"/><text x="220.0" y="200.0" text-anchor="middle">Física Geral I</text></g>
+  <g class="node nc " data-id="lab1"><title>Laboratório de Física Geral I</title><rect x="158.0" y="408.0" width="124.0" height="34" rx="6"/><text x="220.0" y="430.0" text-anchor="middle">Lab. FG I</text></g>
+  <g class="node nc u-sel" data-id="c2"><title>Cálculo II</title><rect x="298.0" y="86.0" width="124.0" height="34" rx="6"/><text x="360.0" y="108.0" text-anchor="middle">Cálculo II</text></g>
+  <g class="node nc u-sel d-sel pick-down" data-id="ml"><title>Métodos Lineares para Física</title><rect x="298.0" y="132.0" width="124.0" height="34" rx="6"/><text x="360.0" y="154.0" text-anchor="middle">Mét. Lineares</text></g>
+  <g class="node nc u-sel" data-id="fg2a"><title>Física Geral IIa</title><rect x="298.0" y="224.0" width="60.0" height="34" rx="6"/><text x="328.0" y="246.0" text-anchor="middle">FG IIa</text></g>
+  <g class="node nc u-sel" data-id="fg2b"><title>Física Geral IIb</title><rect x="362.0" y="224.0" width="60.0" height="34" rx="6"/><text x="392.0" y="246.0" text-anchor="middle">FG IIb</text></g>
+  <g class="node nc " data-id="lab2"><title>Laboratório de Física Geral II</title><rect x="298.0" y="408.0" width="124.0" height="34" rx="6"/><text x="360.0" y="430.0" text-anchor="middle">Lab. FG II</text></g>
+  <g class="node nc u-sel" data-id="c3"><title>Cálculo III</title><rect x="438.0" y="86.0" width="124.0" height="34" rx="6"/><text x="500.0" y="108.0" text-anchor="middle">Cálculo III</text></g>
+  <g class="node nc d-sel" data-id="comp"><title>Física Computacional</title><rect x="438.0" y="454.0" width="124.0" height="34" rx="6"/><text x="500.0" y="476.0" text-anchor="middle">Fís. Comput.</text></g>
+  <g class="node nc u-sel d-sel" data-id="fg3"><title>Física Geral III</title><rect x="438.0" y="270.0" width="124.0" height="34" rx="6"/><text x="500.0" y="292.0" text-anchor="middle">Física Geral III</text></g>
+  <g class="node nc d-sel" data-id="lab3"><title>Laboratório de Física Geral III</title><rect x="438.0" y="408.0" width="124.0" height="34" rx="6"/><text x="500.0" y="430.0" text-anchor="middle">Lab. FG III</text></g>
+  <g class="node nc u-sel" data-id="mvc"><title>Métodos de Variáveis Complexas para a Física</title><rect x="438.0" y="132.0" width="124.0" height="34" rx="6"/><text x="500.0" y="154.0" text-anchor="middle">Var. Complexas</text></g>
+  <g class="node nc u-sel" data-id="c4"><title>Cálculo IV</title><rect x="578.0" y="86.0" width="124.0" height="34" rx="6"/><text x="640.0" y="108.0" text-anchor="middle">Cálculo IV</text></g>
+  <g class="node nc u-sel d-sel" data-id="fg4"><title>Física Geral IV</title><rect x="578.0" y="270.0" width="124.0" height="34" rx="6"/><text x="640.0" y="292.0" text-anchor="middle">Física Geral IV</text></g>
+  <g class="node nc d-sel" data-id="lab4"><title>Laboratório de Física Geral IV</title><rect x="578.0" y="408.0" width="124.0" height="34" rx="6"/><text x="640.0" y="430.0" text-anchor="middle">Lab. FG IV</text></g>
+  <g class="node nc u-sel d-sel" data-id="fm1"><title>Física Matemática I</title><rect x="578.0" y="132.0" width="124.0" height="34" rx="6"/><text x="640.0" y="154.0" text-anchor="middle">Fís. Mat. I</text></g>
+  <g class="node ca u-sel d-sel" data-id="mg"><title>Mecânica Geral</title><rect x="718.0" y="178.0" width="124.0" height="34" rx="6"/><text x="780.0" y="200.0" text-anchor="middle">Mecânica Geral</text></g>
+  <g class="node ca d-sel" data-id="em1"><title>Eletromagnetismo I</title><rect x="718.0" y="270.0" width="124.0" height="34" rx="6"/><text x="780.0" y="292.0" text-anchor="middle">Eletromag. I</text></g>
+  <g class="node ca u-sel d-sel" data-id="fmod"><title>Física Moderna</title><rect x="718.0" y="316.0" width="124.0" height="34" rx="6"/><text x="780.0" y="338.0" text-anchor="middle">Física Moderna</text></g>
+  <g class="node ca d-sel" data-id="labfm1"><title>Laboratório de Física Moderna I</title><rect x="718.0" y="408.0" width="124.0" height="34" rx="6"/><text x="780.0" y="430.0" text-anchor="middle">Lab. Moderna I</text></g>
+  <g class="node ca u-sel d-sel" data-id="fm2"><title>Física Matemática II</title><rect x="718.0" y="132.0" width="124.0" height="34" rx="6"/><text x="780.0" y="154.0" text-anchor="middle">Fís. Mat. II</text></g>
+  <g class="node ca u-sel d-sel" data-id="ma1"><title>Mecânica Analítica I</title><rect x="858.0" y="178.0" width="124.0" height="34" rx="6"/><text x="920.0" y="200.0" text-anchor="middle">Analítica I</text></g>
+  <g class="node ca d-sel" data-id="em2"><title>Eletromagnetismo II</title><rect x="858.0" y="270.0" width="124.0" height="34" rx="6"/><text x="920.0" y="292.0" text-anchor="middle">Eletromag. II</text></g>
+  <g class="node ca " data-id="termo"><title>Termodinâmica</title><rect x="858.0" y="224.0" width="124.0" height="34" rx="6"/><text x="920.0" y="246.0" text-anchor="middle">Termodinâmica</text></g>
+  <g class="node ca d-sel" data-id="labfm2"><title>Laboratório de Física Moderna II</title><rect x="858.0" y="408.0" width="124.0" height="34" rx="6"/><text x="920.0" y="430.0" text-anchor="middle">Lab. Moderna II</text></g>
+  <g class="node opt d-sel" data-id="fm3"><title>Física Matemática III</title><rect x="858.0" y="132.0" width="124.0" height="34" rx="6"/><text x="920.0" y="154.0" text-anchor="middle">Fís. Mat. III</text></g>
+  <g class="node opt d-sel" data-id="ma2"><title>Mecânica Analítica II</title><rect x="998.0" y="178.0" width="124.0" height="34" rx="6"/><text x="1060.0" y="200.0" text-anchor="middle">Analítica II</text></g>
+  <g class="node ca u-sel d-sel pick-up" data-id="mq1"><title>Mecânica Quântica I</title><rect x="998.0" y="316.0" width="124.0" height="34" rx="6"/><text x="1060.0" y="338.0" text-anchor="middle">Quântica I</text></g>
+  <g class="node ca d-sel" data-id="mest"><title>Mecânica Estatística</title><rect x="998.0" y="224.0" width="124.0" height="34" rx="6"/><text x="1060.0" y="246.0" text-anchor="middle">Mec. Estatística</text></g>
+  <g class="node ca d-sel" data-id="rr"><title>Relatividade Restrita</title><rect x="998.0" y="270.0" width="124.0" height="34" rx="6"/><text x="1060.0" y="292.0" text-anchor="middle">Relatividade</text></g>
+  <g class="node ca d-sel" data-id="mq2"><title>Mecânica Quântica II</title><rect x="1138.0" y="316.0" width="124.0" height="34" rx="6"/><text x="1200.0" y="338.0" text-anchor="middle">Quântica II</text></g>
+  <g class="node ca d-sel" data-id="es"><title>Introdução à Física do Estado Sólido</title><rect x="1138.0" y="362.0" width="124.0" height="34" rx="6"/><text x="1200.0" y="384.0" text-anchor="middle">Estado Sólido</text></g>
+</svg>
+<script>
+// Passar o mouse sobre uma disciplina destaca o que ela exige e o que ela prepara.
+(() => {
+  const rel = {"fb": {"up": [], "down": ["c1", "c2", "c3", "c4", "comp", "em1", "em2", "es", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fm3", "fmod", "lab1", "lab2", "lab3", "lab4", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "ml", "mq1", "mq2", "mvc", "rr", "termo"]}, "c1": {"up": ["fb"], "down": ["c2", "c3", "c4", "comp", "em1", "em2", "es", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fm3", "fmod", "lab1", "lab2", "lab3", "lab4", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "ml", "mq1", "mq2", "mvc", "rr", "termo"]}, "fg1": {"up": ["c1", "fb"], "down": ["c3", "c4", "comp", "em1", "em2", "es", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fm3", "fmod", "lab2", "lab3", "lab4", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "ml", "mq1", "mq2", "mvc", "rr", "termo"]}, "lab1": {"up": ["c1", "fb"], "down": ["comp", "lab2", "lab3", "lab4", "labfm1", "labfm2"]}, "c2": {"up": ["c1", "fb"], "down": ["c3", "c4", "comp", "em1", "em2", "es", "fg2b", "fg3", "fg4", "fm1", "fm2", "fm3", "fmod", "lab2", "lab3", "lab4", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "mq1", "mq2", "mvc", "rr", "termo"]}, "ml": {"up": ["c1", "fb", "fg1"], "down": ["comp", "em1", "em2", "es", "fg3", "fg4", "fm1", "fm2", "fm3", "fmod", "lab3", "lab4", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "mq1", "mq2", "rr"]}, "fg2a": {"up": ["c1", "fb", "fg1"], "down": ["em1", "em2", "es", "fg3", "fg4", "fm3", "fmod", "lab2", "lab3", "lab4", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "mq1", "mq2", "rr"]}, "fg2b": {"up": ["c1", "c2", "fb", "fg1"], "down": ["es", "fmod", "lab2", "labfm1", "labfm2", "ma2", "mest", "mq1", "mq2", "rr", "termo"]}, "lab2": {"up": ["c1", "c2", "fb", "fg1", "fg2a", "fg2b", "lab1"], "down": []}, "c3": {"up": ["c1", "c2", "fb", "fg1"], "down": ["c4", "em1", "em2", "es", "fg3", "fg4", "fm1", "fm2", "fm3", "fmod", "lab3", "lab4", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "mq1", "mq2", "mvc", "rr"]}, "comp": {"up": ["c1", "c2", "fb", "fg1", "lab1", "ml"], "down": ["labfm1", "labfm2"]}, "fg3": {"up": ["c1", "c2", "c3", "fb", "fg1", "fg2a", "ml"], "down": ["em1", "em2", "es", "fg4", "fmod", "lab3", "lab4", "labfm1", "labfm2", "ma2", "mest", "mq1", "mq2", "rr"]}, "lab3": {"up": ["c1", "c2", "c3", "fb", "fg1", "fg2a", "fg3", "lab1", "ml"], "down": ["labfm1", "labfm2"]}, "mvc": {"up": ["c1", "c2", "c3", "fb", "fg1"], "down": ["c4", "em1", "em2", "es", "fm1", "fm2", "fm3", "fmod", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "mq1", "mq2", "rr"]}, "c4": {"up": ["c1", "c2", "c3", "fb", "fg1", "mvc"], "down": ["em1", "em2", "es", "fm1", "fm2", "fm3", "fmod", "labfm1", "labfm2", "ma1", "ma2", "mest", "mg", "mq1", "mq2", "rr"]}, "fg4": {"up": ["c1", "c2", "c3", "fb", "fg1", "fg2a", "fg3", "ml"], "down": ["em2", "es", "fmod", "lab4", "labfm1", "labfm2", "ma2", "mest", "mq1", "mq2", "rr"]}, "lab4": {"up": ["c1", "c2", "c3", "fb", "fg1", "fg2a", "fg3", "fg4", "lab1", "ml"], "down": []}, "fm1": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "ml", "mvc"], "down": ["em1", "em2", "es", "fm2", "fmod", "labfm1", "labfm2", "ma2", "mest", "mq1", "mq2", "rr"]}, "mg": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "fg2a", "ml", "mvc"], "down": ["es", "fm3", "ma1", "ma2", "mest", "mq1", "mq2", "rr"]}, "em1": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "fg2a", "fg3", "fm1", "fm2", "ml", "mvc"], "down": ["em2", "es", "ma2", "mq2", "rr"]}, "fmod": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "ml", "mvc"], "down": ["es", "labfm1", "labfm2", "ma2", "mest", "mq1", "mq2", "rr"]}, "labfm1": {"up": ["c1", "c2", "c3", "c4", "comp", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fmod", "lab1", "lab3", "ml", "mvc"], "down": ["labfm2"]}, "fm2": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "fm1", "ml", "mvc"], "down": ["em1", "em2", "es", "ma2", "mest", "mq1", "mq2", "rr"]}, "ma1": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "fg2a", "mg", "ml", "mvc"], "down": ["es", "fm3", "ma2", "mest", "mq1", "mq2", "rr"]}, "em2": {"up": ["c1", "c2", "c3", "c4", "em1", "fb", "fg1", "fg2a", "fg3", "fg4", "fm1", "fm2", "ml", "mvc"], "down": ["es", "ma2", "mq2", "rr"]}, "termo": {"up": ["c1", "c2", "fb", "fg1", "fg2b"], "down": ["es", "mest"]}, "labfm2": {"up": ["c1", "c2", "c3", "c4", "comp", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fmod", "lab1", "lab3", "labfm1", "ml", "mvc"], "down": []}, "fm3": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "fg2a", "ma1", "mg", "ml", "mvc"], "down": []}, "ma2": {"up": ["c1", "c2", "c3", "c4", "em1", "em2", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fmod", "ma1", "mg", "ml", "mvc", "rr"], "down": []}, "mq1": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fmod", "ma1", "mg", "ml", "mvc"], "down": ["es", "mest", "mq2"]}, "mest": {"up": ["c1", "c2", "c3", "c4", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fmod", "ma1", "mg", "ml", "mq1", "mvc", "termo"], "down": ["es"]}, "rr": {"up": ["c1", "c2", "c3", "c4", "em1", "em2", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fmod", "ma1", "mg", "ml", "mvc"], "down": ["es", "ma2", "mq2"]}, "mq2": {"up": ["c1", "c2", "c3", "c4", "em1", "em2", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fmod", "ma1", "mg", "ml", "mq1", "mvc", "rr"], "down": ["es"]}, "es": {"up": ["c1", "c2", "c3", "c4", "em1", "em2", "fb", "fg1", "fg2a", "fg2b", "fg3", "fg4", "fm1", "fm2", "fmod", "ma1", "mest", "mg", "ml", "mq1", "mq2", "mvc", "rr", "termo"], "down": []}};
+  const svg = document.querySelector("svg.ltree");
+  const parts = svg.querySelectorAll(".node, .edge");
+  const show = (id) => {
+    const keep = new Set([id, ...rel[id].up, ...rel[id].down]);
+    const lit = (e) => e.dataset.id ? keep.has(e.dataset.id)
+      : (e.dataset.b === id || rel[id].up.includes(e.dataset.b)) && rel[id].up.includes(e.dataset.a)
+        || (e.dataset.a === id || rel[id].down.includes(e.dataset.a)) && rel[id].down.includes(e.dataset.b);
+    svg.classList.add("hovering");
+    parts.forEach((e) => e.classList.toggle("lit", lit(e)));
+  };
+  svg.querySelectorAll(".node").forEach((n) => {
+    n.addEventListener("mouseenter", () => show(n.dataset.id));
+    n.addEventListener("mouseleave", () => svg.classList.remove("hovering"));
+  });
+})();
+</script>
+```

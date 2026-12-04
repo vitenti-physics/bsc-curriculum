@@ -1,0 +1,516 @@
+/*-- scss:defaults --*/
+$body-bg: #ffffff;
+$body-color: #191919;
+$presentation-heading-color: #191919;
+$presentation-font-size-root: 32px;
+$font-family-sans-serif: "Barlow", "Source Sans Pro", Helvetica, sans-serif;
+$presentation-heading-font: "Barlow", "Source Sans Pro", Helvetica, sans-serif;
+$presentation-heading-font-weight: 600;
+$link-color: #00754d;
+
+/*-- scss:rules --*/
+:root {
+  --text-secondary: #666666;
+  --uel-green: #00754d;   /* verde de portal.uel.br */
+  --c-obr: #00754d;   /* disciplinas obrigatórias e TCC */
+  --c-nc: #a6cfc1;    /* obrigatórias do núcleo comum (tom claro do mesmo verde) */
+  --c-opt: #f47230;   /* optativas */
+  --c-top: #257de0;   /* Tópicos Especiais */
+  --c-aex: #9a9a9a;   /* AEX */
+  --c-aac: #c9c9c9;   /* atividades acadêmicas complementares */
+}
+
+/* Identidade da UEL: faixa verde nos títulos, capa com o logotipo. */
+.reveal .slides section > h2 {
+  border-left: 10px solid var(--uel-green);
+  padding-left: 16px;
+}
+.reveal .progress span { background: var(--uel-green); }
+.reveal .slides section#title-slide {
+  text-align: left;
+  border-left: 14px solid var(--uel-green);
+  padding-left: 40px;
+  box-sizing: border-box;
+}
+.reveal #title-slide h1.title { font-size: 2.1em; }
+.reveal #title-slide .subtitle { color: var(--uel-green); font-weight: 500; }
+.reveal #title-slide .quarto-title-authors { justify-content: flex-start; }
+.reveal #title-slide .quarto-title-author { padding-left: 0; text-align: left; }
+
+/* Carga horária: barras na mesma escala (3056 h = 100% da trilha). Cada bloco de
+   optativa ou de Tópicos Especiais é uma disciplina de 60 h. */
+.hours-legend {
+  display: flex;
+  gap: 1.4em;
+  font-size: 20px;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+.hours-legend .key::before {
+  content: "";
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  border-radius: 3px;
+  margin-right: 0.35em;
+  vertical-align: -0.1em;
+  background: var(--k);
+}
+
+.hours-panel { margin-bottom: 26px; }
+.reveal .hours-panel h3 {
+  font-size: 26px;
+  margin: 0 0 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hours-panel h3 svg { width: 30px; height: 30px; fill: none; stroke: #191919; stroke-width: 2; }
+
+.hours-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;   /* espaço para as anotações entre as linhas */
+}
+.hours-row .year {
+  width: 100px;
+  font-size: 20px;
+  color: var(--text-secondary);
+}
+.hours-row .track {
+  flex: 1;
+  display: flex;
+  gap: 2px;
+  height: 44px;
+}
+.hours-row .total {
+  width: 190px;
+  margin-left: 12px;
+  white-space: nowrap;
+  font-size: 22px;
+  font-weight: 600;
+}
+.hours-row .delta {
+  margin-left: 8px;
+  padding: 1px 8px;
+  border: 2px solid #191919;
+  border-radius: 999px;
+  font-size: 20px;
+}
+
+.seg, .units, .gap {
+  height: 44px;
+  width: 0;
+  flex: none;
+  box-sizing: border-box;
+  transition: width 0.9s ease;
+}
+.gap { width: calc(var(--v) / 3056 * 100%); }
+.seg {
+  border-radius: 4px;
+  font-size: 20px;
+  line-height: 44px;
+  padding-left: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.units {
+  display: flex;
+  gap: 2px;
+  position: relative;
+}
+.units i { flex: 1; min-width: 0; border-radius: 4px; }
+
+.seg.obr { background: var(--c-obr); color: #ffffff; }
+.seg.opt, .units.opt i { background: var(--c-opt); }
+.seg.top, .units.top i { background: var(--c-top); }
+.seg.aex { background: var(--c-aex); color: #191919; }
+.seg.aac { background: var(--c-aac); }
+.seg.opt, .seg.top, .seg.aac { padding-left: 0; color: #191919; }
+
+/* As barras crescem quando o slide entra (painel .auto) ou quando o passo aparece. */
+.reveal section.present .hours-panel.auto :is(.seg, .units),
+.hours-panel.visible :is(.seg, .units),
+html:is(.print-pdf, .reveal-print) :is(.seg, .units) {
+  width: calc(var(--v) / 3056 * 100%);
+}
+.hours-row + .hours-row :is(.seg, .units) { transition-delay: 0.4s; }
+.hours-panel.visible .hours-row.diff:not(.visible) :is(.seg, .units) { width: 0; }
+.hours-row.diff :is(.seg, .units) { transition-delay: 0s; }
+
+/* Linha "Diferença": começa no total de 2023; os valores ficam abaixo dos blocos. */
+.hours-row.diff .seg { overflow: visible; position: relative; padding: 0; }
+.hours-row.diff .seg span {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 18px;
+  line-height: 26px;
+  color: #191919;
+}
+
+/* Anotações das optativas, no último passo. */
+.callout-opt {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 20px;
+  line-height: 28px;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.callout-opt.below { top: 100%; }
+.callout-opt.above { bottom: 100%; }
+.units.hl { outline: 2px solid transparent; outline-offset: 2px; border-radius: 5px; transition: width 0.9s ease, outline-color 0.5s ease; }
+.reveal section:has(.hours-row.diff.visible) .callout-opt,
+html:is(.print-pdf, .reveal-print) .callout-opt { opacity: 1; }
+.reveal section:has(.hours-row.diff.visible) .units.hl { outline-color: #191919; }
+
+/* Dois blocos: uma coluna por semestre, uma linha por sequência de disciplinas.
+   --c é o semestre (1 a 8) e --r a linha (1 a 8). */
+.blocks {
+  display: grid;
+  grid-template-columns: 180px repeat(8, 1fr);
+  grid-template-rows: 34px 28px repeat(8, 58px);
+  position: relative;
+}
+.blocks .band {
+  grid-row: 1 / -1;
+  border-radius: 10px;
+  margin: 0 3px;
+  font-size: 21px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 34px;
+}
+.blocks .band.nc { grid-column: 2 / 6; background: #f2f5f3; }
+.blocks .band.ca { grid-column: 6 / 10; background: #e3e9e6; }
+.blocks .sem {
+  grid-row: 2;
+  grid-column: calc(var(--c) + 1);
+  font-size: 17px;
+  color: var(--text-secondary);
+  text-align: center;
+}
+.blocks .lane {
+  grid-column: 1;
+  grid-row: calc(var(--r) + 2);
+  align-self: center;
+  font-size: 18px;
+  line-height: 1.1;
+  padding-right: 10px;
+  text-align: right;
+}
+.blocks .line {
+  grid-row: calc(var(--r) + 2);
+  grid-column: calc(var(--a) + 1) / calc(var(--b) + 2);
+  align-self: center;
+  height: 4px;
+  margin: 0 8px;
+  background: var(--c-nc);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.9s ease;
+}
+.blocks .line.to-edge { margin-right: 0; }
+.blocks .line.from-edge { margin-left: 0; background: var(--c-obr); }
+.blocks .chip, .blocks .stack {
+  grid-column: calc(var(--c) + 1);
+  grid-row: calc(var(--r) + 2);
+  margin: 6px 4px;
+  z-index: 1;
+}
+.blocks .chip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 1.05;
+  white-space: nowrap;
+  background: var(--c-nc);
+  color: #191919;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transition-delay: calc(var(--c) * 0.12s);
+}
+.blocks .stack { display: flex; flex-direction: column; gap: 2px; margin: 2px 4px; }
+.blocks .stack .chip { flex: 1; margin: 0; font-size: 15px; }
+.blocks .adv .chip { background: var(--c-obr); color: #ffffff; transition-delay: calc((var(--c) - 5) * 0.15s); }
+.blocks .adv .line { transition-delay: 0s; }
+.blocks .choice .chip {
+  background: #fde3d6;
+  border: 2px dashed var(--c-opt);
+  transition-delay: calc((var(--c) - 6) * 0.15s);
+}
+.blocks .fragment { display: contents; }
+
+.reveal section.present .blocks .core :is(.chip, .line),
+.blocks .fragment.visible :is(.chip, .line),
+html:is(.print-pdf, .reveal-print) .blocks :is(.chip, .line) {
+  opacity: 1;
+  transform: none;
+}
+
+.blocks-legend {
+  display: flex;
+  gap: 1.6em;
+  margin: 12px 0 0 180px;
+  font-size: 20px;
+  color: var(--text-secondary);
+}
+.blocks-legend .key::before {
+  content: "";
+  display: inline-block;
+  box-sizing: border-box;
+  width: 1.5em;
+  height: 0.9em;
+  border-radius: 3px;
+  margin-right: 0.4em;
+  vertical-align: -0.1em;
+  background: var(--k);
+  border: var(--kb, none);
+}
+
+/* Práticas: disciplina preenchida, Prática contornada; a largura é proporcional à carga. */
+.tile {
+  box-sizing: border-box;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  color: #191919;
+}
+.tile.course { background: var(--c-nc); }
+.tile.pratica { background: #ffffff; border: 2.5px solid var(--c-obr); }
+.tile.other { background: #eeeeee; color: #777777; }
+
+.prat-top { display: flex; gap: 56px; align-items: flex-start; margin-top: 6px; }
+
+.prat-pair {
+  flex: none;
+  width: 500px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  column-gap: 8px;
+}
+.prat-pair .pp-col { display: flex; flex-direction: column; align-items: center; }
+.prat-pair svg { width: 62px; height: 62px; stroke: #191919; stroke-width: 1.6; }
+.prat-pair .solid svg { fill: #191919; }
+.prat-pair .outline svg { fill: #ffffff; }
+.prat-pair .who { font-size: 20px; margin-bottom: 8px; }
+.prat-pair .tile { width: 100%; height: 92px; flex-direction: column; font-size: 24px; line-height: 1.15; }
+.prat-pair .tile b { font-size: 28px; }
+.prat-pair .what { font-size: 20px; color: var(--text-secondary); margin-top: 6px; }
+.prat-pair .same {
+  grid-column: 1 / 3;
+  margin-top: 10px;
+  padding-top: 6px;
+  border: 2px solid #191919;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  height: 10px;
+}
+.prat-pair .same-label { grid-column: 1 / 3; text-align: center; font-size: 22px; margin-top: 4px; }
+.reveal .prat-pair .pp-col.fragment { transform: translateX(-24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal .prat-pair .pp-col.fragment.visible { transform: none; }
+
+.week { flex: 1; }
+.week .caption { font-size: 18px; color: var(--text-secondary); margin-bottom: 4px; }
+.week .grid {
+  display: grid;
+  grid-template-columns: 62px repeat(5, 1fr);
+  grid-template-rows: 24px 52px 52px 16px 52px;
+  gap: 4px;
+}
+.week .day, .week .time { font-size: 16px; color: var(--text-secondary); align-self: center; }
+.week .day { text-align: center; grid-row: 1; grid-column: calc(var(--d) + 1); }
+.week .time { grid-column: 1; grid-row: var(--t); }
+.week .tile { grid-column: calc(var(--d) + 1); grid-row: var(--t); font-size: 16px; }
+.week .fragment { display: contents; }
+.week .fragment .tile { opacity: 0; transform: translateY(-12px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.week .fragment.visible .tile, html:is(.print-pdf, .reveal-print) .week .tile { opacity: 1; transform: none; }
+
+.prat-all { margin-top: 44px; }
+.prat-all .grid {
+  display: grid;
+  grid-template-columns: 130px repeat(4, 1fr);
+  grid-template-rows: 24px 50px 50px;
+  gap: 6px 14px;
+}
+.prat-all .sem { font-size: 16px; color: var(--text-secondary); text-align: center; grid-row: 1; grid-column: calc(var(--c) + 1); }
+.prat-all .row { grid-column: 1; grid-row: calc(var(--r) + 1); font-size: 18px; align-self: center; text-align: right; padding-right: 4px; }
+.prat-all .cell { grid-column: calc(var(--c) + 1); grid-row: calc(var(--r) + 1); display: flex; gap: 3px; }
+.prat-all .cell .tile { font-size: 17px; flex: 2; }
+.prat-all .cell .tile.pratica { flex: 1; }
+.prat-all .cell .tile.q { flex: 1; }
+.prat-all .cell .tile.pratica.q { flex: 0.5; font-size: 14px; }
+.prat-all .note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 0 144px;
+  font-size: 22px;
+}
+.prat-all .note svg { width: 30px; height: 30px; fill: none; stroke: #191919; stroke-width: 2; }
+
+/* Optativas: posições absolutas (px) em um quadro de 1152 px; --x e --y são o canto de
+   cada peça. Teórica preenchida, experimental em tom claro com contorno. */
+.optboard {
+  position: relative;
+  height: 470px;
+  margin-top: 4px;
+}
+.optboard > *, .optboard .fragment > * { position: absolute; left: calc(var(--x) * 1px); top: calc(var(--y) * 1px); }
+.optboard .fragment { display: contents; }
+.optboard .band {
+  width: 544px;
+  height: 232px;
+  border-radius: 10px;
+  background: #f2f5f3;
+  font-size: 21px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 36px;
+}
+.optboard .sub { width: 266px; text-align: center; font-size: 17px; color: var(--text-secondary); }
+.optboard .rowlabel { width: 156px; text-align: right; font-size: 20px; line-height: 1.15; }
+.optboard .rowlabel b { display: block; font-size: 24px; }
+.otile {
+  width: 128px;
+  height: 56px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.1;
+  color: #191919;
+}
+.otile.teo { background: var(--c-opt); }
+.otile.exp { background: #fde3d6; border: 2.5px solid var(--c-opt); }
+.otile.slot { background: #ffffff; border: 2px dashed var(--c-opt); transform: scale(0.94); }
+.otile.top { background: var(--c-top); color: #ffffff; }
+.otile.clone { transition: transform 1s ease; z-index: 2; }
+.optboard .pick.visible .clone, html:is(.print-pdf, .reveal-print) .optboard .clone {
+  transform: translate(calc(var(--dx) * 1px), calc(var(--dy) * 1px));
+}
+.otile.chosen { outline: 2.5px solid transparent; outline-offset: 2px; transition: outline-color 0.5s ease; }
+.reveal section:has(.pick.visible) .otile.chosen { outline-color: #191919; }
+.optboard .note { width: 266px; font-size: 17px; line-height: 1.2; color: #191919; }
+.opt-legend {
+  display: flex;
+  gap: 1.6em;
+  margin-left: 172px;
+  font-size: 20px;
+  color: var(--text-secondary);
+}
+.opt-legend .key::before {
+  content: "";
+  display: inline-block;
+  box-sizing: border-box;
+  width: 1.5em;
+  height: 0.9em;
+  border-radius: 3px;
+  margin-right: 0.4em;
+  vertical-align: -0.1em;
+  background: var(--k);
+  border: var(--kb, none);
+}
+
+/* Temas recorrentes: a linha é desenhada quando o slide entra; cada parada aparece
+   quando a linha chega a ela (--d). */
+.themes { display: flex; gap: 24px; align-items: flex-start; margin-top: 4px; }
+.theme-list { flex: none; width: 236px; }
+.theme-list .cap { font-size: 18px; color: var(--text-secondary); margin-bottom: 10px; }
+.theme-list .theme {
+  font-size: 20px;
+  line-height: 1.15;
+  padding: 8px 0 8px 12px;
+  border-left: 5px solid #d9dedb;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+.theme-list .theme.on { border-left-color: var(--uel-green); color: #191919; font-weight: 600; }
+.theme-list .moral { font-size: 20px; line-height: 1.2; margin-top: 28px; }
+.trail-svg { flex: none; }
+.trail-svg text { font-family: inherit; fill: #191919; }
+.trail-svg .bandt { font-size: 21px; font-weight: 600; }
+.trail-svg .semt { font-size: 17px; fill: var(--text-secondary); }
+.trail-svg .name { font-size: 18px; font-weight: 600; }
+.trail-svg .idea { font-size: 17px; }
+.trail-svg .trail {
+  fill: none;
+  stroke: var(--uel-green);
+  stroke-width: 4;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.trail-svg .stop { opacity: 0; }
+.trail-svg .stop circle { fill: var(--uel-green); stroke: #ffffff; stroke-width: 3; }
+.reveal section.present .trail-svg .trail, html:is(.print-pdf, .reveal-print) .trail-svg .trail {
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 3.2s linear;
+}
+.reveal section.present .trail-svg .stop, html:is(.print-pdf, .reveal-print) .trail-svg .stop {
+  opacity: 1;
+  transition: opacity 0.4s ease var(--d);
+}
+
+/* Árvore de habilidades lateral (_tree.qmd, gerado por make_tree.py). As classes u-sel e
+   d-sel marcam o que a disciplina destacada exige e o que ela prepara. */
+.ltree-cap { position: relative; height: 30px; font-size: 20px; }
+.ltree-cap .base { color: var(--text-secondary); }
+.ltree-cap .fragment { position: absolute; right: 0; top: 0; background: #ffffff; padding-left: 12px; }
+.ltree text { font-family: inherit; fill: #191919; }
+.ltree .bandt { font-size: 21px; font-weight: 600; }
+.ltree .semt { font-size: 17px; fill: var(--text-secondary); }
+.ltree .rowt { font-size: 16px; }
+.ltree .node, .ltree .edge { transition: opacity 0.4s ease; }
+.ltree .node text { font-size: 14.5px; }
+.ltree .node.nc rect { fill: var(--c-nc); }
+.ltree .node.ca rect { fill: var(--c-obr); }
+.ltree .node.ca text { fill: #ffffff; }
+.ltree .node.opt rect { fill: #fde3d6; stroke: var(--c-opt); stroke-width: 2; stroke-dasharray: 5 3; }
+.ltree .edge { fill: none; stroke: #6f7d76; stroke-width: 1.3; opacity: 0.6; }
+.reveal section:has(.sel-up.current-fragment) .ltree .node:not(.u-sel),
+.reveal section:has(.sel-down.current-fragment) .ltree .node:not(.d-sel),
+.ltree.hovering .node:not(.lit) { opacity: 0.16; }
+.reveal section:has(.sel-up.current-fragment) .ltree .edge:not(.u-sel),
+.reveal section:has(.sel-down.current-fragment) .ltree .edge:not(.d-sel),
+.ltree.hovering .edge:not(.lit) { opacity: 0.05; }
+.reveal section:has(.sel-up.current-fragment) .ltree .edge.u-sel,
+.reveal section:has(.sel-down.current-fragment) .ltree .edge.d-sel,
+.ltree.hovering .edge.lit { stroke: #191919; stroke-width: 2; opacity: 1; }
+.reveal section:has(.sel-up.current-fragment) .ltree .node.pick-up rect,
+.reveal section:has(.sel-down.current-fragment) .ltree .node.pick-down rect { stroke: #191919; stroke-width: 3.5; stroke-dasharray: none; }
+.reveal p:has(.tree-link) { text-align: right; font-size: 18px; margin: 4px 0 0 0; }
+
+/* Programas das disciplinas. */
+.prog-svg { margin-top: 2px; }
+.prog-svg text { font-family: inherit; fill: #191919; }
+.prog-svg .h { font-size: 24px; font-weight: 600; }
+.prog-svg .ementa rect { fill: #f2f5f3; }
+.prog-svg .ementa .bar { fill: #c4ccc8; }
+.prog-svg .arrow { stroke: #191919; stroke-width: 2.5; }
+.prog-svg .programa .card { fill: #ffffff; stroke: var(--uel-green); stroke-width: 3; }
+.prog-svg .programa .head { fill: var(--uel-green); }
+.prog-svg .programa .h { fill: #ffffff; }
+.prog-svg .prow circle { fill: var(--c-nc); }
+.prog-svg .prow .n { font-size: 18px; font-weight: 600; }
+.prog-svg .prow .l { font-size: 21px; }
+.prog-svg .prow { opacity: 0; }
+.reveal section.present .prog-svg .prow, html:is(.print-pdf, .reveal-print) .prog-svg .prow {
+  opacity: 1;
+  transition: opacity 0.4s ease var(--d);
+}
+.prog-svg .verb { font-size: 20px; fill: var(--text-secondary); }
+.prog-svg .who { fill: #191919; }
+.prog-svg .plano rect { fill: #ffffff; stroke: #191919; stroke-width: 2.5; }

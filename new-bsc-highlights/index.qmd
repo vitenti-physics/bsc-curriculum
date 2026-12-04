@@ -1,0 +1,368 @@
+---
+title: "Reformulação do Bacharelado em Física"
+subtitle: "O que há de novo"
+author: "Núcleo Docente Estruturante"
+search: false
+resources:
+  - "fonts/*.woff2"
+title-slide-attributes:
+  data-background-image: logo-uel.jpg
+  data-background-size: 330px
+  data-background-position: 64px 48px
+format:
+  revealjs:
+    theme: [default, highlights.scss]
+    css: fonts.css
+    logo: logo-uel.jpg
+    slide-number: true
+    transition: fade
+    width: 1280
+    height: 720
+---
+
+## Dois blocos, sem ênfases
+
+```{=html}
+<div class="blocks">
+  <div class="band nc">Núcleo comum</div>
+  <div class="band ca">Ciclo avançado</div>
+  <span class="sem" style="--c: 1">1º</span>
+  <span class="sem" style="--c: 2">2º</span>
+  <span class="sem" style="--c: 3">3º</span>
+  <span class="sem" style="--c: 4">4º</span>
+  <span class="sem" style="--c: 5">5º</span>
+  <span class="sem" style="--c: 6">6º</span>
+  <span class="sem" style="--c: 7">7º</span>
+  <span class="sem" style="--c: 8">8º</span>
+  <span class="lane" style="--r: 1">Cálculo</span>
+  <span class="lane" style="--r: 2">Física Matemática</span>
+  <span class="lane" style="--r: 3">Mecânica</span>
+  <span class="lane" style="--r: 4">Termodinâmica e Estatística</span>
+  <span class="lane" style="--r: 5">Eletromagnetismo e Relatividade</span>
+  <span class="lane" style="--r: 6">Moderna e Quântica</span>
+  <span class="lane" style="--r: 7">Laboratório</span>
+  <div class="core" style="display: contents">
+    <div class="line" style="--r: 1; --a: 1; --b: 4"></div>
+    <div class="line to-edge" style="--r: 2; --a: 2; --b: 4"></div>
+    <div class="line to-edge" style="--r: 3; --a: 1; --b: 4"></div>
+    <div class="line to-edge" style="--r: 4; --a: 2; --b: 4"></div>
+    <div class="line to-edge" style="--r: 5; --a: 3; --b: 4"></div>
+    <div class="line to-edge" style="--r: 7; --a: 1; --b: 4"></div>
+    <div class="chip" style="--r: 1; --c: 1">Cálculo I</div>
+    <div class="chip" style="--r: 1; --c: 2">Cálculo II</div>
+    <div class="chip" style="--r: 1; --c: 3">Cálculo III</div>
+    <div class="chip" style="--r: 1; --c: 4">Cálculo IV</div>
+    <div class="chip" style="--r: 2; --c: 2">Mét. Lineares</div>
+    <div class="chip" style="--r: 2; --c: 3">Var. Complexas</div>
+    <div class="chip" style="--r: 2; --c: 4">Fís. Mat. I</div>
+    <div class="chip" style="--r: 3; --c: 1">Fís. Geral I</div>
+    <div class="chip" style="--r: 4; --c: 2">Fís. Geral II</div>
+    <div class="chip" style="--r: 5; --c: 3">Fís. Geral III</div>
+    <div class="chip" style="--r: 5; --c: 4">Fís. Geral IV</div>
+    <div class="chip" style="--r: 7; --c: 1">Lab. FG I</div>
+    <div class="chip" style="--r: 7; --c: 2">Lab. FG II</div>
+    <div class="chip" style="--r: 7; --c: 3">Lab. FG III</div>
+    <div class="chip" style="--r: 7; --c: 4">Lab. FG IV</div>
+  </div>
+  <div class="adv fragment" data-fragment-index="1">
+    <div class="line from-edge" style="--r: 2; --a: 5; --b: 5"></div>
+    <div class="line from-edge" style="--r: 3; --a: 5; --b: 6"></div>
+    <div class="line from-edge" style="--r: 4; --a: 5; --b: 7"></div>
+    <div class="line from-edge" style="--r: 5; --a: 5; --b: 7"></div>
+    <div class="line from-edge to-edge" style="--r: 6; --a: 5; --b: 7"></div>
+    <div class="line from-edge" style="--r: 7; --a: 5; --b: 6"></div>
+    <div class="chip" style="--r: 2; --c: 5">Fís. Mat. II</div>
+    <div class="chip" style="--r: 3; --c: 5">Mec. Geral</div>
+    <div class="chip" style="--r: 3; --c: 6">Analítica I</div>
+    <div class="chip" style="--r: 4; --c: 6">Termodinâmica</div>
+    <div class="chip" style="--r: 4; --c: 7">Mec. Estatística</div>
+    <div class="chip" style="--r: 5; --c: 5">Eletromag. I</div>
+    <div class="chip" style="--r: 5; --c: 6">Eletromag. II</div>
+    <div class="chip" style="--r: 5; --c: 7">Relatividade</div>
+    <div class="chip" style="--r: 6; --c: 5">Fís. Moderna</div>
+    <div class="chip" style="--r: 6; --c: 7">Quântica I</div>
+    <div class="chip" style="--r: 7; --c: 5">Lab. Moderna I</div>
+    <div class="chip" style="--r: 7; --c: 6">Lab. Moderna II</div>
+    <div class="stack" style="--r: 6; --c: 8"><div class="chip" style="--c: 8">Quântica II</div><div class="chip" style="--c: 8">Estado Sólido</div></div>
+  </div>
+  <div class="choice fragment" data-fragment-index="2">
+    <span class="lane" style="--r: 8">Optativas</span>
+    <div class="chip" style="--r: 8; --c: 6">Optativa</div>
+    <div class="chip" style="--r: 8; --c: 7">Optativa</div>
+    <div class="chip" style="--r: 8; --c: 8">Optativa</div>
+  </div>
+</div>
+<div class="blocks-legend">
+  <span class="key" style="--k: var(--c-nc)">Núcleo comum</span>
+  <span class="key" style="--k: var(--c-obr)">Ciclo avançado: as mesmas obrigatórias para todos</span>
+  <span class="key fragment" data-fragment-index="2" style="--k: #fde3d6; --kb: 2px dashed var(--c-opt)">Escolha do estudante</span>
+</div>
+```
+
+## Práticas
+
+```{=html}
+<div class="prat-top">
+  <div class="prat-pair">
+    <div class="pp-col solid"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg><span class="who">Professor A</span><div class="tile course">Física Geral I<b>60 h</b></div><span class="what">aulas</span></div>
+    <div class="pp-col outline fragment" data-fragment-index="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg><span class="who">Professor B</span><div class="tile pratica">Prática<b>30 h</b></div><span class="what">exercícios</span></div>
+    <div class="same fragment" data-fragment-index="1"></div>
+    <div class="same-label fragment" data-fragment-index="1">os mesmos tópicos</div>
+  </div>
+  <div class="week">
+    <div class="caption">1º semestre, grade semanal sugerida</div>
+    <div class="grid">
+      <span class="day" style="--d: 1">Seg</span>
+      <span class="day" style="--d: 2">Ter</span>
+      <span class="day" style="--d: 3">Qua</span>
+      <span class="day" style="--d: 4">Qui</span>
+      <span class="day" style="--d: 5">Sex</span>
+      <span class="time" style="--t: 2">08:20</span>
+      <span class="time" style="--t: 3">10:15</span>
+      <span class="time" style="--t: 5">14:00</span>
+      <div class="tile other" style="--d: 1; --t: 2">Fís. Básica</div>
+      <div class="tile course" style="--d: 2; --t: 2">Cálculo I</div>
+      <div class="tile other" style="--d: 3; --t: 2">Fís. Básica</div>
+      <div class="tile course" style="--d: 4; --t: 2">Cálculo I</div>
+      <div class="tile other" style="--d: 5; --t: 2">Lab. FG I</div>
+      <div class="tile course" style="--d: 1; --t: 3">Fís. Geral I</div>
+      <div class="tile other" style="--d: 2; --t: 3">Fís. Básica</div>
+      <div class="tile course" style="--d: 3; --t: 3">Fís. Geral I</div>
+      <div class="tile other" style="--d: 4; --t: 3">Fís. Básica</div>
+      <div class="tile other" style="--d: 5; --t: 3">Lab. FG I</div>
+      <div class="fragment" data-fragment-index="1">
+        <div class="tile pratica" style="--d: 1; --t: 5">Prát. Cálculo I</div>
+        <div class="tile pratica" style="--d: 4; --t: 5">Prát. FG I</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="prat-all fragment" data-fragment-index="2">
+  <div class="grid">
+    <span class="sem" style="--c: 1">1º semestre</span>
+    <span class="sem" style="--c: 2">2º semestre</span>
+    <span class="sem" style="--c: 3">3º semestre</span>
+    <span class="sem" style="--c: 4">4º semestre</span>
+    <span class="row" style="--r: 1">Cálculo</span>
+    <span class="row" style="--r: 2">Física Geral</span>
+    <div class="cell" style="--r: 1; --c: 1"><div class="tile course">Cálculo I</div><div class="tile pratica">Prática</div></div>
+    <div class="cell" style="--r: 1; --c: 2"><div class="tile course">Cálculo II</div><div class="tile pratica">Prática</div></div>
+    <div class="cell" style="--r: 1; --c: 3"><div class="tile course">Cálculo III</div><div class="tile pratica">Prática</div></div>
+    <div class="cell" style="--r: 1; --c: 4"><div class="tile course">Cálculo IV</div><div class="tile pratica">Prática</div></div>
+    <div class="cell" style="--r: 2; --c: 1"><div class="tile course">Física Geral I</div><div class="tile pratica">Prática</div></div>
+    <div class="cell" style="--r: 2; --c: 3"><div class="tile course">Física Geral III</div><div class="tile pratica">Prática</div></div>
+    <div class="cell" style="--r: 2; --c: 4"><div class="tile course">Física Geral IV</div><div class="tile pratica">Prática</div></div>
+    <div class="cell" style="--r: 2; --c: 2"><div class="tile course q">FG IIa</div><div class="tile course q">FG IIb</div><div class="tile pratica q">IIa</div><div class="tile pratica q">IIb</div></div>
+  </div>
+  <div class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="12" rx="1.5"/><path d="M12 15v3M7 21l5-3 5 3"/></svg><span>9 Práticas, 240 h: todas ofertadas pelo <strong>Departamento de Física</strong></span></div>
+</div>
+```
+
+## Optativas e Tópicos Especiais
+
+```{=html}
+<div class="optboard">
+  <div class="band" style="--x: 166; --y: 0">Ano N</div>
+  <span class="sub" style="--x: 172; --y: 40">1º semestre</span>
+  <span class="sub" style="--x: 448; --y: 40">2º semestre</span>
+  <span class="rowlabel" style="--x: 0; --y: 96">Departamento oferta <b>6 por ano</b></span>
+  <div class="otile teo" style="--x: 172; --y: 78">Teórica 1</div>
+  <div class="otile exp" style="--x: 310; --y: 78">Experimental 1</div>
+  <div class="otile teo chosen" style="--x: 448; --y: 78">Teórica 2</div>
+  <div class="otile teo" style="--x: 586; --y: 78">Teórica 3</div>
+  <div class="otile exp" style="--x: 448; --y: 142">Experimental 2</div>
+  <div class="otile exp" style="--x: 586; --y: 142">Experimental 3</div>
+  <div class="fragment" data-fragment-index="1">
+    <div class="band" style="--x: 718; --y: 0">Ano N + 1: o mesmo conjunto</div>
+    <span class="sub" style="--x: 724; --y: 40">1º semestre</span>
+    <span class="sub" style="--x: 1000; --y: 40">2º semestre</span>
+    <div class="otile teo" style="--x: 724; --y: 78">Teórica 1</div>
+    <div class="otile exp chosen" style="--x: 862; --y: 78">Experimental 1</div>
+    <div class="otile teo" style="--x: 1000; --y: 78">Teórica 2</div>
+    <div class="otile teo chosen" style="--x: 1138; --y: 78">Teórica 3</div>
+    <div class="otile exp" style="--x: 1000; --y: 142">Experimental 2</div>
+    <div class="otile exp" style="--x: 1138; --y: 142">Experimental 3</div>
+  </div>
+  <div class="pick fragment" data-fragment-index="2">
+    <span class="rowlabel" style="--x: 0; --y: 316">Estudante cursa <b>3</b></span>
+    <span class="sub" style="--x: 448; --y: 284">6º semestre do curso</span>
+    <div class="otile slot" style="--x: 448; --y: 318"></div>
+    <span class="sub" style="--x: 724; --y: 284">7º semestre do curso</span>
+    <div class="otile slot" style="--x: 724; --y: 318"></div>
+    <span class="sub" style="--x: 1000; --y: 284">8º semestre do curso</span>
+    <div class="otile slot" style="--x: 1000; --y: 318"></div>
+    <div class="otile teo clone" style="--x: 448; --y: 78; --dx: 0; --dy: 240">Teórica 2</div>
+    <div class="otile exp clone" style="--x: 862; --y: 78; --dx: -138; --dy: 240">Experimental 1</div>
+    <div class="otile teo clone" style="--x: 1138; --y: 78; --dx: -138; --dy: 240">Teórica 3</div>
+  </div>
+  <div class="fragment" data-fragment-index="3">
+    <div class="otile top" style="--x: 862; --y: 318">Tópicos<br>Especiais</div>
+    <span class="note" style="--x: 724; --y: 384">Tópicos Especiais: obrigatória, com tema definido a cada ano</span>
+  </div>
+</div>
+<div class="opt-legend">
+  <span class="key" style="--k: var(--c-opt)">Optativa teórica</span>
+  <span class="key" style="--k: #fde3d6; --kb: 2.5px solid var(--c-opt)">Optativa experimental</span>
+  <span class="key fragment" data-fragment-index="3" style="--k: var(--c-top)">Tópicos Especiais</span>
+</div>
+```
+
+## Temas recorrentes
+
+```{=html}
+<div class="themes">
+  <div class="theme-list">
+    <div class="cap">Cinco temas</div>
+    <div class="theme">Espaço e tempo</div>
+    <div class="theme">Ponto material e campo</div>
+    <div class="theme">Conservação e fluxo</div>
+    <div class="theme on">Oscilador harmônico e modos</div>
+    <div class="theme">Estados ligados e quantização da energia</div>
+    <div class="moral">O mesmo tema volta, a cada vez com ferramentas novas.</div>
+  </div>
+  <svg class="trail-svg" viewBox="0 0 1016 480" width="1016" height="480" role="img" aria-label="O tema oscilador harmônico e modos do 2º ao 8º semestre">
+    <rect x="2" y="0" width="504" height="480" rx="10" fill="#f2f5f3"/>
+    <rect x="510" y="0" width="504" height="480" rx="10" fill="#e3e9e6"/>
+    <text class="bandt" x="254" y="26" text-anchor="middle">Núcleo comum</text>
+    <text class="bandt" x="762" y="26" text-anchor="middle">Ciclo avançado</text>
+    <text class="semt" x="63.5" y="52" text-anchor="middle">1º</text>
+    <text class="semt" x="190.5" y="52" text-anchor="middle">2º</text>
+    <text class="semt" x="317.5" y="52" text-anchor="middle">3º</text>
+    <text class="semt" x="444.5" y="52" text-anchor="middle">4º</text>
+    <text class="semt" x="571.5" y="52" text-anchor="middle">5º</text>
+    <text class="semt" x="698.5" y="52" text-anchor="middle">6º</text>
+    <text class="semt" x="825.5" y="52" text-anchor="middle">7º</text>
+    <text class="semt" x="952.5" y="52" text-anchor="middle">8º</text>
+    <path class="trail" pathLength="1" d="M156.5,420 L224.5,370 L444.5,320 L571.5,270 L698.5,220 L825.5,170 L952.5,120"/>
+    <g class="stop" style="--d: 0.00s"><circle cx="156.5" cy="420" r="9"/><text class="name" x="170.5" y="444">Física Geral IIa</text><text class="idea" x="170.5" y="465">oscilações e ressonância</text></g>
+    <g class="stop" style="--d: 0.32s"><circle cx="224.5" cy="370" r="9"/><text class="name" x="238.5" y="394">Métodos Lineares</text><text class="idea" x="238.5" y="415">modos próprios</text></g>
+    <g class="stop" style="--d: 1.16s"><circle cx="444.5" cy="320" r="9"/><text class="name" x="458.5" y="344">Física Matemática I</text><text class="idea" x="458.5" y="365">soma de modos (Fourier)</text></g>
+    <g class="stop" style="--d: 1.67s"><circle cx="571.5" cy="270" r="9"/><text class="name" x="585.5" y="294">Física Moderna</text><text class="idea" x="585.5" y="315">energia discreta em cada modo</text></g>
+    <g class="stop" style="--d: 2.18s"><circle cx="698.5" cy="220" r="9"/><text class="name" x="712.5" y="244">Eletromagnetismo II</text><text class="idea" x="712.5" y="265">modos do campo em cavidades</text></g>
+    <g class="stop" style="--d: 2.69s"><circle cx="825.5" cy="170" r="9"/><text class="name" x="839.5" y="194">Mecânica Quântica I</text><text class="idea" x="839.5" y="215">oscilador quântico</text></g>
+    <g class="stop" style="--d: 3.20s"><circle cx="952.5" cy="120" r="9"/><text class="name" x="938.5" y="86" text-anchor="end">Estado Sólido</text><text class="idea" x="938.5" y="107" text-anchor="end">fônons</text></g>
+  </svg>
+</div>
+```
+
+## Árvore de habilidades
+
+{{< include _tree.qmd >}}
+
+[Árvore interativa no site](../chapters/skill-tree.html){.tree-link target="_blank"}
+
+## Programas das disciplinas
+
+```{=html}
+<svg class="prog-svg" viewBox="0 0 1280 500" width="1280" height="500" role="img" aria-label="O programa da disciplina orienta o docente e serve de referência ao colegiado">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#191919"/></marker></defs>
+  <g class="ementa"><rect x="10" y="150" width="190" height="200" rx="10"/><text class="h" x="105" y="184" text-anchor="middle">Ementa</text>
+    <rect class="bar" x="34" y="206" width="142" height="10" rx="5"/>
+    <rect class="bar" x="34" y="232" width="110" height="10" rx="5"/>
+    <rect class="bar" x="34" y="258" width="130" height="10" rx="5"/>
+    <rect class="bar" x="34" y="284" width="96" height="10" rx="5"/>
+    <rect class="bar" x="34" y="310" width="120" height="10" rx="5"/>
+  </g>
+  <line class="arrow" x1="206" y1="250" x2="262" y2="250" marker-end="url(#arr)"/>
+  <g class="programa"><rect class="card" x="270" y="16" width="410" height="468" rx="12"/><path class="head" d="M270 28a12 12 0 0 1 12-12h386a12 12 0 0 1 12 12v40h-410z"/><text class="h" x="475" y="52" text-anchor="middle">Programa da disciplina</text>
+    <g class="prow" style="--d: 0.00s"><circle cx="304" cy="108" r="15"/><text class="n" x="304" y="114" text-anchor="middle">1</text><text class="l" x="332" y="115">Lugar no curso</text></g>
+    <g class="prow" style="--d: 0.25s"><circle cx="304" cy="162" r="15"/><text class="n" x="304" y="168" text-anchor="middle">2</text><text class="l" x="332" y="169">Objetivo</text></g>
+    <g class="prow" style="--d: 0.50s"><circle cx="304" cy="216" r="15"/><text class="n" x="304" y="222" text-anchor="middle">3</text><text class="l" x="332" y="223">Desenvolvimento da ementa</text></g>
+    <g class="prow" style="--d: 0.75s"><circle cx="304" cy="270" r="15"/><text class="n" x="304" y="276" text-anchor="middle">4</text><text class="l" x="332" y="277">Tópicos compartilhados</text></g>
+    <g class="prow" style="--d: 1.00s"><circle cx="304" cy="324" r="15"/><text class="n" x="304" y="330" text-anchor="middle">5</text><text class="l" x="332" y="331">Horas por bloco da ementa</text></g>
+    <g class="prow" style="--d: 1.25s"><circle cx="304" cy="378" r="15"/><text class="n" x="304" y="384" text-anchor="middle">6</text><text class="l" x="332" y="385">Bibliografia</text></g>
+    <g class="prow" style="--d: 1.50s"><circle cx="304" cy="432" r="15"/><text class="n" x="304" y="438" text-anchor="middle">7</text><text class="l" x="332" y="439">Status</text></g>
+  </g>
+  <g class="fragment" data-fragment-index="1">
+    <line class="arrow" x1="686" y1="150" x2="876" y2="92" marker-end="url(#arr)"/><text class="verb" x="770" y="100" text-anchor="middle">orienta</text>
+    <g class="who"><g transform="translate(930,84) scale(1.5)"><circle cx="0" cy="-14" r="9"/><path d="M-17 16c0-10 7.6-17 17-17s17 7 17 17z"/></g></g><text class="h" x="975" y="92">Docente</text>
+    <line class="arrow" x1="930" y1="122" x2="930" y2="196" marker-end="url(#arr)"/><text class="verb" x="944" y="166">prepara</text>
+    <g class="plano"><rect x="810" y="204" width="240" height="84" rx="10"/><text class="h" x="930" y="254" text-anchor="middle">Plano de ensino</text></g>
+  </g>
+  <g class="fragment" data-fragment-index="2">
+    <line class="arrow" x1="686" y1="350" x2="846" y2="414" marker-end="url(#arr)"/><text class="verb" x="752" y="408" text-anchor="middle">referência</text>
+    <g class="who"><g transform="translate(896,424) scale(1.2)"><circle cx="0" cy="-14" r="9"/><path d="M-17 16c0-10 7.6-17 17-17s17 7 17 17z"/></g><g transform="translate(930,418) scale(1.5)"><circle cx="0" cy="-14" r="9"/><path d="M-17 16c0-10 7.6-17 17-17s17 7 17 17z"/></g><g transform="translate(964,424) scale(1.2)"><circle cx="0" cy="-14" r="9"/><path d="M-17 16c0-10 7.6-17 17-17s17 7 17 17z"/></g></g><text class="h" x="1000" y="428">Colegiado</text>
+    <line class="arrow" x1="930" y1="378" x2="930" y2="296" marker-end="url(#arr)"/><text class="verb" x="944" y="344">avalia</text>
+  </g>
+</svg>
+```
+
+## Carga horária
+
+```{=html}
+<div class="hours-legend">
+  <span class="key" style="--k: var(--c-obr)">Obrigatórias e TCC</span>
+  <span class="key" style="--k: var(--c-opt)">Optativas</span>
+  <span class="key" style="--k: var(--c-top)">Tópicos Especiais</span>
+  <span class="key" style="--k: var(--c-aex)">AEX</span>
+  <span class="key" style="--k: var(--c-aac)">Atividades complementares</span>
+</div>
+
+<div class="hours-panel auto">
+  <h3>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+    Estudante: horas para se formar
+  </h3>
+  <div class="hours-row">
+    <span class="year">2023</span>
+    <div class="track">
+      <div class="seg obr" style="--v: 2640" title="Obrigatórias e TCC: 2640 h">2640</div>
+      <div class="units opt" style="--v: 60" title="Optativas: 1 × 60 h"><i></i></div>
+      <div class="seg aex" style="--v: 306" title="AEX: 306 h">306</div>
+      <div class="seg aac" style="--v: 50" title="Atividades complementares: 50 h"></div>
+    </div>
+    <span class="total">3056 h</span>
+  </div>
+  <div class="hours-row">
+    <span class="year">Proposta</span>
+    <div class="track">
+      <div class="seg obr" style="--v: 2400" title="Obrigatórias e TCC: 2400 h">2400</div>
+      <div class="units opt hl" style="--v: 180" title="Optativas: 3 × 60 h = 180 h">
+        <i></i><i></i><i></i>
+        <span class="callout-opt below">cada estudante cursa 3</span>
+      </div>
+      <div class="units top" style="--v: 60" title="Tópicos Especiais: 60 h"><i></i></div>
+      <div class="seg aex" style="--v: 300" title="AEX: 300 h">300</div>
+      <div class="seg aac" style="--v: 30" title="Atividades complementares: 30 h"></div>
+    </div>
+    <span class="total">2970 h<span class="delta">−86 h</span></span>
+  </div>
+</div>
+
+<div class="hours-panel fragment" data-fragment-index="1">
+  <h3>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="12" rx="1.5"/><path d="M12 15v3M7 21l5-3 5 3"/></svg>
+    Departamento de Física: horas de aula ofertadas por ano
+  </h3>
+  <div class="hours-row">
+    <span class="year">2023</span>
+    <div class="track">
+      <div class="seg obr" style="--v: 2100" title="Obrigatórias e TCC: 2100 h">2100</div>
+      <div class="units opt" style="--v: 60" title="Optativas: 1 × 60 h"><i></i></div>
+    </div>
+    <span class="total">2160 h</span>
+  </div>
+  <div class="hours-row">
+    <span class="year">Proposta</span>
+    <div class="track">
+      <div class="seg obr" style="--v: 2190" title="Obrigatórias e TCC: 2190 h">2190</div>
+      <div class="units opt hl" style="--v: 360" title="Optativas: 6 × 60 h = 360 h">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+        <span class="callout-opt above">6 ofertadas <strong>todo ano</strong></span>
+      </div>
+      <div class="units top" style="--v: 60" title="Tópicos Especiais: 60 h"><i></i></div>
+    </div>
+    <span class="total">2610 h<span class="delta">+450 h</span></span>
+  </div>
+  <div class="hours-row diff fragment" data-fragment-index="2">
+    <span class="year">Diferença</span>
+    <div class="track">
+      <div class="gap" style="--v: 2160"></div>
+      <div class="seg obr" style="--v: 90" title="Obrigatórias e TCC: +90 h"><span>+90</span></div>
+      <div class="seg opt" style="--v: 300" title="Optativas: +300 h"><span>+300</span></div>
+      <div class="seg top" style="--v: 60" title="Tópicos Especiais: +60 h"><span>+60</span></div>
+    </div>
+    <span class="total"></span>
+  </div>
+</div>
+```
