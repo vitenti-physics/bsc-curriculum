@@ -13,6 +13,7 @@
 # - `curto`: rótulo curto do nó na árvore; `ancora`: id da seção da ementa (se não for o
 #   gerado automaticamente a partir do nome).
 # - Dependência entre disciplinas do MESMO semestre = co-requisito (cursar junto).
+# - `optativa: true`: disciplina optativa (as demais são obrigatórias).
 
 disciplinas:
 
@@ -579,7 +580,7 @@ disciplinas:
         requer: [em1.helmholtz, fg3.gauss-potencial, fm1.green]
       - id: em1.contorno
         nome: Problemas de contorno; imagens, separação de variáveis, multipolos
-        requer: [em1.eletrostatica, fm1.sturm-liouville, c4.frobenius]
+        requer: [em1.eletrostatica, fm1.sturm-liouville, fm2.esfericas]
       - id: em1.dieletricos
         nome: Campos elétricos na matéria
         requer: [em1.eletrostatica, fg3.capacitores]
@@ -589,33 +590,6 @@ disciplinas:
       - id: em1.meios-magneticos
         nome: Campos magnéticos na matéria
         requer: [em1.magnetostatica, fg3.materia-magnetica]
-
-  - id: rr
-    nome: Relatividade Restrita
-    semestre: 5
-    eixo: eletromagnetismo
-    curto: Relatividade
-    ancora: sec-relatividade-restrita
-    ementa: nde
-    habilidades:
-      - id: rr.lorentz
-        nome: Postulados e transformações de Lorentz
-        requer: [fg1.referenciais, fg4.ondas-em]
-      - id: rr.minkowski
-        nome: Espaço-tempo de Minkowski e diagramas
-        requer: [rr.lorentz]
-      - id: rr.tensores
-        nome: Álgebra e cálculo tensorial
-        requer: [rr.minkowski, ml.mudanca-base, c3.teoremas]
-      - id: rr.dinamica
-        nome: Dinâmica relativística e colisões
-        requer: [rr.tensores, fg1.conservacao]
-      - id: rr.optica
-        nome: Óptica relativística (Doppler, aberração)
-        requer: [rr.tensores, fg4.ondas-em]
-      - id: rr.em-covariante
-        nome: Eletromagnetismo covariante
-        requer: [rr.tensores, fg4.maxwell]
 
   - id: fmod
     nome: Física Moderna
@@ -630,7 +604,7 @@ disciplinas:
         requer: [fg2b.cinetica, fg4.ondas-em]
       - id: fmod.foton
         nome: Propriedades corpusculares da radiação (fotoelétrico, Compton)
-        requer: [fmod.radiacao-termica, rr.dinamica]
+        requer: [fmod.radiacao-termica, fg1.conservacao]
       - id: fmod.atomo
         nome: Modelos atômicos (Rutherford, Bohr, Bohr-Sommerfeld)
         requer: [fmod.radiacao-termica, fg3.coulomb]
@@ -658,6 +632,30 @@ disciplinas:
       - id: labfm1.atomo
         nome: Experimentos sobre a estrutura atômica
         requer: [fmod.atomo, lab3.instrumentacao]
+
+  - id: fm2
+    nome: Física Matemática II
+    semestre: 5
+    eixo: matematica
+    curto: Fís. Mat. II
+    ancora: sec-fisica-matematica-ii
+    ementa: nde
+    habilidades:
+      - id: fm2.hilbert
+        nome: Espaços de funções e espaços de Hilbert
+        requer: [fm1.sturm-liouville, ml.produto-interno]
+      - id: fm2.separacao
+        nome: Método da separação de variáveis
+        requer: [fm2.hilbert, fm1.fourier]
+      - id: fm2.esfericas
+        nome: Equações de Laplace e Helmholtz em coordenadas esféricas e cilíndricas (Legendre, harmônicos esféricos, Bessel)
+        requer: [fm2.separacao, c4.frobenius]
+      - id: fm2.contorno
+        nome: Problemas físicos com condições de contorno (oscilador harmônico, átomo de hidrogênio)
+        requer: [fm2.esfericas]
+      - id: fm2.green
+        nome: Funções de Green estacionárias e dependentes do tempo
+        requer: [fm1.green, fm2.separacao]
 
   # ───────────────────────── 6º semestre ─────────────────────────
 
@@ -691,20 +689,29 @@ disciplinas:
     eixo: eletromagnetismo
     curto: Eletromag. II
     ancora: sec-eletromagnetismo-ii
-    ementa: legado-2023
+    ementa: nde
     habilidades:
-      - id: em2.calibre
-        nome: Equações de Maxwell e transformações de calibre
+      - id: em2.maxwell
+        nome: Equações de Maxwell (indução e corrente de deslocamento)
         requer: [em1.eletrostatica, em1.magnetostatica, fg4.maxwell]
+      - id: em2.conservacao
+        nome: Leis de conservação (continuidade, Poynting, momento do campo)
+        requer: [em2.maxwell, c3.teoremas]
+      - id: em2.calibre
+        nome: Transformações de calibre
+        requer: [em2.maxwell]
+      - id: em2.ondas
+        nome: Ondas eletromagnéticas no vácuo e na matéria
+        requer: [em2.maxwell, em1.dieletricos, fm1.fourier]
       - id: em2.ondas-guiadas
-        nome: Ondas em meios e em contornos (guias, cavidades)
-        requer: [em2.calibre, em1.contorno, fm1.fourier]
+        nome: Guias de ondas e cavidades ressonantes
+        requer: [em2.ondas, em1.contorno]
       - id: em2.dispersao
         nome: Dispersão óptica nos materiais
-        requer: [em2.ondas-guiadas, em1.dieletricos]
+        requer: [em2.ondas]
       - id: em2.radiacao
-        nome: Potenciais retardados e radiação
-        requer: [em2.calibre, fm1.green, rr.em-covariante]
+        nome: Potenciais retardados e radiação de sistemas simples
+        requer: [em2.calibre, fm2.green]
 
   - id: termo
     nome: Termodinâmica
@@ -745,11 +752,31 @@ disciplinas:
         nome: Experimentos de física moderna (a definir — estado sólido, nuclear?)
         requer: [labfm1.radiacao, labfm1.atomo, fmod.estados]
 
+  - id: fm3
+    nome: Física Matemática III
+    semestre: 6
+    optativa: true
+    eixo: matematica
+    curto: Fís. Mat. III
+    ancora: sec-fisica-matematica-iii
+    ementa: a-definir
+    habilidades:
+      - id: fm3.variedades
+        nome: Variedades; espaços tangente e cotangente
+        requer: [c3.teoremas, ml.mudanca-base]
+      - id: fm3.lie
+        nome: Derivada de Lie e grupos de Lie
+        requer: [fm3.variedades, ml.rotacoes]
+      - id: fm3.formas
+        nome: 1-formas diferenciais e geometria simplética
+        requer: [fm3.variedades, ma1.hamilton]
+
   # ───────────────────────── 7º semestre ─────────────────────────
 
   - id: ma2
     nome: Mecânica Analítica II
     semestre: 7
+    optativa: true
     eixo: mecanica
     curto: Analítica II
     ancora: sec-mecanica-analitica-ii
@@ -777,23 +804,86 @@ disciplinas:
     eixo: quantica
     curto: Quântica I
     ancora: sec-mecanica-quantica-i
-    ementa: legado-2023
+    ementa: nde
     habilidades:
-      - id: mq1.principios
-        nome: Complementaridade, incerteza e correspondência
-        requer: [fmod.onda-particula]
-      - id: mq1.sistemas-1d
-        nome: Sistemas unidimensionais e oscilador harmônico
-        requer: [fmod.estados, c4.frobenius]
       - id: mq1.estrutura
-        nome: Estrutura geral — espaços vetoriais, operadores, notação de Dirac
-        requer: [mq1.principios, ml.autovalores, fm1.sturm-liouville, ma1.hamilton]
-      - id: mq1.n-particulas
-        nome: Sistemas de N partículas
-        requer: [mq1.estrutura]
+        nome: Espaços lineares, operadores e notação de Dirac
+        requer: [fmod.onda-particula, ml.autovalores, fm2.hilbert]
+      - id: mq1.observaveis
+        nome: Observáveis como geradores de transformações; quantização canônica
+        requer: [mq1.estrutura, ma1.hamilton]
+      - id: mq1.incerteza
+        nome: Princípio da incerteza e não comutatividade dos operadores
+        requer: [mq1.observaveis]
+      - id: mq1.sistemas-1d
+        nome: Equação de Schrödinger; partículas confinadas e oscilador harmônico
+        requer: [mq1.observaveis, fmod.estados]
+      - id: mq1.pacote
+        nome: Pacote de onda gaussiano (evolução e dispersão)
+        requer: [mq1.sistemas-1d, fm1.fourier]
+      - id: mq1.momento-angular
+        nome: Momento angular, spin e adição de momento angular
+        requer: [mq1.observaveis, ml.rotacoes]
       - id: mq1.hidrogenio
         nome: Potenciais centrais e átomo de hidrogênio
-        requer: [mq1.estrutura, em1.contorno, mg.dois-corpos]
+        requer: [mq1.momento-angular, fm2.contorno]
+
+  - id: mest
+    nome: Mecânica Estatística
+    semestre: 7
+    eixo: ondas-termo
+    curto: Mec. Estatística
+    ancora: sec-mecanica-estatistica
+    ementa: nde
+    habilidades:
+      - id: mest.microcanonico
+        nome: Contagem de microestados e ensemble microcanônico
+        requer: [termo.estabilidade, fg2b.cinetica]
+      - id: mest.canonico
+        nome: Ensemble canônico e função de partição
+        requer: [mest.microcanonico, termo.legendre]
+      - id: mest.grande-canonico
+        nome: Ensemble grande canônico e potencial químico
+        requer: [mest.canonico]
+      - id: mest.quantica
+        nome: Mecânica estatística quântica; estatísticas de Bose-Einstein e Fermi-Dirac
+        requer: [mest.grande-canonico, mq1.estrutura]
+      - id: mest.gases-quanticos
+        nome: Gases ideais quânticos (corpo negro, elétrons livres, modelo de Debye)
+        requer: [mest.quantica, fmod.radiacao-termica]
+
+  - id: rr
+    nome: Relatividade Restrita
+    semestre: 7
+    eixo: eletromagnetismo
+    curto: Relatividade
+    ancora: sec-relatividade-restrita
+    ementa: nde
+    habilidades:
+      - id: rr.lorentz
+        nome: Postulados, transformações de Lorentz e espaço-tempo de Minkowski
+        requer: [fg1.referenciais, fg4.ondas-em]
+      - id: rr.tensores
+        nome: Quadrivetores, tensores e o grupo de Lorentz
+        requer: [rr.lorentz, ml.mudanca-base, c3.teoremas]
+      - id: rr.dinamica
+        nome: Dinâmica relativística, colisões e efeito Compton
+        requer: [rr.tensores, mg.conservacao, fmod.foton]
+      - id: rr.variacional
+        nome: Princípio variacional para a partícula livre e para a partícula carregada
+        requer: [rr.dinamica, ma1.variacional]
+      - id: rr.em-covariante
+        nome: Eletromagnetismo covariante; potenciais retardados e radiação
+        requer: [rr.tensores, em2.calibre, em2.radiacao]
+      - id: rr.energia-momento
+        nome: Tensor energia-momento e leis de conservação covariantes
+        requer: [rr.em-covariante, em2.conservacao]
+      - id: rr.optica
+        nome: Óptica relativística (Doppler, aberração)
+        requer: [rr.tensores, fg4.ondas-em]
+      - id: rr.equivalencia
+        nome: Referenciais acelerados e princípio da equivalência
+        requer: [rr.dinamica]
 
   # ───────────────────────── 8º semestre ─────────────────────────
 
@@ -803,29 +893,53 @@ disciplinas:
     eixo: quantica
     curto: Quântica II
     ancora: sec-mecanica-quantica-ii
-    ementa: legado-2023
+    ementa: nde
     habilidades:
-      - id: mq2.momento-angular
-        nome: Momento angular e spin
-        requer: [mq1.hidrogenio, ml.rotacoes]
-      - id: mq2.simetrias
-        nome: Simetrias e leis de conservação
-        requer: [mq2.momento-angular, ma1.noether]
+      - id: mq2.densidade
+        nome: Matriz densidade
+        requer: [mq1.estrutura]
       - id: mq2.identicas
-        nome: Partículas idênticas
-        requer: [mq1.n-particulas, mq2.momento-angular]
+        nome: Sistemas de N partículas, partículas idênticas e átomos multieletrônicos
+        requer: [mq1.hidrogenio, mq1.momento-angular]
+      - id: mq2.simetrias
+        nome: Simetrias contínuas e discretas (translações, rotações)
+        requer: [mq1.observaveis, mq1.momento-angular, ma1.noether]
+      - id: mq2.perturbacao
+        nome: Teoria de perturbação independente e dependente do tempo
+        requer: [mq1.sistemas-1d, c1.taylor]
       - id: mq2.aproximacoes
-        nome: Métodos de aproximação para estados ligados
-        requer: [mq1.estrutura, c1.taylor]
-      - id: mq2.colisoes
-        nome: Teoria das colisões e métodos de aproximação
-        requer: [mq1.hidrogenio, fm1.green, mvc.residuos]
-      - id: mq2.radiacao
-        nome: Radiação atômica (tratamento semiclássico)
-        requer: [mq2.aproximacoes, em2.radiacao]
-      - id: mq2.estruturas
-        nome: Estruturas atômicas, moleculares e nucleares
-        requer: [mq2.identicas, mq2.aproximacoes]
+        nome: Métodos de aproximação WKB e variacional
+        requer: [mq2.perturbacao]
       - id: mq2.alem
-        nome: Equações relativísticas, segunda quantização e integrais de caminho
-        requer: [mq2.simetrias, rr.tensores, ma2.campos]
+        nome: Equações relativísticas e integrais de caminho
+        requer: [mq2.simetrias, rr.tensores]
+
+  - id: es
+    nome: Introdução à Física do Estado Sólido
+    semestre: 8
+    eixo: quantica
+    curto: Estado Sólido
+    ancora: sec-estado-solido
+    ementa: nde
+    habilidades:
+      - id: es.redes
+        nome: Simetrias espaciais, redes de Bravais e rede recíproca
+        requer: [ml.rotacoes, fm1.fourier]
+      - id: es.difracao
+        nome: Difração e fator de estrutura
+        requer: [es.redes, fg4.interferencia]
+      - id: es.elasticidade
+        nome: Elasticidade linear e ondas elásticas
+        requer: [es.redes, mg.oscilacoes]
+      - id: es.fonons
+        nome: Vibrações da rede, fônons e propriedades térmicas
+        requer: [es.elasticidade, mq1.sistemas-1d, mest.gases-quanticos]
+      - id: es.eletrons-livres
+        nome: Gás de elétrons livres
+        requer: [mest.gases-quanticos]
+      - id: es.bandas
+        nome: Teorema de Bloch e estrutura de bandas
+        requer: [es.redes, es.eletrons-livres, mq2.simetrias]
+      - id: es.materiais
+        nome: Metais, isolantes e semicondutores
+        requer: [es.bandas]
