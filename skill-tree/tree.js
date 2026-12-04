@@ -10,20 +10,22 @@
 (function () {
   "use strict";
 
+  const UEL = "#00754d";   // verde de portal.uel.br, usado na interface
   const EIXOS = {
-    matematica: { nome: "Matemática", cor: "#5aa9ff" },
-    eletromagnetismo: { nome: "Eletromagnetismo", cor: "#4fdc8a" },
-    quantica: { nome: "Moderna e quântica", cor: "#bb86ff" },
-    mecanica: { nome: "Mecânica", cor: "#ff8f4d" },
-    "ondas-termo": { nome: "Ondas e termo", cor: "#ffd84d" },
-    experimental: { nome: "Experimental", cor: "#e0a86b" },
-    computacao: { nome: "Computação", cor: "#9fb0c3" },
+    matematica: { nome: "Matemática", cor: "#2468c8" },
+    eletromagnetismo: { nome: "Eletromagnetismo", cor: "#008f6b" },
+    quantica: { nome: "Moderna e quântica", cor: "#6a4ce2" },
+    mecanica: { nome: "Mecânica", cor: "#d9541a" },
+    "ondas-termo": { nome: "Ondas e termo", cor: "#b98900" },
+    experimental: { nome: "Experimental", cor: "#9a5b2e" },
+    computacao: { nome: "Computação", cor: "#5f6b7a" },
   };
   const ORDEM = ["matematica", "mecanica", "ondas-termo", "eletromagnetismo", "quantica", "experimental", "computacao"]; // faixas, de cima para baixo
 
   const EMENTA = {
     nde: "Ementa do NDE",
     proposta: "Roteiros em proposta",
+    incompleta: "Ementa incompleta",
     "legado-2023": "Ementa transcrita (2023)",
     "a-definir": "Ementa a definir",
   };
@@ -168,6 +170,7 @@
         <div class="st-hud" aria-live="polite"></div>
         <div class="st-toasts" aria-live="polite"></div>
         <div class="st-tip" role="tooltip"></div>
+        <img class="st-logo" src="${root.dataset.src.replace(/[^/]*$/, "")}logo-uel.jpg" alt="Universidade Estadual de Londrina">
         <div class="st-controls">
           <button class="st-btn" data-act="in" aria-label="Ampliar">+</button>
           <button class="st-btn" data-act="out" aria-label="Reduzir">−</button>
@@ -199,19 +202,13 @@
     const defs = el("defs", {}, svg);
     const glow = el("filter", { id: "st-glow", x: "-100%", y: "-100%", width: "300%", height: "300%" }, defs);
     el("feGaussianBlur", { stdDeviation: "7" }, glow);
-    const grad = el("radialGradient", { id: "st-bg", cx: "50%", cy: "50%", r: "60%" }, defs);
-    el("stop", { offset: "0%", "stop-color": "#15204a" }, grad);
-    el("stop", { offset: "100%", "stop-color": "#0a0f1e" }, grad);
     const W = model.width, H = model.height;
     const BOX_ALL = [LANE_X - 10, TOP - 10, W + 40, H + 24];
     const BOX_CORE = [LANE_X - 10, TOP - 10, 3 * COLW + CW + 50, H + 24];
-    el("rect", { x: -W, y: -H * 2, width: W * 3, height: H * 5, fill: "url(#st-bg)" }, svg);
-    const stars = el("g", { opacity: "0.7" }, svg);
-    let seed = 7;
-    const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-    for (let i = 0; i < 260; i++) {
-      el("circle", { cx: (rnd() * 1.8 - 0.4) * W, cy: (rnd() * 2.4 - 0.7) * H, r: (rnd() * 1.3 + 0.3).toFixed(2), fill: "#cfd8ff", opacity: (rnd() * 0.6 + 0.1).toFixed(2) }, stars);
-    }
+    // Tela estreita: as três primeiras faixas e a primeira coluna, em tamanho legível.
+    const BOX_PHONE = [LANE_X - 10, TOP - 10, COLW + CW * 0.45, model.lane["ondas-termo"].y + model.lane["ondas-termo"].h + 10];
+    const initialBox = () => (svg.getBoundingClientRect().width < 700 ? BOX_PHONE : BOX_CORE);
+    el("rect", { class: "st-bgrect", x: -W, y: -H * 2, width: W * 3, height: H * 5 }, svg);
 
     // Faixas dos eixos, colunas dos semestres e divisória núcleo comum / ciclo avançado
     const deco = el("g", {}, svg);
@@ -268,8 +265,8 @@
       const key = `${b.row}${below ? "b" : "a"}`;
       track[key] = track[key] || new Map();
       if (!track[key].has(a.id)) track[key].set(a.id, track[key].size);
-      const k = track[key].get(a.id) % 5;
-      const yg = below ? rowTop(b) + ROWH - 4 - k * 4 : rowTop(b) + 4 + k * 4;
+      const k = track[key].get(a.id) % 5, gap = (ROWH - CH) / 2;
+      const yg = below ? rowTop(b) + ROWH - gap + 3 + k * 3 : rowTop(b) + gap - 3 - k * 3;
       return rounded([p0, [outX(a), a.y], [outX(a), yg], [inX(b), yg], [inX(b), b.y], p3]);
     };
     const edgeEls = model.edges
@@ -277,7 +274,7 @@
       .map(([a, b]) => ({ a, b, p: el("path", { class: "st-edge", d: route(C[a], C[b]), style: `--c:${EIXOS[C[a].eixo].cor}` }, edgeG) }));
     const startY = H / 2;
     for (const c of courses.filter((c) => c.pre.size === 0)) {
-      el("path", { class: "st-edge lit", d: rounded([[X_START + 30, startY], [X_START + 62, startY], [X_START + 62, c.y], [c.left, c.y]]), style: "--c:#9ec5ff; opacity:.3" }, edgeG);
+      el("path", { class: "st-edge lit", d: rounded([[X_START + 30, startY], [X_START + 62, startY], [X_START + 62, c.y], [c.left, c.y]]), style: `--c:${UEL}; opacity:.35` }, edgeG);
     }
 
     // Nó de ingresso
@@ -290,7 +287,7 @@
     // Cartões das disciplinas, com as habilidades
     const nodeG = el("g", {}, svg);
     for (const c of courses) {
-      const cls = ["st-course", c.optativa ? "optativa" : "", c.ementa === "legado-2023" ? "legado" : "", c.ementa === "a-definir" ? "adefinir" : ""].join(" ");
+      const cls = ["st-course", c.optativa ? "optativa" : "", c.ementa === "legado-2023" ? "legado" : "", c.ementa === "a-definir" || c.ementa === "incompleta" ? "adefinir" : ""].join(" ");
       const g = el("g", { class: cls, transform: `translate(${c.left.toFixed(1)},${c.top.toFixed(1)})`, style: `--c:${EIXOS[c.eixo].cor}`, tabindex: "0", role: "button", "data-id": c.id }, nodeG);
       el("rect", { class: "halo", x: -8, y: -8, width: CW + 16, height: CH + 16, rx: 16, filter: "url(#st-glow)" }, g);
       el("rect", { class: "core", width: CW, height: CH, rx: 10 }, g);
@@ -393,12 +390,12 @@
           (ou use o botão no painel) para marcá-la como <b>concluída</b>. As disciplinas que
           passam a ter todos os pré-requisitos cumpridos começam a <b>pulsar</b>.</p>
           <p>Passe o mouse sobre uma habilidade para ver de quais habilidades ela depende
-          (linhas brancas tracejadas) e quais ela prepara (linhas coloridas).</p>
+          (linhas pretas tracejadas) e quais ela prepara (linhas coloridas).</p>
           <div class="st-legend">
-            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#161d31" stroke="#3a4563" stroke-width="2"/></svg> bloqueada</div>
-            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#18223d" stroke="#5aa9ff" stroke-width="2.5"/></svg> disponível</div>
-            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#24487e" stroke="#5aa9ff" stroke-width="2"/></svg> concluída</div>
-            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#18223d" stroke="#bb86ff" stroke-width="2" stroke-dasharray="5 3"/></svg> optativa</div>
+            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#eef1ef" stroke="#c3ccc7" stroke-width="2"/></svg> bloqueada</div>
+            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#ffffff" stroke="#2468c8" stroke-width="2.5"/></svg> disponível</div>
+            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#d3e1f4" stroke="#2468c8" stroke-width="2"/></svg> concluída</div>
+            <div><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="2" stroke-dasharray="5 3"/></svg> optativa</div>
           </div>
           <p class="st-meta" style="margin-top:14px">O progresso fica salvo apenas neste navegador.
           As habilidades são uma <b>proposta preliminar</b> do NDE.</p>`;
@@ -417,9 +414,9 @@
           <button class="st-btn primary" data-toggle="${c.id}">${stt === "done" ? "Desmarcar" : "Marcar como concluída"}</button>
           <a class="st-btn" href="${ementaUrl(c)}"${standalone ? ' target="_blank" rel="noopener"' : ""} style="text-decoration:none">Ver ementa →</a>
         </div>`;
-      if (stt === "locked") html += `<p class="st-meta" style="color:#ff8a8a">Falta${missing.length > 1 ? "m" : ""} ${missing.length} pré-requisito${missing.length > 1 ? "s" : ""}.</p>`;
+      if (stt === "locked") html += `<p class="st-meta st-missing">Falta${missing.length > 1 ? "m" : ""} ${missing.length} pré-requisito${missing.length > 1 ? "s" : ""}.</p>`;
       html += `<h4>Pré-requisitos</h4>`;
-      html += c.pre.size ? `<ul>${[...c.pre].sort((a, b) => C[a].semestre - C[b].semestre).map((id) => courseLi(id, done.has(id) ? '<span class="st-state ok">✔</span>' : '<span class="st-state no">✖</span>')).join("")}</ul>` : `<p class="st-empty">Nenhum — disponível desde o ingresso.</p>`;
+      html += c.pre.size ? `<ul>${[...c.pre].sort((a, b) => C[a].semestre - C[b].semestre).map((id) => courseLi(id, done.has(id) ? '<span class="st-state ok">✔</span>' : '<span class="st-state no">✖</span>')).join("")}</ul>` : `<p class="st-empty">Nenhum: disponível desde o ingresso.</p>`;
       if (c.co.size) html += `<h4>Cursar junto com</h4><ul>${[...c.co].map((id) => courseLi(id)).join("")}</ul>`;
       html += `<h4>Habilidades (${c.skills.length})</h4><ul>`;
       for (const s of c.skills) {
@@ -448,7 +445,7 @@
       saveDone(done);
       const fresh = courses.filter((c) => courseState(c) === "available" && !before.has(c.id));
       fresh.slice(0, 4).forEach((c, i) => setTimeout(() => toast(`✦ Desbloqueada: <b>${esc(c.nome)}</b>`, EIXOS[c.eixo].cor), i * 250));
-      if (fresh.length > 4) setTimeout(() => toast(`✦ e mais ${fresh.length - 4} disciplinas`, "#9ec5ff"), 1000);
+      if (fresh.length > 4) setTimeout(() => toast(`✦ e mais ${fresh.length - 4} disciplinas`, UEL), 1000);
       refresh();
     }
     function toggle(id) {
@@ -465,18 +462,20 @@
     // ───────── Câmera (pan/zoom) ─────────
     let vb = { x: 0, y: 0, w: 1, h: 1 };
     const apply = () => svg.setAttribute("viewBox", `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
-    // Enquadra a caixa na área livre do mapa: à direita do quadro de progresso (quando ele
-    // está aberto e a janela é larga) e acima dos botões.
-    function fit([x0, y0, x1, y1]) {
-      const r = svg.getBoundingClientRect();
+    // Enquadra a caixa na área livre do mapa: acima dos botões e, conforme a largura da
+    // janela, à direita do quadro de progresso (janela larga) ou abaixo dele (estreita).
+    function fit(box) {
+      let [x0, y0, x1, y1] = box;
+      const r = svg.getBoundingClientRect(), h = hud.getBoundingClientRect();
       const wide = r.width > 900 && !hudCollapsed;
-      const left = wide ? hud.getBoundingClientRect().width + 28 : 0;
+      const left = wide ? h.width + 28 : 0;
+      const top = wide ? 0 : h.height + 20;
       const bottom = root.querySelector(".st-controls").getBoundingClientRect().height + 20;
-      if (!wide) x0 = X_START - 50;   // sem a margem do quadro, o nó de ingresso entra na caixa
+      if (!wide && box !== BOX_PHONE) x0 = Math.min(x0, X_START - 50);   // o nó de ingresso entra na caixa
       const bw = x1 - x0, bh = y1 - y0;
-      const aw = Math.max(r.width - left, 1), ah = Math.max(r.height - bottom, 1);
+      const aw = Math.max(r.width - left, 1), ah = Math.max(r.height - top - bottom, 1);
       const k = Math.min(aw / bw, ah / bh);
-      vb = { w: r.width / k, h: r.height / k, x: x0 - left / k - (aw / k - bw) / 2, y: y0 - (ah / k - bh) / 2 };
+      vb = { w: r.width / k, h: r.height / k, x: x0 - left / k - (aw / k - bw) / 2, y: y0 - top / k - (ah / k - bh) / 2 };
       apply();
     }
     function zoomAt(px, py, k) {
@@ -649,8 +648,8 @@
     });
 
     renderHud();   // o enquadramento inicial usa a largura do quadro de progresso
-    new ResizeObserver(() => { if (vb.w === 1) fit(BOX_CORE); }).observe(svg);
-    fit(BOX_CORE);
+    new ResizeObserver(() => { if (vb.w === 1) fit(initialBox()); }).observe(svg);
+    fit(initialBox());
     // Atalho de demonstração: #sim=N marca os semestres 1..N e #sel=id seleciona uma
     // disciplina (útil para apresentar um cenário). Não altera o progresso salvo.
     const hash = new URLSearchParams(location.hash.slice(1));

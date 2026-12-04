@@ -11,6 +11,8 @@ project:
     - skill-tree/tree.js
     - skill-tree/tree.css
     - skill-tree/index.html
+    - skill-tree/logo-uel.jpg
+    - "skill-tree/fonts/*.woff2"
 
 website:
   title: "PPC: Bacharelado em Física"
