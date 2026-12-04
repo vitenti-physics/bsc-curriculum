@@ -1,10 +1,25 @@
 /*-- scss:defaults --*/
 
-// Paleta de cores do projeto (ajustar à identidade visual da UEL)
-$primary: #003366;
-$link-color: #00529b;
+// Identidade visual da UEL: verde #00754d de portal.uel.br e fonte Barlow nos títulos.
+$uel-green: #00754d;
+$uel-green-dark: #004d33;
+$primary: $uel-green;
+$link-color: $uel-green;
+$link-hover-color: $uel-green-dark;
+$headings-font-family: "Barlow", "Source Sans Pro", -apple-system, "Segoe UI", sans-serif;
+$headings-font-weight: 600;
+$headings-color: $uel-green-dark;
 
 /*-- scss:rules --*/
+
+// Barlow: os arquivos ficam em skill-tree/fonts/; o Quarto resolve o caminho a partir
+// deste arquivo e copia as fontes para junto do CSS compilado.
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 500; font-display: swap; src: url("skill-tree/fonts/barlow-500.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 600; font-display: swap; src: url("skill-tree/fonts/barlow-600.woff2") format("woff2"); }
+
+.navbar-title { font-family: $headings-font-family; font-weight: 600; letter-spacing: 0.01em; }
+.sidebar-logo { max-width: 100%; padding: 0.4rem 0.6rem 0.8rem 0; }
+.nav-footer { border-top: 4px solid $uel-green; }
 
 .quarto-title-block .subtitle {
   font-weight: 300;
@@ -13,7 +28,7 @@ $link-color: #00529b;
 // Caixa de ementa das disciplinas
 .ementa {
   border-left: 4px solid $primary;
-  background: #f5f8fc;
+  background: #f2f7f4;
   padding: 0.8rem 1.1rem;
   margin: 1rem 0 1.6rem;
   border-radius: 0 4px 4px 0;
@@ -35,7 +50,7 @@ $link-color: #00529b;
   margin: 0.6rem 0 1.2rem;
   padding: 0.3rem 0.8rem;
   border-left: 3px solid $link-color;
-  background: #fbfdff;
+  background: #f8fbf9;
   font-size: 0.92rem;
 
   p { margin-bottom: 0; }

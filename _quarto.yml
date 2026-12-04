@@ -34,6 +34,8 @@ website:
         aria-label: Repositório no GitHub
   sidebar:
     style: docked
+    logo: skill-tree/logo-uel.jpg
+    logo-alt: "Universidade Estadual de Londrina"
     collapse-level: 2
     contents:
       - text: "Apresentação"
