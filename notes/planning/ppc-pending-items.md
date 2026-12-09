@@ -12,10 +12,11 @@ ementas, em linhas que começam com [PENDENTE].
   disciplina obrigatória; termina com uma introdução à teoria clássica de campos, cujas
   aplicações estão *a definir*, e agora há a optativa Teoria Clássica de Campos.
 - Teoria Clássica de Campos (optativa): ementa a definir.
-- Três optativas experimentais: uma de física nuclear; nomes, ementas, roteiros e
-  equipamentos a definir. O Laboratório de Física Moderna II já tem experimentos de física
-  nuclear (contador Geiger-Müller, absorção de radiação beta e gama); falta definir o que
-  a optativa acrescenta e quais fontes radioativas ela exige.
+- Optativas experimentais: Física Nuclear (2FIS110 em 2023, agora experimental) e duas
+  a definir; nomes, ementas, roteiros e equipamentos. O Laboratório de Física Moderna II
+  já tem experimentos de física nuclear (contador Geiger-Müller, absorção de radiação
+  beta e gama); falta definir o que Física Nuclear acrescenta e quais fontes radioativas
+  ela exige.
 - Filosofia/Evolução dos Conceitos (2º semestre, 30 h) e Astronomia (4º semestre, 30 h):
   ementas a definir, e o departamento de Filosofia/Evolução dos Conceitos, que define o
   nome final (Filosofia da Ciência ou Evolução dos Conceitos e Teorias da Física).
@@ -27,15 +28,14 @@ ementas, em linhas que começam com [PENDENTE].
 
 O Departamento oferta seis optativas por ano, três teóricas e três experimentais: duas
 no 1º semestre do ano letivo e quatro no 2º. O estudante cursa três, uma por semestre do
-6º ao 8º.
+6º ao 8º. As teóricas são Física Matemática III, Mecânica Analítica II e Teoria Clássica
+de Campos; as experimentais, Física Nuclear e duas a definir.
 
 Falta:
 
-- escolher três das quatro candidatas teóricas: Física Matemática III, Mecânica
-  Analítica II, Introdução à Física Nuclear e Teoria Clássica de Campos;
-- criar as três optativas experimentais (ementas na pendência 1);
-- definir o semestre de oferta de Introdução à Física Nuclear e de Teoria Clássica de
-  Campos. Mecânica Analítica II, no 1º semestre do ano letivo, só pode ser cursada no 7º
+- criar as duas optativas experimentais restantes (ementas na pendência 1);
+- definir o semestre de oferta de Física Nuclear, de Teoria Clássica de Campos e das
+  outras duas experimentais. Mecânica Analítica II, no 1º semestre do ano letivo, só pode ser cursada no 7º
   semestre: o estudante tem uma única oportunidade.
 
 ## 3. Tópicos Especiais em Física

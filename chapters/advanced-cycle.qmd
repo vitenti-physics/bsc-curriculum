@@ -81,11 +81,11 @@ Além das obrigatórias, o curso tem dois tipos de disciplinas:
 |---|:--:|:--:|:--:|
 | [Física Matemática III](advanced-cycle-year3.qmd#sec-fisica-matematica-iii) | teórica | 2º semestre do ano letivo | 60 h |
 | [Mecânica Analítica II](advanced-cycle-year4.qmd#sec-mecanica-analitica-ii) | teórica | 1º semestre do ano letivo | 60 h |
-| Introdução à Física Nuclear (2FIS110) | teórica | a definir | 60 h |
 | Teoria Clássica de Campos (ementa a definir) | teórica | a definir | 60 h |
-| *Três optativas experimentais a definir, uma de física nuclear* | experimental | | |
+| Física Nuclear (2FIS110 em 2023, ementa a definir) | experimental | a definir | 60 h |
+| *Duas optativas experimentais a definir* | experimental | | |
 
-: Relação de optativas (em construção): seis ofertadas por ano, três teóricas e três experimentais. Há quatro candidatas teóricas para três vagas. {.striped}
+: Relação de optativas (em construção): seis ofertadas por ano, três teóricas e três experimentais. {.striped}
 
 ## Disciplinas ainda não alocadas
 
@@ -93,8 +93,8 @@ Além das obrigatórias, o curso tem dois tipos de disciplinas:
 de Ensino e Pesquisa em Física** (2FIS107) são substituídas por
 [Seminários em Física, Tecnologia, Sociedade e Ambiente](advanced-cycle-year4.qmd#sec-seminarios-ctsa), no 8º semestre.
 
-**Introdução à Física Nuclear** (2FIS110) passa a ser uma das
-[optativas](#optativas-e-tópicos-especiais).
+**Introdução à Física Nuclear** (2FIS110) passa a ser a optativa experimental **Física
+Nuclear** (ver [optativas](#optativas-e-tópicos-especiais)).
 
 O **Trabalho de Conclusão de Curso** (2TCC314) passa a **Trabalho de Conclusão de Curso ou Estágio**, com a mesma
 carga (180 h, anual no 4º ano); ver
@@ -127,8 +127,8 @@ Pendências a serem resolvidas pelo NDE:
 4. **Aplicações da teoria clássica de campos.** O item de aplicações da
    introdução à teoria clássica de campos, em Mecânica Analítica II, está marcado
    como *a completar* nas notas do NDE.
-5. **Optativas e Tópicos Especiais.** Das seis optativas, faltam as três experimentais, e
-   há quatro candidatas para as três teóricas. Faltam também o semestre de oferta e
+5. **Optativas e Tópicos Especiais.** Das seis optativas, faltam duas experimentais e a
+   ementa de Física Nuclear. Faltam também o semestre de oferta e
    o horário de cada optativa e a ementa de Teoria Clássica de Campos. Falta definir
    como a escolha anual de Tópicos Especiais pela chefia do Departamento é aprovada.
 6. **Carga horária total.** O total de horas do ciclo avançado, e portanto o

@@ -24,4 +24,5 @@
 
 ## Notas
 
-- Passa a ser uma das optativas do novo PPC (registrado em 2026-11-11).
+- Passa a ser a optativa experimental Física Nuclear do novo PPC (registrado em
+  2026-11-11; experimental desde 2026-12-09).

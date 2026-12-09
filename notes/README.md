@@ -106,12 +106,13 @@ As notas do currículo de 2023 usam o mesmo formato, com o código no título e 
 | 8º | [Introdução à Física do Estado Sólido](courses/s8-solid-state-physics.md) | 60 h | proposta do NDE |
 | 8º | [Seminários em Física, Tecnologia, Sociedade e Ambiente](courses/s8-seminars-ctsa.md) | 60 h | proposta do NDE |
 
-Optativas: Física Matemática III, Mecânica Analítica II, Introdução à Física Nuclear (sem
-nota) e [Teoria Clássica de Campos](courses/opt-classical-field-theory.md).
+Optativas teóricas: Física Matemática III, Mecânica Analítica II e
+[Teoria Clássica de Campos](courses/opt-classical-field-theory.md). Optativas
+experimentais: Física Nuclear (sem nota) e duas a definir.
 
 Ainda sem nota: Evolução dos Conceitos e Teorias da Física e Introdução às Técnicas de
 Ensino e Pesquisa em Física (ver as notas de 2023). Introdução à Física Nuclear passa a
-ser optativa e também não tem nota.
+ser a optativa experimental Física Nuclear e também não tem nota.
 
 ## Currículo vigente (2023)
 
