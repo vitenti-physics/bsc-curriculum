@@ -12,11 +12,8 @@ ementas, em linhas que começam com [PENDENTE].
   disciplina obrigatória; termina com uma introdução à teoria clássica de campos, cujas
   aplicações estão *a definir*, e agora há a optativa Teoria Clássica de Campos.
 - Teoria Clássica de Campos (optativa): ementa a definir.
-- Optativas experimentais: Física Nuclear (2FIS110 em 2023, agora experimental) e duas
-  a definir; nomes, ementas, roteiros e equipamentos. O Laboratório de Física Moderna II
-  já tem experimentos de física nuclear (contador Geiger-Müller, absorção de radiação
-  beta e gama); falta definir o que Física Nuclear acrescenta e quais fontes radioativas
-  ela exige.
+- Optativas experimentais (não são laboratórios): Física Nuclear (2FIS110 em 2023, agora
+  experimental) e duas a definir; nomes e ementas.
 - Filosofia/Evolução dos Conceitos (2º semestre, 30 h) e Astronomia (4º semestre, 30 h):
   ementas a definir, e o departamento de Filosofia/Evolução dos Conceitos, que define o
   nome final (Filosofia da Ciência ou Evolução dos Conceitos e Teorias da Física).
@@ -270,7 +267,7 @@ Falta:
 | 9.2 e 9.3 | Resumo das atividades; extensão, AAC e regulamentos do TCC e do estágio |
 | 10. Avaliação e promoção | Média, frequência, retenção |
 | 12. Plano de implementação | Transição entre os currículos |
-| 13. Recursos necessários | Docentes, convênios para os estágios, laboratórios (inclusive das optativas experimentais), equipamentos. Todos os laboratórios ficam na sexta de manhã: três turmas simultâneas em cada semestre (Física Geral I, III e Física Moderna I; Física Geral II, IV e Física Moderna II) |
+| 13. Recursos necessários | Docentes, convênios para os estágios, laboratórios, equipamentos. Todos os laboratórios ficam na sexta de manhã: três turmas simultâneas em cada semestre (Física Geral I, III e Física Moderna I; Física Geral II, IV e Física Moderna II) |
 | 14. Acompanhamento do PPC | Autoavaliação do curso |
 | Anexo 1. Ementário | Departamento, oferta, carga teórica e prática, perfil do egresso |
 | Quadro de equivalência | Disciplinas de 2023 e equivalentes (Resolução CEPE 071/2021, Art. 9º) |
