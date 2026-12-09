@@ -83,7 +83,7 @@ Além das obrigatórias, o curso tem dois tipos de disciplinas:
 | [Mecânica Analítica II](advanced-cycle-year4.qmd#sec-mecanica-analitica-ii) | teórica | 1º semestre do ano letivo | 60 h |
 | Introdução à Física Nuclear (2FIS110) | teórica | a definir | 60 h |
 | Teoria Clássica de Campos (ementa a definir) | teórica | a definir | 60 h |
-| *Três optativas experimentais a definir* | experimental | | |
+| *Três optativas experimentais a definir, uma de física nuclear* | experimental | | |
 
 : Relação de optativas (em construção): seis ofertadas por ano, três teóricas e três experimentais. Há quatro candidatas teóricas para três vagas. {.striped}
 

@@ -12,7 +12,10 @@ ementas, em linhas que começam com [PENDENTE].
   disciplina obrigatória; termina com uma introdução à teoria clássica de campos, cujas
   aplicações estão *a definir*, e agora há a optativa Teoria Clássica de Campos.
 - Teoria Clássica de Campos (optativa): ementa a definir.
-- Três optativas experimentais: nomes, ementas, roteiros e equipamentos a definir.
+- Três optativas experimentais: uma de física nuclear; nomes, ementas, roteiros e
+  equipamentos a definir. O Laboratório de Física Moderna II já tem experimentos de física
+  nuclear (contador Geiger-Müller, absorção de radiação beta e gama); falta definir o que
+  a optativa acrescenta e quais fontes radioativas ela exige.
 - Filosofia/Evolução dos Conceitos (2º semestre, 30 h) e Astronomia (4º semestre, 30 h):
   ementas a definir, e o departamento de Filosofia/Evolução dos Conceitos, que define o
   nome final (Filosofia da Ciência ou Evolução dos Conceitos e Teorias da Física).
