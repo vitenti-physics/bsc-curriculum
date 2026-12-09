@@ -8,13 +8,16 @@ ementas, em linhas que começam com [PENDENTE].
 
 - Física Matemática III (optativa): ementa incompleta, em elaboração pelo NDE. Não deve
   repetir conteúdo de Física Matemática I e II.
+- Mecânica Analítica II (optativa): revisar a ementa atual. Ela foi escrita como
+  disciplina obrigatória; termina com uma introdução à teoria clássica de campos, cujas
+  aplicações estão *a definir*, e agora há a optativa Teoria Clássica de Campos.
 - Teoria Clássica de Campos (optativa): ementa a definir.
-- Filosofia/Evolução dos Conceitos (2º semestre, 30 h) e Astronomia (4º semestre, 30 h): ementas a definir, e o
-  departamento de Filosofia/Evolução dos Conceitos, que define o nome final (Filosofia da Ciência ou Evolução dos
-  Conceitos e Teorias da Física).
-- Trabalho de Conclusão de Curso ou Estágio: o regulamento deve definir os campos de estágio, a supervisão, os convênios
-  com as instituições e a avaliação do relatório final como monografia (Resolução CEPE
-  071/2021, Art. 2º, I).
+- Filosofia/Evolução dos Conceitos (2º semestre, 30 h) e Astronomia (4º semestre, 30 h):
+  ementas a definir, e o departamento de Filosofia/Evolução dos Conceitos, que define o
+  nome final (Filosofia da Ciência ou Evolução dos Conceitos e Teorias da Física).
+- Trabalho de Conclusão de Curso ou Estágio: o regulamento deve definir os campos de
+  estágio, a supervisão, os convênios com as instituições e a avaliação do relatório
+  final como monografia (Resolução CEPE 071/2021, Art. 2º, I).
 
 ## 2. Optativas
 
