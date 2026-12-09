@@ -217,26 +217,24 @@ Parte do Departamento vê as disciplinas de Prática como conteudistas ou tecnic
 posição do NDE: entender os conceitos por trás da matemática é importante, e o
 treinamento dos procedimentos também é.
 
-A literatura apoia as duas partes e descreve o tipo de prática que funciona:
+A literatura apoia as duas partes e descreve o tipo de prática que funciona. As
+referências estão em `references.bib` (chaves entre parênteses):
 
 - **Conceito e procedimento se desenvolvem juntos e um melhora o outro.** Rittle-Johnson,
-  Siegler e Alibali (2001), *Journal of Educational Psychology* 93(2), 346–362;
-  Rittle-Johnson, Schneider e Star (2015), *Educational Psychology Review* 27, 587–597;
-  National Research Council (2001), *Adding It Up*, que põe a fluência procedimental
-  entre as cinco vertentes entrelaçadas da proficiência matemática; National Mathematics
-  Advisory Panel (2008), *Foundations for Success*, que considera equivocado opor
-  conhecimento conceitual e procedimental.
+  Siegler e Alibali, 2001 (`rittlejohnson2001`); Rittle-Johnson, Schneider e Star, 2015
+  (`rittlejohnson2015`); National Research Council, 2001, *Adding It Up* (`nrc2001`), que
+  põe a fluência procedimental entre as cinco vertentes entrelaçadas da proficiência
+  matemática; National Mathematics Advisory Panel, 2008, *Foundations for Success*
+  (`nmap2008`), que considera equivocado opor conhecimento conceitual e procedimental.
 - **A prática torna os procedimentos básicos automáticos e libera a memória de trabalho
-  para os conceitos.** Sweller (1988), *Cognitive Science* 12, 257–285; Sweller, van
-  Merriënboer e Paas (1998), *Educational Psychology Review* 10, 251–296; Willingham
-  (2004), *American Educator*.
+  para os conceitos.** Sweller, 1988 (`sweller1988`); Sweller, van Merriënboer e Paas,
+  1998 (`sweller1998`); Willingham, 2004 (`willingham2004`).
 - **A prática funciona quando é deliberada: dirigida às dificuldades, com retorno
-  imediato.** Ericsson, Krampe e Tesch-Römer (1993), *Psychological Review* 100(3),
-  363–406; Dunlosky et al. (2013), *Psychological Science in the Public Interest* 14(1),
-  4–58, que classifica os testes de prática e a prática distribuída como as técnicas de
-  estudo mais úteis entre as dez analisadas; Roediger e Karpicke (2006), *Psychological
-  Science* 17(3), 249–255; em Física, Deslauriers, Schelew e Wieman (2011), *Science* 332,
-  862–864, com prática deliberada em uma turma grande de física introdutória.
+  imediato.** Ericsson, Krampe e Tesch-Römer, 1993 (`ericsson1993`); Dunlosky et al.,
+  2013 (`dunlosky2013`), que classifica os testes de prática e a prática distribuída como
+  as técnicas de estudo mais úteis entre as dez analisadas; Roediger e Karpicke, 2006
+  (`roediger2006`); em Física, Deslauriers, Schelew e Wieman, 2011 (`deslauriers2011`),
+  com prática deliberada em uma turma grande de física introdutória.
 
 A literatura apoia a prática deliberada, não a repetição mecânica. As Práticas, como
 propostas, têm essa forma: resolução de exercícios sobre os tópicos do curso principal,
@@ -245,8 +243,6 @@ com um professor diferente que acompanha as dificuldades de cada estudante.
 Falta:
 
 - discutir a crítica no NDE e no Departamento com essa literatura;
-- conferir as referências (volume, páginas, DOI), citadas de memória, antes de usá-las
-  no PPC;
 - escrever o parágrafo de justificativa das Práticas para a seção *Disciplinas de Prática*
   do site e para a fundamentação teórica do PPC (seção 7 do formulário).
 
