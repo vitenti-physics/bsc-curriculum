@@ -1,7 +1,7 @@
 # Pendências para concluir o PPC
 
-Atualizado em 2026-12-02. As pendências 1 a 6 dependem de decisão do NDE; as pendências 7
-e 8 são de redação. As pendências dos laboratórios e das Práticas estão nas próprias
+Atualizado em 2026-12-09. As pendências 1 a 7 dependem de decisão do NDE; as pendências 8
+e 9 são de redação. As pendências dos laboratórios e das Práticas estão nas próprias
 ementas, em linhas que começam com [PENDENTE].
 
 ## 1. Ementas
@@ -154,7 +154,59 @@ Dependências que exigem mudar a alocação ou o conteúdo:
 - Mecânica Estatística e Introdução à Física do Estado Sólido usam conteúdo da optativa
   Mecânica Analítica II (teorema de Liouville; teoria clássica de campos).
 
-## 7. Programas das disciplinas
+## 7. Estatística no Laboratório de Física Geral I
+
+A ementa do Laboratório de Física Geral I (1º semestre, 60 h) já inclui incertezas e sua
+propagação, estimadores (média, variância e desvio padrão), incerteza da média,
+distribuição normal como modelo de erros e ajuste linear. O curso não tem disciplina de
+probabilidade e estatística, que o Parecer CNE/CES 1.304/2001 (item 4.1 B) inclui no
+bloco de Matemática; esse conteúdo fica no Laboratório I e em Física Computacional (3º
+semestre, mínimos quadrados).
+
+**Diretriz:** os elementos de estatística e probabilidade do Laboratório I são
+trabalhados sem cálculo diferencial, a partir de histogramas. O Laboratório I corre junto
+com Cálculo I, que chega às derivadas parciais só no fim da ementa; as integrais vêm em
+Cálculo II.
+
+Elementos candidatos, todos tratáveis com histogramas, somas e contagens:
+
+- frequência e frequência relativa; histograma e escolha da largura das classes;
+- probabilidade como frequência relativa em muitas repetições;
+- média, variância e desvio padrão como somas sobre as medidas;
+- distribuição normal como a forma do histograma de muitas medidas; fração das medidas a
+  menos de um e de dois desvios padrão da média, obtida por contagem;
+- incerteza da média: histograma das médias de grupos de n medidas, cuja largura diminui
+  com a raiz de n;
+- propagação de incertezas por simulação (sorteio dos valores de entrada e histograma do
+  resultado) ou pela variação de uma grandeza de cada vez, sem derivadas parciais;
+- ajuste linear por mínimos quadrados, com as fórmulas escritas como somas; histograma
+  dos resíduos;
+- compatibilidade entre duas medidas pela sobreposição de seus intervalos de incerteza.
+
+Questões para discussão:
+
+1. Quais desses elementos entram no Laboratório I?
+2. Que elemento cada roteiro introduz? Proposta inicial:
+
+   | Roteiro | Elemento |
+   |---|---|
+   | Medição e propagação de erros | medidas repetidas: histograma, média, desvio padrão, fração a menos de um desvio padrão |
+   | Medições de comprimento | resolução do instrumento; histograma das médias de grupos de medidas |
+   | Movimento uniforme em uma dimensão | ajuste linear por mínimos quadrados; histograma dos resíduos |
+   | Conservação de energia mecânica | compatibilidade entre o valor medido e o previsto |
+   | Colisões | propagação de incertezas por simulação (momento linear, energia) |
+   | Centro de massa e torque | teste de uma relação (equilíbrio de torques) dentro das incertezas |
+
+3. A estatística é ensinada no próprio laboratório, e em quantas das 60 h, ou parte dela
+   vai para Física Básica (1º bimestre) ou para a Prática de Física Geral I?
+4. Quanto de Python o Laboratório I ensina? Os histogramas e a propagação por simulação
+   pedem um computador; Física Computacional só vem no 3º semestre, e a sobreposição
+   entre as duas disciplinas já está registrada nos documentos dos eixos 2 e 5.
+5. Que resultados estatísticos o relatório deve apresentar: valor com incerteza e
+   algarismos significativos, histograma das medidas, gráfico com barras de erro,
+   parâmetros do ajuste com incertezas?
+
+## 8. Programas das disciplinas
 
 - Só Física Geral I tem programa completo; os demais são um parágrafo de rascunho, sem
   bibliografia.
@@ -163,7 +215,7 @@ Dependências que exigem mudar a alocação ou o conteúdo:
 - Os tópicos repetidos entre disciplinas são intencionais e devem ser explicados na
   seção 4 de cada programa e na página *Temas recorrentes*.
 
-## 8. Seções do formulário da Prograd ainda não redigidas
+## 9. Seções do formulário da Prograd ainda não redigidas
 
 | Seção | Conteúdo |
 |---|---|
