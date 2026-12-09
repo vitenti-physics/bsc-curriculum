@@ -12,6 +12,7 @@ ementas, em linhas que começam com [PENDENTE].
   disciplina obrigatória; termina com uma introdução à teoria clássica de campos, cujas
   aplicações estão *a definir*, e agora há a optativa Teoria Clássica de Campos.
 - Teoria Clássica de Campos (optativa): ementa a definir.
+- Três optativas experimentais: nomes, ementas, roteiros e equipamentos a definir.
 - Filosofia/Evolução dos Conceitos (2º semestre, 30 h) e Astronomia (4º semestre, 30 h):
   ementas a definir, e o departamento de Filosofia/Evolução dos Conceitos, que define o
   nome final (Filosofia da Ciência ou Evolução dos Conceitos e Teorias da Física).
@@ -29,7 +30,7 @@ Falta:
 
 - escolher três das quatro candidatas teóricas: Física Matemática III, Mecânica
   Analítica II, Introdução à Física Nuclear e Teoria Clássica de Campos;
-- criar as três optativas experimentais: ementa, roteiros e equipamentos;
+- criar as três optativas experimentais (ementas na pendência 1);
 - definir o semestre de oferta de Introdução à Física Nuclear e de Teoria Clássica de
   Campos. Mecânica Analítica II, no 1º semestre do ano letivo, só pode ser cursada no 7º
   semestre: o estudante tem uma única oportunidade.
