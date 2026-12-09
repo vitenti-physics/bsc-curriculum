@@ -1,7 +1,7 @@
 # Pendências para concluir o PPC
 
-Atualizado em 2026-12-09. As pendências 1 a 7 dependem de decisão do NDE; as pendências 8
-e 9 são de redação. As pendências dos laboratórios e das Práticas estão nas próprias
+Atualizado em 2026-12-09. As pendências 1 a 8 dependem de decisão do NDE; as pendências 9
+e 10 são de redação. As pendências dos laboratórios e das Práticas estão nas próprias
 ementas, em linhas que começam com [PENDENTE].
 
 ## 1. Ementas
@@ -211,7 +211,46 @@ Questões para discussão:
    algarismos significativos, histograma das medidas, gráfico com barras de erro,
    parâmetros do ajuste com incertezas?
 
-## 8. Programas das disciplinas
+## 8. As disciplinas de Prática e a crítica de serem conteudistas
+
+Parte do Departamento vê as disciplinas de Prática como conteudistas ou tecnicistas. A
+posição do NDE: entender os conceitos por trás da matemática é importante, e o
+treinamento dos procedimentos também é.
+
+A literatura apoia as duas partes e descreve o tipo de prática que funciona:
+
+- **Conceito e procedimento se desenvolvem juntos e um melhora o outro.** Rittle-Johnson,
+  Siegler e Alibali (2001), *Journal of Educational Psychology* 93(2), 346–362;
+  Rittle-Johnson, Schneider e Star (2015), *Educational Psychology Review* 27, 587–597;
+  National Research Council (2001), *Adding It Up*, que põe a fluência procedimental
+  entre as cinco vertentes entrelaçadas da proficiência matemática; National Mathematics
+  Advisory Panel (2008), *Foundations for Success*, que considera equivocado opor
+  conhecimento conceitual e procedimental.
+- **A prática torna os procedimentos básicos automáticos e libera a memória de trabalho
+  para os conceitos.** Sweller (1988), *Cognitive Science* 12, 257–285; Sweller, van
+  Merriënboer e Paas (1998), *Educational Psychology Review* 10, 251–296; Willingham
+  (2004), *American Educator*.
+- **A prática funciona quando é deliberada: dirigida às dificuldades, com retorno
+  imediato.** Ericsson, Krampe e Tesch-Römer (1993), *Psychological Review* 100(3),
+  363–406; Dunlosky et al. (2013), *Psychological Science in the Public Interest* 14(1),
+  4–58, que classifica os testes de prática e a prática distribuída como as técnicas de
+  estudo mais úteis entre as dez analisadas; Roediger e Karpicke (2006), *Psychological
+  Science* 17(3), 249–255; em Física, Deslauriers, Schelew e Wieman (2011), *Science* 332,
+  862–864, com prática deliberada em uma turma grande de física introdutória.
+
+A literatura apoia a prática deliberada, não a repetição mecânica. As Práticas, como
+propostas, têm essa forma: resolução de exercícios sobre os tópicos do curso principal,
+com um professor diferente que acompanha as dificuldades de cada estudante.
+
+Falta:
+
+- discutir a crítica no NDE e no Departamento com essa literatura;
+- conferir as referências (volume, páginas, DOI), citadas de memória, antes de usá-las
+  no PPC;
+- escrever o parágrafo de justificativa das Práticas para a seção *Disciplinas de Prática*
+  do site e para a fundamentação teórica do PPC (seção 7 do formulário).
+
+## 9. Programas das disciplinas
 
 - Só Física Geral I tem programa completo; os demais são um parágrafo de rascunho, sem
   bibliografia.
@@ -220,7 +259,7 @@ Questões para discussão:
 - Os tópicos repetidos entre disciplinas são intencionais e devem ser explicados na
   seção 4 de cada programa e na página *Temas recorrentes*.
 
-## 9. Seções do formulário da Prograd ainda não redigidas
+## 10. Seções do formulário da Prograd ainda não redigidas
 
 | Seção | Conteúdo |
 |---|---|
