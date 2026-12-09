@@ -31,5 +31,6 @@
 
 - Unifica Física Moderna I A (2FIS099) e Física Moderna I B (2FIS100) do currículo de
   2023; a parte de relatividade de 2FIS099 passou para Relatividade Restrita.
-- O efeito Compton usa a cinemática relativística (energia e momento do fóton e do elétron).
-  Com Relatividade Restrita no 7º semestre, essa cinemática precisa ser tratada aqui.
+- O efeito Compton é tratado aqui de forma fenomenológica. O tratamento com a cinemática
+  relativística (quadrimomento do fóton e do elétron) fica em Relatividade Restrita, no 7º
+  semestre.

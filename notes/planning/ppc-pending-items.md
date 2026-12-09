@@ -15,8 +15,6 @@ ementas, em linhas que começam com [PENDENTE].
 - Trabalho de Conclusão de Curso ou Estágio: o regulamento deve definir os campos de estágio, a supervisão, os convênios
   com as instituições e a avaliação do relatório final como monografia (Resolução CEPE
   071/2021, Art. 2º, I).
-- Física Moderna (5º): decidir se a ementa ganha um item de cinemática relativística,
-  usada no efeito Compton, já que Relatividade Restrita passou para o 7º semestre.
 
 ## 2. Optativas
 
